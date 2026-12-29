@@ -1,0 +1,40 @@
+@use "@hivdb/styles" as *;
+
+.errorBox {
+  display: flex;
+  align-items: center;
+  margin: 4rem auto;
+  max-width: 550px;
+  background-color: color(panel-bg);
+  padding: 2rem;
+  border: 1px solid color(dividing-line);
+}
+
+.errorBox.narrow {
+  margin: 1rem auto;
+}
+
+.errorIcon {
+  font-size: 2rem;
+  margin-right: 1rem;
+  color: color(type-main);
+}
+
+.successIcon {
+  font-size: 2rem;
+  margin-right: 1rem;
+  color: color(name-genoa);
+}
+
+.errorBox a {
+  color: color(type-main);
+  text-decoration: none;
+}
+
+.errorBox a:hover {
+  text-decoration: underline;
+}
+
+.errorMsg {
+  line-height: 1.5em;
+}

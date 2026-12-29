@@ -106,7 +106,7 @@
     "/patients/patient-102/new-sample"
    ],
    [
-    "Rerefresh physician notes",
+    "Refresh physician notes",
     "#"
    ]
   ],
@@ -125,7 +125,7 @@
    "Fullname:",
    "Testuhura, Nyota MRN:",
    "90000009 DOB:",
-   "01/19/1980 Collected on:",
+   "Collected on:",
    "Received on:",
    "Accession #:",
    "Physician:",
@@ -160,6 +160,10 @@
    [
     "mrid",
     "90000009"
+   ],
+   [
+    "birthday",
+    "01/19/1980"
    ],
    [
     "collected_at",
@@ -248,7 +252,7 @@
     "#"
    ],
    [
-    "Rerefresh physician notes",
+    "Refresh physician notes",
     "#"
    ]
   ],

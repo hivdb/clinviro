@@ -1,0 +1,48 @@
+@use "@hivdb/styles" as *;
+
+section.reportSection {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid gray;
+}
+
+table.headerTable {
+  width: 100%;
+  max-width: 60rem;
+}
+
+table.keywordTable > tbody > tr > th {
+  font-weight: 600;
+  padding-right: 1.5rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.notes {
+  white-space: pre-wrap;
+}
+
+table.borderedTable {
+  border-collapse: collapse;
+  border: 1px solid gray;
+  margin-top: 1rem;
+}
+
+table.borderedTable th, table.borderedTable td {
+  padding: .5rem 1rem;
+  border: 1px solid gray;
+}
+
+table.borderedTable th {
+  white-space: nowrap;
+  text-align: left;
+}
+
+.previewButtonContainer {
+  text-align: center;
+}
+
+.warning {
+  color: color(warning-text);
+}

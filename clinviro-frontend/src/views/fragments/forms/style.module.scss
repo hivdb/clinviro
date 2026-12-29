@@ -1,0 +1,106 @@
+@use "@hivdb/styles" as *;
+
+$input-width: 24rem;
+$input-padding: .4rem;
+
+.pullRight {
+  float: right;
+}
+
+.warning {
+  color: color(warning-text);
+}
+
+.messageLink {
+  color: color(type-main);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+// Medical record numbers
+
+.multiple {
+  display: inline-block;
+  width: $input-width;
+  vertical-align: top;
+
+  > input[type="text"] {
+    width: calc(100% - 3.5rem) !important;
+    margin-right: .5rem;
+  }
+
+  > button {
+    // Stronger than the styles of the button
+    width: 2.5rem !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+  }
+
+  .valueViewer & {
+    width: 100%;
+  }
+}
+
+.oneOfMultiple {
+  padding: 0 $input-padding;
+
+  a {
+    float: right;
+    color: color(type-main);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .valueViewer & {
+    padding: 0;
+  }
+}
+
+.mergeFrom {
+  color: color(trivia);
+
+  > svg {
+    margin: 0 .4rem;
+    vertical-align: middle;
+  }
+}
+
+.arrowDown {
+  padding-left: 2rem;
+  font-size: 2.5rem;
+  color: color(name-silver);
+}
+
+// Sequences
+
+.inputWrapper {
+  display: inline-block;
+  width: $input-width;
+}
+
+.sequenceName {
+  float: right;
+  padding: 0 $input-padding;
+  color: color(name-scorpion);
+  word-break: break-word;
+  border-bottom: 1px solid color(dividing-line);
+
+  > a {
+    color: color(type-main);
+    text-decoration: none;
+  }
+}
+
+.sequenceForm {
+  padding: 0 1rem;
+
+  textarea[name="sequence"] {
+    font-family: monospace;
+  }
+}

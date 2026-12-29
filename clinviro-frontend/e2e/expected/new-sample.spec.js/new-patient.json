@@ -492,7 +492,7 @@
    "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
    "Fullname:",
    "Testspock , Junior MRN:",
-   "80000008 Create mrn \"80000008\" DOB:",
+   "Create mrn \"80000008\" DOB:",
    "Collected on:",
    "Received on:",
    "Accession #:",
@@ -759,15 +759,15 @@
    ],
    [
     "birthday",
-    "3/26/1980"
+    "03/26/1980"
    ],
    [
     "collected_at",
-    "01-10-2026"
+    "01/10/2026"
    ],
    [
     "received_at",
-    "01122026"
+    "01/12/2026"
    ],
    [
     "vnum",
@@ -873,15 +873,15 @@
    ],
    [
     "birthday",
-    "3/26/1980"
+    "03/26/1980"
    ],
    [
     "collected_at",
-    "01-10-2026"
+    "01/10/2026"
    ],
    [
     "received_at",
-    "01122026"
+    "01/12/2026"
    ],
    [
     "vnum",
@@ -1005,15 +1005,15 @@
    ],
    [
     "birthday",
-    "3/26/1980"
+    "03/26/1980"
    ],
    [
     "collected_at",
-    "01-10-2026"
+    "01/10/2026"
    ],
    [
     "received_at",
-    "01122026"
+    "01/12/2026"
    ],
    [
     "vnum",
@@ -1163,15 +1163,15 @@
    ],
    [
     "birthday",
-    "3/26/1980"
+    "03/26/1980"
    ],
    [
     "collected_at",
-    "01-10-2026"
+    "01/10/2026"
    ],
    [
     "received_at",
-    "01122026"
+    "01/12/2026"
    ],
    [
     "vnum",
@@ -1314,15 +1314,15 @@
    ],
    [
     "birthday",
-    "3/26/1980"
+    "03/26/1980"
    ],
    [
     "collected_at",
-    "01-10-2026"
+    "01/10/2026"
    ],
    [
     "received_at",
-    "01122026"
+    "01/12/2026"
    ],
    [
     "vnum",
@@ -1561,15 +1561,15 @@
    ],
    [
     "birthday",
-    "3/26/1980"
+    "03/26/1980"
    ],
    [
     "collected_at",
-    "01-10-2026"
+    "01/10/2026"
    ],
    [
     "received_at",
-    "01122026"
+    "01/12/2026"
    ],
    [
     "vnum",

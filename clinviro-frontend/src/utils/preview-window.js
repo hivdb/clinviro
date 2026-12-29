@@ -28,6 +28,14 @@ export default class PreviewWindow {
   }
 
   setLocation(location, previewCallback = null) {
+    if (!this.prevWindow) {
+      // Blocked by the browser
+      return;
+    }
+    if (!location) {
+      this.close();
+      return;
+    }
     if (previewCallback) {
       const preview = `__preview_${Math.ceil(Math.random() * 0xffff)}`;
       location += `&preview=${preview}`;
@@ -42,6 +50,25 @@ export default class PreviewWindow {
     }
     this.prevWindow.location = location;
     this.prevWindow.focus();
+  }
+
+  /**
+   * Shows a report that is not saved yet.
+   *
+   * @param data - the report as JSON text
+   * @param onSubmit - called when the user submits it in the window
+   */
+  showPreview(data, onSubmit) {
+    const blob = new Blob([data], {type: 'application/json'});
+    this.setLocation(
+      '/quality-control-report?data_url=' +
+      encodeURIComponent(URL.createObjectURL(blob)),
+      onSubmit
+    );
+  }
+
+  close() {
+    this.prevWindow && this.prevWindow.close();
   }
 
 }

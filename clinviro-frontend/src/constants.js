@@ -19,17 +19,6 @@
 const DATE_FORMAT = 'MM/DD/YYYY';
 const URL_DATE_FORMAT = 'MM-DD-YYYY';
 const TIME_FORMAT = 'MM/DD/YYYY HH:mm';
-const SUPPORT_DATE_FORMATS = [
-  'MM/DD/YYYY',
-  'M/D/YYYY',
-  'MM-DD-YYYY',
-  'MMDDYYYY',
-  'M-D-YYYY',
-  'YYYY-MM-DD',
-  'YYYY-M-D',
-  'YYYY/MM/DD',
-  'YYYY/M/D'
-];
 const TEST_CODE_OPTIONS = [{
   value: 'AVRT',
   label: 'AVRT'
@@ -49,9 +38,9 @@ const TEST_CODE_OPTIONS = [{
   label: 'PR + RT + IN',
   deprecated: true
 }];
-const BACKEND_URL = window.__NODE_ENV === 'production' ? '' : 'http://localhost:4999';
+const BACKEND_URL = import.meta.env.PROD ? '' : 'http://localhost:4999';
 const PROFICIENCY_SAMPLE_SOURCES = ['CAP', 'VQA'];
 
 export {
   DATE_FORMAT, URL_DATE_FORMAT, TEST_CODE_OPTIONS, PROFICIENCY_SAMPLE_SOURCES,
-  TIME_FORMAT, SUPPORT_DATE_FORMATS, BACKEND_URL };
+  TIME_FORMAT, BACKEND_URL };

@@ -1,5 +1,6 @@
 clinviro-frontend/node_modules
 clinviro-frontend/build
+clinviro-frontend/e2e
 **/__pycache__
 initdb.d/100_cdata.sql
 recyclebin

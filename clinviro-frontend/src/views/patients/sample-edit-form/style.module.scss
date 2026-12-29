@@ -1,0 +1,15 @@
+@use "@hivdb/styles" as *;
+
+.refresh {
+  color: color(type-main);
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spin > svg {
+  animation: spin 1.5s linear infinite;
+}

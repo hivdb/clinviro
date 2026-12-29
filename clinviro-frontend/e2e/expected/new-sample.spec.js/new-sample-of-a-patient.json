@@ -98,7 +98,7 @@
     "/patients/patient-101/new-sample"
    ],
    [
-    "Rerefresh physician notes",
+    "Refresh physician notes",
     "#"
    ]
   ],
@@ -208,7 +208,7 @@
     "/patients/patient-101/new-sample"
    ],
    [
-    "Rerefresh physician notes",
+    "Refresh physician notes",
     "#"
    ]
   ]
@@ -330,7 +330,7 @@
     "/patients/patient-101/visits/502/sample-902"
    ],
    [
-    "Rerefresh physician notes",
+    "Refresh physician notes",
     "#"
    ]
   ]
@@ -449,7 +449,7 @@
     "#"
    ],
    [
-    "Rerefresh physician notes",
+    "Refresh physician notes",
     "#"
    ]
   ],

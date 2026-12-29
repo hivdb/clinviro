@@ -1,0 +1,61 @@
+@use "@hivdb/styles" as *;
+
+.layout {
+
+}
+
+.header {
+  width: 100%;
+  background-color: color(type-main);
+}
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.headerLink {
+  composes: container;
+  display: block;
+  line-height: 5rem;
+  color: color(name-tutu);
+  font-weight: 600;
+  font-family: serif;
+  font-size: 2rem;
+  text-decoration: none;
+}
+
+.navbar {
+  background-color: color(name-cararra);
+  border-bottom: 1px solid color(name-softamber);
+  line-height: 2;
+  text-transform: uppercase;
+}
+
+.navbarList {
+  composes: container;
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  list-style-type: none;
+  overflow: hidden;
+}
+
+.navbarList > li {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.navbarLink {
+  color: color(type-main);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navbarLink:hover {
+  text-decoration: underline;
+}
+
+.pullRight {
+  float: right;
+}

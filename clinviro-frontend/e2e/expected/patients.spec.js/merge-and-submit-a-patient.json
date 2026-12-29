@@ -6,7 +6,7 @@
    "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View patient infomation View and/or edit patient infomation.",
    "Fullname:",
    "Testkirk, James T (edit) MRNs:",
-   "10000001 (merge to) Merge MRNs This medical record number is referred by at least one patient visit record.",
+   "10000001 (merge to) 20000002 (merge to) 30000003 (remove) 70000007 (remove) + Merge MRNs This medical record number is referred by at least one patient visit record.",
    "Therefore it can not be deleted but can only be merged into another MRN.",
    "Select the desired target MRN from the dropdown box below.",
    "Then click \"Save\" button to save your change.",
@@ -15,7 +15,7 @@
    "MRN:",
    "10000001 Merge to:",
    "Select...",
-   "Close 20000002 (merge to) 30000003 (remove) 70000007 (remove) + DOB:",
+   "Close DOB:",
    "03/22/1973 (edit) Apply Reset Add new sample MRN :",
    "12345678 Physician :",
    "McCoy, Leonard clinic :",
@@ -42,13 +42,13 @@
   ],
   "buttons": [
    [
+    "+"
+   ],
+   [
     "close"
    ],
    [
     "Close"
-   ],
-   [
-    "+"
    ],
    [
     "Apply"
@@ -139,7 +139,7 @@
    "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View patient infomation View and/or edit patient infomation.",
    "Fullname:",
    "Testkirk, James T (edit) MRNs:",
-   "10000001 (merge to) Merge MRNs This medical record number is referred by at least one patient visit record.",
+   "10000001 (merge to) 20000002 (merge to) 30000003 (remove) 70000007 (remove) + Merge MRNs This medical record number is referred by at least one patient visit record.",
    "Therefore it can not be deleted but can only be merged into another MRN.",
    "Select the desired target MRN from the dropdown box below.",
    "Then click \"Save\" button to save your change.",
@@ -147,7 +147,7 @@
    "This operation is not reversable once applied in the main form.",
    "MRN:",
    "10000001 Merge to:",
-   "20000002 Save Reset 20000002 (merge to) 30000003 (remove) 70000007 (remove) + DOB:",
+   "20000002 Save Reset DOB:",
    "03/22/1973 (edit) Apply Reset Add new sample MRN :",
    "12345678 Physician :",
    "McCoy, Leonard clinic :",
@@ -167,16 +167,19 @@
   ],
   "fields": [
    [
-    "mrid_to",
-    "20000002"
-   ],
-   [
     "mrid",
     "",
     "(000000000000000)"
+   ],
+   [
+    "mrid_to",
+    "20000002"
    ]
   ],
   "buttons": [
+   [
+    "+"
+   ],
    [
     "close"
    ],
@@ -185,9 +188,6 @@
    ],
    [
     "Reset"
-   ],
-   [
-    "+"
    ],
    [
     "Apply"
@@ -563,6 +563,9 @@
     "select this visit",
     "/patients/patient-101/visits/501"
    ]
+  ],
+  "queries": [
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})"
   ],
   "mutations": [
    [

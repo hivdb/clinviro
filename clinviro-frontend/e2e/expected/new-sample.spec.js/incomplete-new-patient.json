@@ -323,7 +323,8 @@
    ],
    [
     "birthday",
-    "02/30/1990"
+    "",
+    "(MM/DD/YYYY)"
    ],
    [
     "collected_at",
@@ -456,7 +457,8 @@
    ],
    [
     "birthday",
-    "02/20/2030"
+    "",
+    "(MM/DD/YYYY)"
    ],
    [
     "collected_at",
@@ -569,7 +571,8 @@
    ],
    [
     "birthday",
-    "02/20/2030"
+    "",
+    "(MM/DD/YYYY)"
    ],
    [
     "collected_at",

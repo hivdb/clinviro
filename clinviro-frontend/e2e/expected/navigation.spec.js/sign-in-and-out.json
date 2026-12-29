@@ -1,7 +1,7 @@
 [
  {
   "step": "redirected",
-  "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
+  "url": "/users/login?r=/patients&q=?name_fuzzymatch=kirk&first=20",
   "text": [
    "Clinical Virology Database Home Add new patient sample Sign in Sign in Please sign in to access this website.",
    "Email:",
@@ -47,7 +47,7 @@
  },
  {
   "step": "wrong password",
-  "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
+  "url": "/users/login?r=/patients&q=?name_fuzzymatch=kirk&first=20",
   "text": [
    "Clinical Virology Database Home Add new patient sample Sign in Sign in Please sign in to access this website.",
    "Email:",
@@ -100,7 +100,7 @@
  },
  {
   "step": "enter does not submit",
-  "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
+  "url": "/users/login?r=/patients&q=?name_fuzzymatch=kirk&first=20",
   "text": [
    "Clinical Virology Database Home Add new patient sample Sign in Sign in Please sign in to access this website.",
    "Email:",

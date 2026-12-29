@@ -1,0 +1,22 @@
+@use "@hivdb/styles/default-colors" as default-colors;
+
+body {
+  @include default-colors.default-color;
+
+  // Colors that only this site uses, see http://chir.ag/projects/name-that-color/
+  --sierra-color-name-genoa: #197866;
+  --sierra-color-name-hawkes-blue: #d4e7fc;
+  --sierra-color-name-snuff: #e1dff1;
+  --sierra-color-name-whitelilac: #f1f0f9;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+body {
+  color: var(--sierra-color-body-text);
+}

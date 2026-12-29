@@ -287,7 +287,7 @@
  },
  {
   "step": "without approved ones",
-  "url": "/patients/daily-reports?end=01-16-2026&remove_approved=true&start=01-08-2026",
+  "url": "/patients/daily-reports?start=01-08-2026&end=01-16-2026&remove_approved=true",
   "text": [
    "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
    "Entered date start:",
@@ -384,7 +384,7 @@
  },
  {
   "step": "from another date",
-  "url": "/patients/daily-reports?end=01-16-2026&start=02-01-2025",
+  "url": "/patients/daily-reports?start=02-01-2025&end=01-16-2026",
   "text": [
    "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 3 patient visits were retrieved.",
    "Entered date start:",
@@ -558,7 +558,7 @@
  },
  {
   "step": "until another date",
-  "url": "/patients/daily-reports?end=03-01-2025&start=02-01-2025",
+  "url": "/patients/daily-reports?start=02-01-2025&end=03-01-2025",
   "text": [
    "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
    "Entered date start:",
@@ -572,7 +572,7 @@
    ],
    [
     "end",
-    "2025-03-01"
+    "03/01/2025"
    ],
    [
     "remove_approved",
@@ -655,7 +655,7 @@
  },
  {
   "step": "link of the dates",
-  "url": "/patients/daily-reports?end=03-01-2025&start=02-01-2025",
+  "url": "/patients/daily-reports?start=02-01-2025&end=03-01-2025",
   "text": [
    "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
    "Entered date start:",
@@ -669,7 +669,7 @@
    ],
    [
     "end",
-    "2025-03-01"
+    "03/01/2025"
    ],
    [
     "remove_approved",
@@ -749,7 +749,7 @@
   "dialogs": [
    [
     "alert",
-    "The permanent link is copied to the clipboard:\nhttp://clinviro.test/patients/daily-reports?start=02-01-2025&end=03-01-2025&removeApproved=false&first=100"
+    "The permanent link is copied to the clipboard:\nhttp://clinviro.test/patients/daily-reports?start=02-01-2025&end=03-01-2025&remove_approved=false&first=100"
    ]
   ]
  },

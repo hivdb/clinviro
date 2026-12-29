@@ -16,9 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-import XRegExp from 'xregexp';
-
-const strictPattern = XRegExp("^(Ma?c)?\\p{Lu}[\\p{Ll}]*(['-]\\p{Lu}[\\p{Ll}]*)*$");
+const strictPattern = /^(Ma?c)?\p{Lu}\p{Ll}*(['-]\p{Lu}\p{Ll}*)*$/u;
 
 export const messages = {
   strictlyTestName: {

@@ -7,8 +7,7 @@ nothing reaches the network.
 
 After each step they write down what a user can observe (address, text, links,
 values of the fields, messages, pop-up windows) and what the page asked the
-server for. `expected/` has the log of the build before the upgrade to React 19
-(commit 906d27c), so a difference is a change of behavior.
+server for. A difference to the logs in `expected/` is a change of behavior.
 
 ## Usage
 
@@ -38,3 +37,17 @@ npx playwright show-report   # every difference side by side
 - `mock/qc-reports.js`: quality control reports.
 - `fixtures.js`: the log and the replies to requests. `form.js`: how to use the
   fields of a form.
+
+## Intended differences to the build before the upgrade
+
+`git log -p expected/` shows them all:
+
+- Dates are shown as MM/DD/YYYY however they were typed. Impossible dates and
+  dates out of range are cleared instead of staying in the field.
+- Uploading a sequence in the dialog no longer marks the empty fields of the
+  form behind it as errors.
+- A birthday that was missing can be corrected until the sample is saved.
+- A record without a date shows "Unknown" instead of "Invalid date".
+- The permanent link of daily reports keeps the "hide approved reports" option.
+- The page of a patient loads the patient again after a change was saved.
+- Parameters of the address and texts of dialogs come in another order.

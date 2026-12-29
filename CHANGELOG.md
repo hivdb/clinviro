@@ -14,6 +14,10 @@
 - Display filename on QC report of proficiency sample.
 - Improved the patient search API to return more result than just 10.
 - Fixed a bug which could cause previous sequences not loaded.
+- Upgraded the website to React 19 and Vite, and replaced its copied utilities with the `@hivdb` packages of [icosa](https://github.com/hivdb/icosa).
+- Added browser regression tests of the website (`clinviro-frontend/e2e`).
+- Failed submissions are now reported and can be repeated.
+- Fixed the permanent link of daily reports, which lost the "hide approved reports" option.
 
 ## 0.3.2 (11/14/2017)
 
