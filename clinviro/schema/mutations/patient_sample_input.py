@@ -45,13 +45,13 @@ def sample_input_to_args(input_):
     return {
         'vnum': input_['vnum'],
         'test_code': input_['test_code'],
-        'specimen_type': input_['specimen_type'],
-        'physician': models.Physician.query.get(
-            get_numeric_id(input_['physician_id'])),
-        'clinic': models.Clinic.query.get(
-            get_numeric_id(input_['clinic_id'])),
+        'specimen_type': input_['specimen_type'].value,
+        'physician': db.session.get(
+            models.Physician, get_numeric_id(input_['physician_id'])),
+        'clinic': db.session.get(
+            models.Clinic, get_numeric_id(input_['clinic_id'])),
         'amplifiable': input_['amplifiable'],
-        'received_at': input_['received_at'],
-        'notes': input_['notes'],
-        'labnotes': input_['labnotes']
+        'received_at': input_.get('received_at'),
+        'notes': input_.get('notes'),
+        'labnotes': input_.get('labnotes')
     }

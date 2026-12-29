@@ -8,11 +8,7 @@ if [ -z "$1" ]; then
     exit 1
 fi
 
-docker pull node:12
-docker pull python:3.9-bullseye AS pybuilder
-docker pull python:3.9-slim-bullseye
-docker build . -t hivdb/clinviro:latest
-docker tag hivdb/clinviro:latest hivdb/clinviro:$1
-
-docker push hivdb/clinviro:latest
-docker push hivdb/clinviro:$1
+docker buildx build . --pull --push \
+    --platform linux/amd64 \
+    -t hivdb/clinviro:latest \
+    -t hivdb/clinviro:$1

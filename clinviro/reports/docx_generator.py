@@ -20,6 +20,7 @@ import uuid
 from io import BytesIO
 from copy import deepcopy
 from docx import Document
+from docx.oxml.ns import qn
 from docx.shared import Pt
 from flask import render_template
 from texttable import Texttable
@@ -29,6 +30,52 @@ from flask import current_app as app
 from .abstract import AbstractGenerator
 
 LINE_WIDTH = 200
+
+# A table of this many characters fills the page
+PAGE_COLUMNS = 72
+# Pandoc shrinks the tables wider than its page, and version 3 counts their
+# borders too. So pandoc gets a page that no table fills, and the widths are
+# scaled in fix_table_layout().
+PANDOC_SCALE = 10
+
+
+def fix_table_layout(table):
+    """Choose explicitly which parts of the table style are applied
+
+    Pandoc 3 turns the first column style off and the shading of every other
+    column on, and fixes the column widths. Its first row option is kept.
+    """
+    tbl_pr = table._tbl.tblPr
+    width = tbl_pr.find(qn('w:tblW'))
+    if width is not None and width.get(qn('w:type')) == 'pct':
+        # 5000 is the whole page
+        pct = float(width.get(qn('w:w'))) * PANDOC_SCALE
+        width.set(qn('w:w'), str(round(min(pct, 5000))))
+        scale = PANDOC_SCALE * min(1, 5000 / pct)
+        for column in table._tbl.tblGrid.iter(qn('w:gridCol')):
+            twips = int(column.get(qn('w:w'))) * scale
+            column.set(qn('w:w'), str(round(twips)))
+    for layout in tbl_pr.findall(qn('w:tblLayout')):
+        tbl_pr.remove(layout)
+    look = tbl_pr.find(qn('w:tblLook'))
+    if look is None:
+        return
+    first_row = look.get(qn('w:firstRow')) == '1'
+    for name, value in (('firstRow', first_row), ('lastRow', False),
+                        ('firstColumn', True), ('lastColumn', False),
+                        ('noHBand', False), ('noVBand', True)):
+        look.set(qn('w:' + name), '1' if value else '0')
+    # The same options as a bit mask, for old versions of Word
+    look.set(qn('w:val'), '04A0' if first_row else '0480')
+
+
+def fix_list_indents(doc):
+    """Put the bullets of a list at the left margin"""
+    for level in doc.part.numbering_part.element.iter(qn('w:lvl')):
+        indent = level.find('/'.join((qn('w:pPr'), qn('w:ind'))))
+        if indent is not None:
+            left = 720 * int(level.get(qn('w:ilvl'))) + 480
+            indent.set(qn('w:left'), str(left))
 
 
 class DOCXGenerator(AbstractGenerator):
@@ -42,7 +89,7 @@ class DOCXGenerator(AbstractGenerator):
         for muttype in genedr['mutation_types']:
             # len(cols) == 2
             row = [muttype['label']]
-            muts = [mut['text'].replace('*', '\*').replace('_', '\_')
+            muts = [mut['text'].replace('*', '\\*').replace('_', '\\_')
                     for mut in genedr['mutations']
                     if mut['type'] == muttype['name']]
             row.append(', '.join(muts) or 'None')
@@ -64,6 +111,8 @@ class DOCXGenerator(AbstractGenerator):
         dcname = dcresult['drug_class']['name']
         drug_levels = dcresult['drug_levels']
         table = Texttable()
+        # Pandoc keeps the spaces of a centered header cell
+        table.set_header_align(['l'] * (len(drug_levels) + 1))
         table.header([dcname] + [dlevel['drug']['name']
                                  for dlevel in drug_levels])
         total = {}
@@ -90,6 +139,7 @@ class DOCXGenerator(AbstractGenerator):
         table.header([
             'Date', 'Accession #', 'Distance %', '{} Mutations'.format(gene)
         ])
+        table.set_header_align(['l'] * 4)
         table.set_cols_dtype(['t'] * 4)
         for seq in prevseqs:
             # len(cols) == 4
@@ -106,7 +156,9 @@ class DOCXGenerator(AbstractGenerator):
         doc = Document(input_docx)
         mut_table_style = doc.styles['Mutation Score Table']
         kv_table_style = doc.styles['Key Value Table']
+        fix_list_indents(doc)
         for table in doc.tables:
+            fix_table_layout(table)
             if len(table.row_cells(0)) == 2:
                 table.style = kv_table_style
                 width = max(len(c.text) for c in table.column_cells(0))
@@ -135,16 +187,20 @@ class DOCXGenerator(AbstractGenerator):
             table_drug_levels=self.table_drug_levels,
             table_mutation_scores=self.table_mutation_scores,
             table_prev_sequences=self.table_prev_sequences,
-            **prepared_data).encode('utf-8')
+            **prepared_data)
+        return self.convert(mdtext)
+
+    def convert(self, mdtext):
         stdoutdocx = '/tmp/clin-{}.docx'.format(uuid.uuid4())
         try:
             os.symlink('/dev/stdout', stdoutdocx)
             p = Popen([app.config['CMD_PANDOC'],
                        '-f', 'markdown+grid_tables',
+                       '--columns', str(PAGE_COLUMNS * PANDOC_SCALE),
                        '-o', stdoutdocx, '--reference-doc',
                        app.config['PANDOC_REFERENCE_DOCX']],
                       stdout=PIPE, stdin=PIPE, stderr=PIPE)
-            stdout, _ = p.communicate(mdtext)
+            stdout, _ = p.communicate(mdtext.encode('utf-8'))
             return self.fix_styles(BytesIO(stdout))
         finally:
             try:

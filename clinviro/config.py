@@ -30,7 +30,8 @@ class Default:
     # SQLALCHEMY_ECHO = True
     SQLALCHEMY_DATABASE_URI = getenv('DATABASE_URI', DATABASE_URI)
     SQLALCHEMY_TRACK_MODIFICATIONS = False
-    SIERRA_GRAPHQL = 'https://hivdb.stanford.edu/graphql'
+    SIERRA_GRAPHQL = getenv(
+        'SIERRA_GRAPHQL', 'https://hivdb.stanford.edu/graphql')
     SECRET_KEY = \
         getenv('SECRET_KEY', '!!!UNSAFE_SECRET_KEY!!!').encode('utf-8')
     CMD_MAKEBLASTDB = 'makeblastdb'

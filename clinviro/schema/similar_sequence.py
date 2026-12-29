@@ -45,7 +45,7 @@ def fetch_similar_sequences(sequence_id,
                             ptnum_exclude):
     if sequence_id:
         sequence_id = get_numeric_id(sequence_id)
-        sequence = models.Sequence.query.get(sequence_id)
+        sequence = db.session.get(models.Sequence, sequence_id)
     else:
         sequence = models.Sequence(naseq=naseq)
     similars = sequence.get_similar_sequences(

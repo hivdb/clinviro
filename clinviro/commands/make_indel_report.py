@@ -16,7 +16,6 @@
 
 import sys
 import click
-import click_datetime
 import pytz
 from flask import current_app as app
 
@@ -28,9 +27,9 @@ CURRENT_TIMEZONE = pytz.timezone('US/Pacific')
 
 @app.cli.command()
 @click.option('--start-date', prompt=True,
-              type=click_datetime.Datetime('%Y-%m-%d'))
+              type=click.DateTime(['%Y-%m-%d']))
 @click.option('--stop-date', prompt=True,
-              type=click_datetime.Datetime('%Y-%m-%d'))
+              type=click.DateTime(['%Y-%m-%d']))
 @click.argument('output', type=click.File('w'))
 def make_indel_report(start_date, stop_date, output):
     start = start_date.replace(tzinfo=CURRENT_TIMEZONE)

@@ -45,7 +45,7 @@ class UpdatePatient(graphene.ClientIDMutation):
     @staticmethod
     @login_required
     def mutate_and_get_payload(root, info, **input_):
-        patient = db.session.query(models.Patient).get(input_['ptnum'])
+        patient = db.session.get(models.Patient, int(input_['ptnum']))
         payload = {'ptnum': patient.ptnum, 'changed_fields': []}
         for column in ('lastname', 'firstname', 'birthday'):
             old_value = getattr(patient, column)
@@ -70,7 +70,7 @@ class UpdatePatient(graphene.ClientIDMutation):
         if input_['merge_mrids']:
             for rule in input_['merge_mrids']:
                 delete_mrids.add(rule['mrid_from'])
-                if 'mrid_to' not in rule:
+                if rule.get('mrid_to') is None:
                     continue
                 for visit in patient.visits:
                     if visit.mrid == rule['mrid_from']:

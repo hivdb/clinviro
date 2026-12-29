@@ -52,7 +52,8 @@ def app():
     for name in ('ALL', 'MAIN', 'INCR'):
         app.config['BLAST_DB_' + name] = \
             os.path.join(WORKDIR, 'blastdb', name.lower())
-    result = app.test_cli_runner().invoke(args=['db', 'upgrade'])
+    with app.app_context():
+        result = app.test_cli_runner().invoke(args=['db', 'upgrade'])
     assert result.exit_code == 0, result.output
     yield app
 

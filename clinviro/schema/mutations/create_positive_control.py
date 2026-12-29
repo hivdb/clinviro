@@ -48,7 +48,7 @@ class CreatePositiveControl(graphene.ClientIDMutation):
             note=input_['note'],
             lot_number=input_['lot_number'],
             test_code=input_['test_code'],
-            specimen_type=input_['specimen_type'],
+            specimen_type=input_['specimen_type'].value,
             labnotes=input_.get('labnotes'),
             entered_at=datetime.now(pytz.utc))
         db.session.add(posctl)

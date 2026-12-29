@@ -47,7 +47,8 @@ class PreviewPatientReport(graphene.ClientIDMutation):
     def mutate_and_get_payload(root, info, **input_):
         with db.session.no_autoflush:
             if input_.get('ptnum'):
-                patient = models.Patient.query.get(input_['ptnum'])
+                patient = db.session.get(
+                    models.Patient, int(input_['ptnum']))
             else:
                 patient = models.Patient(
                     ptnum=-0xff,

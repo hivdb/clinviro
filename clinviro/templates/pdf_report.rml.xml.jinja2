@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="iso-8859-1" standalone="no" ?>
 <!DOCTYPE document SYSTEM "rml.dtd">
+{% autoescape true -%}
 <document>
 {% macro hr() -%}
   <hr width="100%" color="silver" thickness="0.5" spaceBefore=".1in" spaceAfter=".1in" />
@@ -213,7 +214,7 @@
           <ul bulletFontSize="6" bulletOffsetY="-3" bulletType="bullet">
             {% for cmt in genedr.comments -%}
               <li>
-                <para style="normal"><![CDATA[{{ cmt.text }}]]></para>
+                <para style="normal">{{ cmt.text }}</para>
               </li>
             {% endfor -%}
           </ul>
@@ -245,7 +246,7 @@
 
       <condPageBreak height="2in" />
       <h2 style="h2">
-        {{ drug_resistance|join(' &amp; ', attribute='gene') }} Mutation Scores
+        {{ drug_resistance|join(' & ', attribute='gene') }} Mutation Scores
       </h2>
       {% for genedr in drug_resistance -%}
         {% for dcresult in genedr.drug_class_results -%}
@@ -281,7 +282,7 @@
 
       <condPageBreak height="2in" />
       <h2 style="h2">
-        Previous {{ drug_resistance|join(' &amp; ', attribute='gene') }} mutations
+        Previous {{ drug_resistance|join(' & ', attribute='gene') }} mutations
       </h2>
       {% if not previous_sequences -%}
         <para style="normal">
@@ -321,3 +322,4 @@
     <namedString id="pageCount"><pageNumber /></namedString>
   </story>
 </document>
+{%- endautoescape %}

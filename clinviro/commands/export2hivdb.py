@@ -15,9 +15,7 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 import click
-import click_datetime
 import pytz
-from sierrapy import SierraClient
 from flask import current_app as app
 
 from ._ignored_hivdb_patients import IGNORED_HIVDB_PATIENTS
@@ -107,9 +105,7 @@ def analyze_samples(samples):
           alignedNAs
           alignedAAs
         }""")
-    client = SierraClient()
-    client.toggle_progress(True)
-    results = client.iter_sequence_analysis(
+    results = app.sierra_client.iter_sequence_analysis(
         [{'header': str(s.id),
           'sequence': s.sequence.naseq}
          for s in samples], query)
@@ -222,9 +218,9 @@ def sql_enter_isolate(ptnum, vnum, subtype, collected_at, gene,
 
 @app.cli.command()
 @click.option('--start-date', prompt=True,
-              type=click_datetime.Datetime('%Y-%m-%d'))
+              type=click.DateTime(['%Y-%m-%d']))
 @click.option('--stop-date', prompt=True,
-              type=click_datetime.Datetime('%Y-%m-%d'))
+              type=click.DateTime(['%Y-%m-%d']))
 @click.option('--ptnum', type=int)
 @click.argument('output', type=click.File('w'))
 def export2hivdb(start_date, stop_date, ptnum, output):

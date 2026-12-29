@@ -15,11 +15,12 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 import graphene
-from graphene_sqlalchemy import SQLAlchemyObjectType
 from flask import current_app as app
 
+from .fields import RecordType
 
-class User(SQLAlchemyObjectType):
+
+class User(RecordType):
 
     masked_email = graphene.String(
         description='Masked email address', required=True)

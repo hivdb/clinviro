@@ -27,7 +27,7 @@ models = app.models
 def importptid(input):
     reader = csv.DictReader(input)
     for ptmap in reader:
-        patient = models.Patient.query.get(ptmap['ptnum'])
+        patient = db.session.get(models.Patient, int(ptmap['ptnum']))
         if patient.hivdb_ptid:
             raise Exception(
                 'Cannot change PtID of patient {} from {} to {}'

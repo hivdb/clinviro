@@ -17,16 +17,18 @@
 import os
 import re
 import glob
+import fcntl
 import pytz
 import iso8601
+from contextlib import contextmanager
 from datetime import datetime, timedelta
 from collections import namedtuple
-from subprocess import Popen, PIPE
+from functools import cached_property
+from subprocess import run, PIPE
 
-import editdistance
 from flask import current_app as app
-from flask.helpers import locked_cached_property
 
+from .common import edit_distance
 from .sierra import align_sequences
 
 from . import (Sequence,
@@ -50,27 +52,28 @@ class BlastResult(namedtuple('BlastResultBase',
                               'length',
                               'mismatch'))):
 
-    @locked_cached_property
+    @cached_property
     def patient_sample(self):
         if self.patient_sample_id:
-            return PatientSample.query.get(self.patient_sample_id)
+            return db.session.get(PatientSample, self.patient_sample_id)
 
-    @locked_cached_property
+    @cached_property
     def proficiency_sample(self):
         if self.proficiency_sample_id:
-            return ProficiencySample.query.get(self.proficiency_sample_id)
+            return db.session.get(
+                ProficiencySample, self.proficiency_sample_id)
 
-    @locked_cached_property
+    @cached_property
     def positive_control(self):
         if self.positive_control_id:
-            return PositiveControl.query.get(self.positive_control_id)
+            return db.session.get(PositiveControl, self.positive_control_id)
 
-    @locked_cached_property
+    @cached_property
     def sequence(self):
         if self.sequence_id:
-            return Sequence.query.get(self.sequence_id)
+            return db.session.get(Sequence, self.sequence_id)
 
-    @locked_cached_property
+    @cached_property
     def type(self):
         if self.patient_sample_id:
             return 'patient_sample'
@@ -88,7 +91,7 @@ class BlastResult(namedtuple('BlastResultBase',
         if patient == another_patient:
             # same patient
             return True
-        if editdistance.eval(patient.fullname, another_patient.fullname) < 2:
+        if edit_distance(patient.fullname, another_patient.fullname) < 2:
             # only two characters difference
             return True
         mrids = {m.mrid for m in patient.medical_records}
@@ -98,7 +101,7 @@ class BlastResult(namedtuple('BlastResultBase',
             return True
         for mrid_a in mrids:
             for mrid_b in another_mrids:
-                if editdistance.eval(mrid_a, mrid_b) < 1:
+                if edit_distance(mrid_a, mrid_b) < 1:
                     # only one character difference in MRN
                     return True
         return False
@@ -145,7 +148,8 @@ def _sequences_to_fasta(sequences):
     fasta_text = ''
     for seq in sequences:
         header = (
-            'lcl|{};PtSample:{};PfSample:{};Control:{};EnteredAt:{}'
+            # BLAST limits the id, the part before the space, to 50 letters
+            'lcl|{} PtSample:{};PfSample:{};Control:{};EnteredAt:{}'
             .format(
                 seq.Sequence.id,
                 seq.patient_sample_id or '',
@@ -182,8 +186,8 @@ def _get_query():
 
 
 def _process_line(line):
-    sacc, pident, length, mismatch = line.split('\t')
-    seqid, pt_sample_id, pf_sample_id, control_id, entered_at = sacc.split(';')
+    seqid, title, pident, length, mismatch = line.split('\t')
+    pt_sample_id, pf_sample_id, control_id, entered_at = title.split(';')
     seqid = int(seqid)
     pt_sample_id = pt_sample_id.replace('PtSample:', '')
     pt_sample_id = int(pt_sample_id) if pt_sample_id else None
@@ -200,21 +204,51 @@ def _process_line(line):
                        entered_at, pident, length, mismatch)
 
 
+class BlastError(Exception):
+    pass
+
+
+def run_blast(command, input_):
+    """Run a BLAST+ program
+
+    A failure has to be loud. An empty result would look like there is no
+    similar sequence, and so hide a contamination or a sample mix-up.
+    """
+    proc = run(command, input=input_.encode('utf-8'),
+               stdout=PIPE, stderr=PIPE)
+    if proc.returncode != 0:
+        raise BlastError('{} failed: {}'.format(
+            command[0], proc.stderr.decode('utf-8', 'replace').strip()))
+    return proc.stdout
+
+
+@contextmanager
+def lock_databases(operation):
+    """Keep queries away from databases that are being rebuilt"""
+    folder = os.path.dirname(app.config['BLAST_DB_MAIN'])
+    os.makedirs(folder, exist_ok=True)
+    with open(os.path.join(folder, 'lock'), 'w') as fp:
+        fcntl.flock(fp, operation)
+        yield
+
+
 def rmdb(dbname):
     for filename in glob.glob('{}.*'.format(dbname)):
         os.remove(filename)
 
 
 def mkdb(title, dbpath, fasta_text):
-    p = Popen([app.config['CMD_MAKEBLASTDB'], '-in', '-',
-               '-dbtype', 'nucl', '-out', dbpath,
-               '-title', title, '-parse_seqids'],
-              stdout=PIPE, stderr=PIPE, stdin=PIPE)
-    return p.communicate(input=fasta_text.encode('utf-8'))
+    with lock_databases(fcntl.LOCK_EX):
+        rmdb(dbpath)
+        if not fasta_text:
+            return b'No sequences for ' + os.path.basename(dbpath).encode()
+        return run_blast(
+            [app.config['CMD_MAKEBLASTDB'], '-in', '-',
+             '-dbtype', 'nucl', '-out', dbpath,
+             '-title', title, '-parse_seqids'], fasta_text)
 
 
 def makeblastdb_main():
-    rmdb(app.config['BLAST_DB_MAIN'])
     datelimit = datetime.now(pytz.utc).replace(
         hour=0, minute=0, second=0, microsecond=0)
     profmindate = datelimit - timedelta(days=90)
@@ -240,7 +274,6 @@ def makeblastdb_main():
 
 
 def makeblastdb_incr():
-    rmdb(app.config['BLAST_DB_INCR'])
     datelimit = datetime.now(pytz.utc).replace(
         hour=0, minute=0, second=0, microsecond=0)
     sequences = (
@@ -267,18 +300,16 @@ def db_exists(dbname):
 
 
 def query_sequence(naseq, min_pident=98.5, limit=100):
-    dbs = []
-    for db in (app.config['BLAST_DB_MAIN'], app.config['BLAST_DB_INCR']):
-        if db_exists(db):
-            dbs.append(db)
-    p = Popen(['blastn', '-db', ' '.join(dbs),
-               '-max_target_seqs', str(limit), '-evalue', '1e-50',
-               '-num_threads', '4', '-perc_identity', str(min_pident),
-               '-outfmt', '6 sacc pident length mismatch'],
-              stdout=PIPE, stderr=PIPE, stdin=PIPE)
-    stdout, stderr = p.communicate(input=naseq.encode('utf-8'))
-    stdout = stdout.decode('utf-8')
-    results = sorted(
-        [_process_line(line) for line in stdout.splitlines()],
+    with lock_databases(fcntl.LOCK_SH):
+        dbs = [db for db in (app.config['BLAST_DB_MAIN'],
+                             app.config['BLAST_DB_INCR']) if db_exists(db)]
+        if not dbs:
+            return []
+        stdout = run_blast(
+            ['blastn', '-db', ' '.join(dbs),
+             '-max_target_seqs', str(limit), '-evalue', '1e-50',
+             '-num_threads', '4', '-perc_identity', str(min_pident),
+             '-outfmt', '6 sacc stitle pident length mismatch'], naseq)
+    return sorted(
+        [_process_line(line) for line in stdout.decode('utf-8').splitlines()],
         key=lambda k: -k.pident)
-    return results

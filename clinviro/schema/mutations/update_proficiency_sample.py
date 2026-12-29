@@ -48,8 +48,8 @@ class UpdateProficiencySample(graphene.ClientIDMutation):
     @staticmethod
     @login_required
     def mutate_and_get_payload(root, info, **input_):
-        profsample = (models.ProficiencySample
-                      .query.get(get_numeric_id(input_['id'])))
+        profsample = db.session.get(
+            models.ProficiencySample, get_numeric_id(input_['id']))
         payload = {
             'proficiency_sample_id': profsample.id,
             'changed_fields': []

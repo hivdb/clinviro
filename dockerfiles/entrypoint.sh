@@ -10,6 +10,9 @@ if [[ "$USE_SSL" == "https" ]]; then
     NGINX_SITE_CONF="/app/nginx.vh.clinviro.conf.template"
 fi
 
+# Cron starts its jobs without the environment of the container
+(umask 077; export -p > /run/clinviro.env)
+
 sleep 2;
 while ! echo exit | nc db 5432; do sleep 2; done
 flask db upgrade

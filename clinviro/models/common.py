@@ -31,3 +31,17 @@ def escape_like_query(pattern, escape='\\'):
     return (pattern
             .replace('%', escape + '%')
             .replace('_', escape + '_'))
+
+
+def edit_distance(left, right):
+    """Levenshtein distance of two short texts"""
+    previous = range(len(right) + 1)
+    for i, lchar in enumerate(left, 1):
+        current = [i]
+        for j, rchar in enumerate(right, 1):
+            current.append(min(
+                previous[j] + 1,
+                current[j - 1] + 1,
+                previous[j - 1] + (lchar != rchar)))
+        previous = current
+    return previous[-1]

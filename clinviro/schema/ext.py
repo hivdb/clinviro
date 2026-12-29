@@ -1,5 +1,5 @@
 # ClinViro
-# Copyright (C) 2017 Stanford HIVDB team.
+# Copyright (C) 2018 Stanford HIVDB team.
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -14,39 +14,16 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-from flask import current_app as app
-
-from graphene import Enum
-from graphene.types import String
 from graphene.types.json import JSONString
-from graphene.types.datetime import Date
-from graphene_sqlalchemy.converter import (get_column_doc,
-                                           convert_sqlalchemy_type)
+from graphene_sqlalchemy.converter import (convert_sqlalchemy_type,
+                                           set_non_null_many_relationships)
+from graphene_sqlalchemy.utils import column_type_eq
 from depot.fields.sqlalchemy import UploadedFileField
-from sqlalchemy_utils import ChoiceType, EmailType
+
+# keep the schema the frontend was built for
+set_non_null_many_relationships(False)
 
 
-@convert_sqlalchemy_type.register(app.db.Date)
-def convert_column_to_datetime(type, column, registry=None):
-    return Date
-
-
-@convert_sqlalchemy_type.register(app.db.JSON)
-@convert_sqlalchemy_type.register(UploadedFileField)
-def convert_json_column_to_string(type, column, registry=None):
+@convert_sqlalchemy_type.register(column_type_eq(UploadedFileField))
+def convert_uploaded_file_to_string(type_arg, **kwargs):
     return JSONString
-
-
-@convert_sqlalchemy_type.register(EmailType)
-def convert_email_column_to_string(type, column, registry=None):
-    return String
-
-
-@convert_sqlalchemy_type.register(ChoiceType)
-def convert_column_to_enum(type, column, registry=None):
-    """A bug from graphene_sqlalchemy prevented any Enum
-
-    The Enum class must be instantiated here
-    """
-    name = '{}_{}'.format(column.table.name, column.name).upper()
-    return Enum(name, type.choices, description=get_column_doc(column))

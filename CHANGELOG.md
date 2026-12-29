@@ -1,5 +1,11 @@
 ## 0.3.3-dev
 
+- Upgraded the backend to Python 3.13, Flask 3.1, SQLAlchemy 2.0, Graphene 3.4 and Debian 13. The GraphQL schema and the database are unchanged.
+- Added regression tests of the backend.
+- Added the command `flask hash-password`.
+- Fixed PDF reports failing when a name or note contained `&` or `<`.
+- Fixed errors of BLAST being ignored, which disabled the detection of similar sequences.
+- Fixed the scheduled jobs of the Docker image, which did not get the environment variables.
 - Changed proficiency sample edit form label "Source" to "First name/Source".
 - Display user email who generated the current report on QC report.
 - Display filename on QC report of proficiency sample.

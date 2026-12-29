@@ -61,11 +61,9 @@ def create_index(autoremove):
             pass
     es.indices.create(
         index=INDEX,
-        body={
-            'mappings': {
-                'properties': {
-                    'name': {'type': 'text'}
-                }
+        mappings={
+            'properties': {
+                'name': {'type': 'text'}
             }
         }
     )

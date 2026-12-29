@@ -17,9 +17,9 @@
 import graphene
 from graphene import relay
 from graphene.types.datetime import DateTime
-from graphene_sqlalchemy import SQLAlchemyObjectType, SQLAlchemyConnectionField
 from flask import current_app as app
 
+from .fields import ConnectionField, RecordType
 from .utils import (split_person_name,
                     prefixed_with,
                     query_column_between)
@@ -28,7 +28,7 @@ db = app.db
 models = app.models
 
 
-class Patient(SQLAlchemyObjectType):
+class Patient(RecordType):
     id = graphene.ID(description='Alias of ptnum', required=True)
 
     class Meta:
@@ -36,11 +36,11 @@ class Patient(SQLAlchemyObjectType):
         interfaces = (relay.Node, )
 
 
-class PatientsField(SQLAlchemyConnectionField):
+class PatientsField(ConnectionField):
 
     def __init__(self):
-        super(PatientsField, self).__init__(
-            Patient,
+        super().__init__(
+            Patient.connection,
             ptnums=graphene.List(graphene.ID),
             name_prefix=graphene.String(),
             name_fuzzymatch=graphene.String(),

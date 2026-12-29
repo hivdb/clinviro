@@ -16,26 +16,26 @@
 
 import graphene
 from graphene import relay
-from graphene_sqlalchemy import SQLAlchemyObjectType, SQLAlchemyConnectionField
 from flask import current_app as app
 
+from .fields import ConnectionField, RecordType
 from .utils import split_person_name, prefixed_with
 
 db = app.db
 models = app.models
 
 
-class Physician(SQLAlchemyObjectType):
+class Physician(RecordType):
     class Meta:
         model = app.models.Physician
         interfaces = (relay.Node, )
 
 
-class PhysiciansField(SQLAlchemyConnectionField):
+class PhysiciansField(ConnectionField):
 
     def __init__(self):
-        super(PhysiciansField, self).__init__(
-            Physician,
+        super().__init__(
+            Physician.connection,
             name_prefix=graphene.String(),
             contextual_ptnum=graphene.ID()
         )

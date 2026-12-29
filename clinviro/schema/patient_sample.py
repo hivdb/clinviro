@@ -15,16 +15,16 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 import graphene
-from graphene_sqlalchemy import SQLAlchemyObjectType
 from flask import current_app as app
 
+from .fields import RecordType
 from .report import Report
 
 db = app.db
 models = app.models
 
 
-class PatientSample(SQLAlchemyObjectType):
+class PatientSample(RecordType):
     physician_id = graphene.ID(
         description=models.PatientSample.physician_id.doc,
         required=not models.PatientSample.physician_id.nullable)

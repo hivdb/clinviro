@@ -1,11 +1,14 @@
 clinviro-frontend/build: $(shell find clinviro-frontend -not -path "clinviro-frontend/build/*" -a -not -path "clinviro-frontend/node_modules/*" -a -type f)
 	@cd clinviro-frontend && yarn install && yarn build
 
+# the platform of the production server, emulated on Apple Silicon
+PLATFORM ?= linux/amd64
+
 force-build:
-	@DOCKER_BUILDKIT=1 docker build . --platform linux/amd64 --force-rm --no-cache -t hivdb/clinviro:latest
+	@DOCKER_BUILDKIT=1 docker build . --platform $(PLATFORM) --force-rm --no-cache -t hivdb/clinviro:latest
 
 build: requirements.txt
-	@DOCKER_BUILDKIT=1 docker build . --platform linux/amd64 -t hivdb/clinviro:latest
+	@DOCKER_BUILDKIT=1 docker build . --platform $(PLATFORM) -t hivdb/clinviro:latest
 
 # following are development commands, do not use them in production
 # use docker image instead!
@@ -71,11 +74,17 @@ run-frontend: sync-schema
 	@cd clinviro-frontend; yarn start
 
 _run:
-	@pipenv run gunicorn -w 4 -b 127.0.0.1:4999 -b '[::1]:4999' --worker-class aiohttp.worker.GunicornWebWorker clinviro:aioapp
+	@pipenv run gunicorn -w 4 -b 127.0.0.1:4999 -b '[::1]:4999' clinviro:app
 
 requirements.txt: Pipfile Pipfile.lock
-	@pipenv lock --requirements > requirements.txt
+	@(echo '# Generated from Pipfile.lock by `make requirements.txt`'; pipenv requirements) > requirements.txt
 
 run: sync-blastdb sync-schema _run
 
-.PHONY: force-build build console devdb psql-devdb dumpdb psql-devdb-migrate dumpdb-without-patients blastdb shell run _run init_devdb
+test-services:
+	@docker compose -f tests/docker-compose.yml up -d --wait
+
+test: test-services
+	@pipenv run pytest
+
+.PHONY: force-build build test test-services console devdb psql-devdb dumpdb psql-devdb-migrate dumpdb-without-patients blastdb shell run _run init_devdb

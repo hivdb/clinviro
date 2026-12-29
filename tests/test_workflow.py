@@ -200,6 +200,7 @@ def test_first_samples(api, sequences, expect):
     ids['visit_a2'] = results[2]['patientVisit']['id']
     ids['visit_c'] = results[3]['patientVisit']['id']
     ids['sample_a1'] = results[0]['patientSample']['id']
+    ids['sample_a_in'] = results[1]['patientSample']['id']
     ids['sample_a2'] = results[2]['patientSample']['id']
     ids['sample_c'] = results[3]['patientSample']['id']
     expect('first-samples', results)
@@ -296,6 +297,7 @@ def test_proficiency_samples(api, sequences, expect):
     ]
     uid = results[2]['proficiencySample']['id']
     ids['prof'] = uid
+    ids['prof_in'] = results[3]['proficiencySample']['id']
     results += [
         api.query('one-proficiency-sample', id=uid),
         api.mutate('updateProficiencySample', id=uid, **fields(
@@ -478,34 +480,48 @@ def read_pdf(content):
     return [' '.join(page.split()) for page in pages if page.strip()]
 
 
-@at('2026-03-04 18:10:00')
-@pytest.mark.parametrize('name', [
-    'sample_a1', 'sample_a2', 'sample_a4', 'sample_c'])
-def test_report_files(api, expect, name):
-    """Download the reports the way the frontend does"""
-    visits = api.query('daily-reports', first=1, sampleIds=[ids[name]])
-    samples = visits['patientVisits']['edges'][0]['node']['samples']
-    sample, = [s for s in samples if s['id'] == ids[name]]
+def download(api, reports):
+    """Fetch reports the way the frontend does"""
     result = {}
-    for report in sample['latestReports']:
+    for report in reports:
         stored = json.loads(report['content'])
         path = '/depot/' + stored['path']
         response = api.browser.get(path)
         assert response.status_code == 200
         content = response.data
-        download = api.browser.get(path + '?download=1')
-        assert download.data == content
+        saved = api.browser.get(path + '?download=1')
+        assert saved.data == content
         kind = report['contentType']
         result[kind] = {
             'headers': [response.headers.get(key) for key in (
                 'Content-Type', 'Content-Disposition')],
-            'download': download.headers.get('Content-Disposition'),
+            'download': saved.headers.get('Content-Disposition'),
             'content': {
                 'docx': read_docx, 'pdf': read_pdf, 'json': json.loads,
                 'txt': lambda data: data.decode('utf-8').splitlines()
             }[kind](content)}
+    return result
+
+
+@at('2026-03-04 18:10:00')
+@pytest.mark.parametrize('name', [
+    'sample_a1', 'sample_a_in', 'sample_a2', 'sample_a4', 'sample_c'])
+def test_report_files(api, expect, name):
+    visits = api.query('daily-reports', first=1, sampleIds=[ids[name]])
+    samples = visits['patientVisits']['edges'][0]['node']['samples']
+    sample, = [s for s in samples if s['id'] == ids[name]]
+    result = download(api, sample['latestReports'])
     assert sorted(result) == ['docx', 'json', 'pdf', 'txt']
     expect('files-' + name, result)
+
+
+@at('2026-03-04 18:15:00')
+def test_proficiency_report_files(api, expect):
+    result = api.query('one-proficiency-sample', id=ids['prof_in'])
+    sample = result['proficiencySamples']['edges'][0]['node']
+    result = download(api, sample['reports'])
+    assert sorted(result) == ['json', 'pdf']
+    expect('files-prof_in', result)
 
 
 @at('2026-03-04 18:20:00')
