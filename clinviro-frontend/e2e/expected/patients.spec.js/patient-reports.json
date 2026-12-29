@@ -1,0 +1,427 @@
+[
+ {
+  "step": "reports",
+  "url": "/patients/patient-101/visits/502/sample-902/reports",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patientView visitView reports Download resistance reports List, download and re-generate patient resistance reports.",
+   "Patient name:",
+   "Testkirk, James T DOB:",
+   "03/22/1973 MRN:",
+   "20000002 Accession #:",
+   "26X-010VI0002 Test code:",
+   "AVRT Collected on:",
+   "01/10/2026 PDF MS Word Plain Text QC report Generate Report Add disclaimer for re-generated report Below lists all historical reports that generated for current viewing sample:",
+   "Version PDF MS Word Plain Text QC report 01/13/2026 09:05 01/12/2026 09:05"
+  ],
+  "fields": [
+   [
+    "is_regenerated_report",
+    true
+   ]
+  ],
+  "buttons": [
+   [
+    "Generate Report"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/502/sample-902"
+   ],
+   [
+    "View reports",
+    "/patients/patient-101/visits/502/sample-902/reports"
+   ],
+   [
+    "PDF",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "MS Word",
+    "/depot/patient-902b.docx",
+    "_blank"
+   ],
+   [
+    "Plain Text",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "QC report",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902b.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.docx",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902b.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.docx",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.txt?download=1"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902a.json",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "patientVisits({\"first\":1,\"ids\":[\"502\"]})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "not confirmed",
+  "url": "/patients/patient-101/visits/502/sample-902/reports",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patientView visitView reports Download resistance reports List, download and re-generate patient resistance reports.",
+   "Patient name:",
+   "Testkirk, James T DOB:",
+   "03/22/1973 MRN:",
+   "20000002 Accession #:",
+   "26X-010VI0002 Test code:",
+   "AVRT Collected on:",
+   "01/10/2026 PDF MS Word Plain Text QC report Generate Report Add disclaimer for re-generated report Below lists all historical reports that generated for current viewing sample:",
+   "Version PDF MS Word Plain Text QC report 01/13/2026 09:05 01/12/2026 09:05"
+  ],
+  "fields": [
+   [
+    "is_regenerated_report",
+    true
+   ]
+  ],
+  "buttons": [
+   [
+    "Generate Report"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/502/sample-902"
+   ],
+   [
+    "View reports",
+    "/patients/patient-101/visits/502/sample-902/reports"
+   ],
+   [
+    "PDF",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "MS Word",
+    "/depot/patient-902b.docx",
+    "_blank"
+   ],
+   [
+    "Plain Text",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "QC report",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902b.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.docx",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902b.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.docx",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.txt?download=1"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902a.json",
+    "_blank"
+   ]
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "This operation will regenerate a new version of report for current viewing sample. All old reports will be still kept in the list below. Click \"OK\" to continue."
+   ]
+  ]
+ },
+ {
+  "step": "generated",
+  "url": "/patients/patient-101/visits/502/sample-902/reports",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patientView visitView reports Download resistance reports List, download and re-generate patient resistance reports.",
+   "Patient name:",
+   "Testkirk, James T DOB:",
+   "03/22/1973 MRN:",
+   "20000002 Accession #:",
+   "26X-010VI0002 Test code:",
+   "AVRT Collected on:",
+   "01/10/2026 PDF MS Word Plain Text QC report Generate Report Add disclaimer for re-generated report Below lists all historical reports that generated for current viewing sample:",
+   "Version PDF MS Word Plain Text QC report 01/15/2026 12:00 01/13/2026 09:05 01/12/2026 09:05"
+  ],
+  "fields": [
+   [
+    "is_regenerated_report",
+    false
+   ]
+  ],
+  "buttons": [
+   [
+    "Generate Report"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/502/sample-902"
+   ],
+   [
+    "View reports",
+    "/patients/patient-101/visits/502/sample-902/reports"
+   ],
+   [
+    "PDF",
+    "/depot/patient_sample-902-generated.pdf",
+    "_blank"
+   ],
+   [
+    "MS Word",
+    "/depot/patient_sample-902-generated.docx",
+    "_blank"
+   ],
+   [
+    "Plain Text",
+    "/depot/patient_sample-902-generated.txt?download=1"
+   ],
+   [
+    "QC report",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient_sample-902-generated.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient_sample-902-generated.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient_sample-902-generated.docx",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient_sample-902-generated.txt?download=1"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient_sample-902-generated.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.docx",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902b.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.docx",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/patient-902a.txt?download=1"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fpatient-902a.json",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "patientVisits({\"first\":1,\"ids\":[\"502\"]})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})"
+  ],
+  "mutations": [
+   [
+    "generateReport",
+    {
+     "isRegeneratedReport": false,
+     "type": "patient_sample",
+     "uid": "902"
+    }
+   ]
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "This operation will regenerate a new version of report for current viewing sample. All old reports will be still kept in the list below. Click \"OK\" to continue."
+   ]
+  ]
+ }
+]

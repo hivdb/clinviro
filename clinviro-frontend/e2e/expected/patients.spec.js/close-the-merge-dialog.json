@@ -1,0 +1,108 @@
+[
+ {
+  "step": "closed with the button",
+  "url": "/patients/patient-101",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patient View patient infomation View and/or edit patient infomation.",
+   "Fullname:Testkirk, James T (edit) MRNs:",
+   "10000001 (merge to) 20000002 (merge to) 30000003 (remove) + DOB:03/22/1973 (edit) Add new sample MRN:",
+   "12345678 Physician:",
+   "McCoy, Leonard clinic:",
+   "Starfleet Medical Collected on:",
+   "2347-06-18 To boldly go where no man has gone before.",
+   "select this visit MRN:",
+   "20000002 Physician:",
+   "Crusher, Beverly Clinic:",
+   "Sickbay Collected on:",
+   "01/10/2026 2 samples:",
+   "AVRT, AVIN select this visit MRN:",
+   "10000001 Physician:",
+   "McCoy, Leonard Clinic:",
+   "Starfleet Medical Collected on:",
+   "02/01/2025 1 sample:",
+   "AVRT"
+  ],
+  "fields": [
+   [
+    "mrid",
+    "",
+    "(000000000000000)"
+   ]
+  ],
+  "buttons": [
+   [
+    "+"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(merge to)",
+    "#"
+   ],
+   [
+    "(merge to)",
+    "#"
+   ],
+   [
+    "(remove)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "select this visit",
+    "/patients/patient-101/visits/502"
+   ],
+   [
+    "select this visit",
+    "/patients/patient-101/visits/501"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "userAuthenticated({})"
+  ]
+ }
+]

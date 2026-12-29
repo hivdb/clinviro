@@ -1,0 +1,418 @@
+[
+ {
+  "step": "all",
+  "url": "/patients",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
+   "Select a visit to open 02/01/2025 01/10/2026 View 102 Testuhura Nyota UNKNOWN 40000004 06/01/2024 00:00 1 time:",
+   "Select a visit to open 05/06/2010 View 103 Testsulu Hikaru 12/31/1980 50000005 12/31/2025 15:59 0 time:",
+   "Select a visit to open View"
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    ""
+   ],
+   [
+    "mrid",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ],
+   [
+    "View",
+    "/patients/patient-101"
+   ],
+   [
+    "View",
+    "/patients/patient-102"
+   ],
+   [
+    "View",
+    "/patients/patient-103"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":50})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "by name",
+  "url": "/patients?name_fuzzymatch=testk",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
+   "Select a visit to open 02/01/2025 01/10/2026 View"
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    "testk"
+   ],
+   [
+    "mrid",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ],
+   [
+    "View",
+    "/patients/patient-101"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":50,\"nameFuzzymatch\":\"testk\"})"
+  ]
+ },
+ {
+  "step": "by MRN",
+  "url": "/patients?mrid=40000004",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 102 Testuhura Nyota UNKNOWN 40000004 06/01/2024 00:00 1 time:",
+   "Select a visit to open 05/06/2010 View"
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    ""
+   ],
+   [
+    "mrid",
+    "40000004"
+   ],
+   [
+    "patientVisitId",
+    ""
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ],
+   [
+    "View",
+    "/patients/patient-102"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":50,\"mrid\":\"40000004\"})"
+  ]
+ },
+ {
+  "step": "no result",
+  "url": "/patients?mrid=123",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample No result was found."
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    ""
+   ],
+   [
+    "mrid",
+    "123"
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":50,\"mrid\":\"123\"})"
+  ]
+ },
+ {
+  "step": "from the address",
+  "url": "/patients?name_fuzzymatch=testk&first=1",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
+   "Select a visit to open 02/01/2025 01/10/2026 View"
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    "testk"
+   ],
+   [
+    "mrid",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ],
+   [
+    "View",
+    "/patients/patient-101"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":1,\"nameFuzzymatch\":\"testk\"})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "open a visit",
+  "url": "/patients/patient-101/visits/501",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patientView visit This sample has been approved or auto-approved for reporting out.",
+   "View patient visit & sample View and/or edit patient visit & sample.",
+   "Download Report Fullname:Testkirk, James T MRN:10000001 DOB:03/22/1973 Collected on:02/01/2025 Received on:02/02/2025 Accession #:25X-032VI0001 Physician:McCoy, Leonard Clinic:Starfleet Medical Test code:AVRT Sequence:Detail...",
+   "old.fasta Genes:PR, RT Subtype:B Notes for physician:",
+   "First sample.",
+   "Laboratory notes:",
+   "(empty) Add new sample MRN:",
+   "12345678 Physician:",
+   "McCoy, Leonard clinic:",
+   "Starfleet Medical Collected on:",
+   "2347-06-18 To boldly go where no man has gone before."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Detail..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/501"
+   ],
+   [
+    "Download Report",
+    "/patients/patient-101/visits/501/sample-901/reports"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "patientVisits({\"first\":1,\"ids\":[\"501\"]})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "physicians({\"contextualPtnum\":\"101\",\"first\":5000})"
+  ]
+ }
+]

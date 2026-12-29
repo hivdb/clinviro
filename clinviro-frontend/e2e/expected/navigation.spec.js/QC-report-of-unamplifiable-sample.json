@@ -1,0 +1,72 @@
+[
+ {
+  "step": "report",
+  "url": "/quality-control-report?data_url=/depot/patient-903.json",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS Quality Control Report Further review is required.",
+   "Note:",
+   "this regenerated report was not the original report.",
+   "Algorithm:",
+   "N/A Generated at:",
+   "01/15/2026 12:00 Last name:",
+   "Testkirk First name:",
+   "James T DOB:",
+   "03/22/1973 Physician:",
+   "Crusher, Beverly Clinic:",
+   "Sickbay Accession #:",
+   "26X-010VI0002 (new patient) MRN:",
+   "20000002 Filename:",
+   "N/A Test code:",
+   "AVIN Received on:",
+   "01/11/2026 Collected on:",
+   "01/10/2026 No results obtained No DNA band was obtained following viral RNA extraction and RT-PCR.",
+   "This usually occurs as a result of the sample having a low virus load.",
+   "It occurs less commonly as a result of viral RNA degradation in transit.",
+   "Whole blood sample must be spun within 6 hours of collection, and room temperature plasma received within 24 hours.",
+   "Frozen plasma (<20 deg.",
+   "Celsius or dry ice) is stable.",
+   "The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 integrase.",
+   "Mutations are defined as differences from the wildtype consensus B reference sequence.",
+   "The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance.",
+   "The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines).",
+   "A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/.",
+   "Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304.",
+   "This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory.",
+   "It has not been cleared or approved by the U.S.",
+   "Food and Drug Administration.",
+   "Such approval is not required for tests validated by the performing laboratory."
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ }
+]

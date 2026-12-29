@@ -1,0 +1,1074 @@
+[
+ {
+  "step": "invalid sequence",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Fullname:, MRN:",
+   "Select...",
+   "DOB:",
+   "Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "AVIN × Sequence:Upload...",
+   "Unamplifiable Choose FASTA file or paste sequence here.",
+   "Choose File Error:",
+   "Invalid sequence detected.",
+   "Reset Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & SubmitReset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVIN"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "upload_filename",
+    "",
+    "(No file chosen)"
+   ],
+   [
+    "sequence",
+    "not a sequence"
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "close"
+   ],
+   [
+    "Choose File"
+   ],
+   [
+    "Reset"
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"first\":5000})",
+   "physicians({\"first\":5000})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "two sequences for another test code",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Fullname:, MRN:",
+   "Select...",
+   "DOB:",
+   "Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "AVIN × Sequence:Upload...",
+   "Unamplifiable Choose FASTA file or paste sequence here.",
+   "Choose File Warning:",
+   "More than one sequences were found.",
+   "Only the first sequence will be uploaded.",
+   "Warning:",
+   "Input sequence doesn't match current selected test code AVIN.",
+   "Gene(s):",
+   "PR, RT Subtype:",
+   "B (2.30%) UploadReset Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & SubmitReset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVIN"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "upload_filename",
+    "",
+    "(No file chosen)"
+   ],
+   [
+    "sequence",
+    ">a\nCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT\n>b\nTTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGA"
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "close"
+   ],
+   [
+    "Choose File"
+   ],
+   [
+    "Upload"
+   ],
+   [
+    "Reset"
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ]
+ },
+ {
+  "step": "warnings not confirmed",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:, Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This field is required.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Error:",
+   "This field is required.",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "AVIN × Sequence:Upload...",
+   "Unamplifiable Choose FASTA file or paste sequence here.",
+   "Choose File Warning:",
+   "More than one sequences were found.",
+   "Only the first sequence will be uploaded.",
+   "Warning:",
+   "Input sequence doesn't match current selected test code AVIN.",
+   "Gene(s):",
+   "PR, RT Subtype:",
+   "B (2.30%) UploadReset Error:",
+   "Sequence field is required for an amplifiable sample.",
+   "Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & SubmitReset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVIN"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "upload_filename",
+    "",
+    "(No file chosen)"
+   ],
+   [
+    "sequence",
+    ">a\nCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT\n>b\nTTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGATTTTTAGATGGA"
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "close"
+   ],
+   [
+    "Choose File"
+   ],
+   [
+    "Upload"
+   ],
+   [
+    "Reset"
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "There are unsolved warning messages. Please confirm to ignore them."
+   ]
+  ]
+ },
+ {
+  "step": "reset",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:, Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This field is required.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Error:",
+   "This field is required.",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "AVIN × Sequence:Upload...",
+   "Unamplifiable Choose FASTA file or paste sequence here.",
+   "Choose File Close Error:",
+   "Sequence field is required for an amplifiable sample.",
+   "Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & SubmitReset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVIN"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "upload_filename",
+    "",
+    "(No file chosen)"
+   ],
+   [
+    "sequence",
+    ""
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "close"
+   ],
+   [
+    "Choose File"
+   ],
+   [
+    "Close"
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ]
+ },
+ {
+  "step": "mismatched sequence",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:, Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This field is required.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Error:",
+   "This field is required.",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "AVIN × Sequence:Upload...",
+   "Untitled sequence (×) Genes:PR, RT mismatched test code Subtype:B (2.30%) Notes for physician:",
+   "Laboratory notes:",
+   "Preview & SubmitReset I found 4 similar sequences:",
+   "Patient:",
+   "Testkirk, James T (DOB:",
+   "03/22/1973) MRN:",
+   "20000002 Accession #:",
+   "26X-010VI0002 (Test code:",
+   "AVRT) Received on:",
+   "01/11/2026 Distance:",
+   "0.50% Patient:",
+   "Testuhura, Nyota MRN:",
+   "40000004 Accession #:",
+   "10X-126VI0004 (Test code:",
+   "PR) Received on:",
+   "05/07/2010 Distance:",
+   "0.50% Pos ANCHOR control Lot #:",
+   "262228 Test code:",
+   "AVRT Entered at:",
+   "01/05/2026 10:00 Distance:",
+   "0.88% CAP:",
+   "2026-A-01 Accession #:",
+   "26X-005VI0011 Test code:",
+   "AVRT Received on:",
+   "01/05/2026 Distance:",
+   "1.25%"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVIN"
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ],
+   [
+    "(×)",
+    "#"
+   ]
+  ],
+  "queries": [
+   "similarSequences({\"naseq\":\"CCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT\",\"removePositiveControls\":false})"
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "There are unsolved warning messages. Please confirm to ignore them."
+   ]
+  ]
+ },
+ {
+  "step": "cleared",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:, Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This field is required.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Error:",
+   "This field is required.",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "AVIN × Sequence:Upload...",
+   "Unamplifiable Error:",
+   "Sequence field is required for an amplifiable sample.",
+   "Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & SubmitReset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVIN"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ]
+ },
+ {
+  "step": "file with two sequences",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:, Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This field is required.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Error:",
+   "This field is required.",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "AVIN × Sequence:Upload...",
+   "Unamplifiable Choose FASTA file or paste sequence here.",
+   "Choose File Warning:",
+   "More than one sequences were found.",
+   "Only the first sequence will be uploaded.",
+   "Warning:",
+   "Input sequence doesn't match current selected test code AVIN.",
+   "Gene(s):",
+   "PR, RT Subtype:",
+   "B (2.30%) UploadReset Error:",
+   "Sequence field is required for an amplifiable sample.",
+   "Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & SubmitReset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVIN"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "upload_filename",
+    "two.fasta"
+   ],
+   [
+    "sequence",
+    ">a\nCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT\n>b\nACGT"
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "close"
+   ],
+   [
+    "Choose File"
+   ],
+   [
+    "Upload"
+   ],
+   [
+    "Reset"
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ]
+ }
+]

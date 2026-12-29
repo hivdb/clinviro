@@ -1,0 +1,292 @@
+[
+ {
+  "step": "not confirmed",
+  "url": "/patients/patient-101/visits/502/sample-902",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patientView visit This sample has been approved or auto-approved for reporting out.",
+   "View patient visit & sample View and/or edit patient visit & sample.",
+   "Download Report Fullname:Testkirk, James T MRN:20000002 (edit) DOB:03/22/1973 Collected on:01/10/2026 (edit) Received on:01/11/2026 (edit) Accession #:26X-010VI0002 (edit) Physician:Crusher, Beverly (edit) Clinic:Sickbay (edit) Test code:AVRT (edit) Sequence:Upload...",
+   "new.fasta (×) Genes:PR, RT Subtype:B Notes for physician ():",
+   "Line one.",
+   "Line two.",
+   "(edit) Laboratory notes:",
+   "Lab line.",
+   "(edit) There is one more extra sample collected on the same day.",
+   "Add new sample MRN:",
+   "12345678 Physician:",
+   "McCoy, Leonard clinic:",
+   "Starfleet Medical Collected on:",
+   "2347-06-18 To boldly go where no man has gone before.",
+   "select · remove Accession:",
+   "26X-010VI0003 Test code:",
+   "AVIN Subtype:",
+   "unamplifiable Received on:",
+   "01/12/2026"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/502"
+   ],
+   [
+    "Download Report",
+    "/patients/patient-101/visits/502/sample-902/reports"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(×)",
+    "#"
+   ],
+   [
+    "Rerefresh physician notes",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "select",
+    "#"
+   ],
+   [
+    "remove",
+    "#"
+   ]
+  ],
+  "queries": [
+   "clinics({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "patientVisits({\"first\":1,\"ids\":[\"502\"]})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "physicians({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "userAuthenticated({})"
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "Please confirm to regenerate the physician notes. Previous notes (if exists) will be replaced and lost if the change was submitted."
+   ]
+  ]
+ },
+ {
+  "step": "refreshed",
+  "url": "/patients/patient-101/visits/502/sample-902",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patientView visit This sample has been approved or auto-approved for reporting out.",
+   "View patient visit & sample View and/or edit patient visit & sample.",
+   "Download Report Fullname:Testkirk, James T MRN:20000002 (edit) DOB:03/22/1973 Collected on:01/10/2026 (edit) Received on:01/11/2026 (edit) Accession #:26X-010VI0002 (edit) Physician:Crusher, Beverly (edit) Clinic:Sickbay (edit) Test code:AVRT (edit) Sequence:Upload...",
+   "new.fasta (×) Genes:PR, RT Subtype:B Notes for physician ():",
+   "Additional drug-resistance mutations found in previous sequences but not in the current sequence:",
+   "PR Major mutation:",
+   "- 90M:",
+   "Made-up comment about 90M.",
+   "NRTI mutations:",
+   "- 69_:",
+   "Made-up comment about 69_.",
+   "- 184I:",
+   "Made-up comment about 184I.",
+   "(edit) Laboratory notes:",
+   "Lab line.",
+   "(edit) Preview & SubmitReset There is one more extra sample collected on the same day.",
+   "Add new sample MRN:",
+   "12345678 Physician:",
+   "McCoy, Leonard clinic:",
+   "Starfleet Medical Collected on:",
+   "2347-06-18 To boldly go where no man has gone before.",
+   "select · remove Accession:",
+   "26X-010VI0003 Test code:",
+   "AVIN Subtype:",
+   "unamplifiable Received on:",
+   "01/12/2026"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/502"
+   ],
+   [
+    "Download Report",
+    "/patients/patient-101/visits/502/sample-902/reports"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(×)",
+    "#"
+   ],
+   [
+    "Rerefresh physician notes",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "select",
+    "#"
+   ],
+   [
+    "remove",
+    "#"
+   ]
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "Please confirm to regenerate the physician notes. Previous notes (if exists) will be replaced and lost if the change was submitted."
+   ]
+  ]
+ }
+]

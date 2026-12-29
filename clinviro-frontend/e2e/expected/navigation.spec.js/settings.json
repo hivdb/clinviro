@@ -1,0 +1,289 @@
+[
+ {
+  "step": "settings",
+  "url": "/users/self/settings",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "You can temporarily gain the ability to perform edit operations with the upper button.",
+   "After finished your modifications, please come back here and disable this privilege.",
+   "It will also be disabled automatically after 1 hour since enabled."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Enable edit operations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "User settings",
+    "/users/self/settings"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "not confirmed",
+  "url": "/users/self/settings",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "You can temporarily gain the ability to perform edit operations with the upper button.",
+   "After finished your modifications, please come back here and disable this privilege.",
+   "It will also be disabled automatically after 1 hour since enabled."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Enable edit operations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "User settings",
+    "/users/self/settings"
+   ]
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "You are going to enable all edit operations, which can allow you to modify & delete almost any database records without any further warnings. Click \"OK\" to continue."
+   ]
+  ]
+ },
+ {
+  "step": "enabled",
+  "url": "/users/self/settings",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Disable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "You can temporarily gain the ability to perform edit operations with the upper button.",
+   "After finished your modifications, please come back here and disable this privilege.",
+   "It will also be disabled automatically after 1 hour since enabled."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Disable edit operations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "User settings",
+    "/users/self/settings"
+   ]
+  ],
+  "dialogs": [
+   [
+    "confirm",
+    "You are going to enable all edit operations, which can allow you to modify & delete almost any database records without any further warnings. Click \"OK\" to continue."
+   ]
+  ]
+ },
+ {
+  "step": "patients can be edited",
+  "url": "/patients",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
+   "Select a visit to open 02/01/2025 01/10/2026 View / Edit 102 Testuhura Nyota UNKNOWN 40000004 06/01/2024 00:00 1 time:",
+   "Select a visit to open 05/06/2010 View / Edit 103 Testsulu Hikaru 12/31/1980 50000005 12/31/2025 15:59 0 time:",
+   "Select a visit to open View / Edit"
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    ""
+   ],
+   [
+    "mrid",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ],
+   [
+    "View / Edit",
+    "/patients/patient-101"
+   ],
+   [
+    "View / Edit",
+    "/patients/patient-102"
+   ],
+   [
+    "View / Edit",
+    "/patients/patient-103"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":50})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "disabled",
+  "url": "/users/self/settings",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "You can temporarily gain the ability to perform edit operations with the upper button.",
+   "After finished your modifications, please come back here and disable this privilege.",
+   "It will also be disabled automatically after 1 hour since enabled."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Enable edit operations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "User settings",
+    "/users/self/settings"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ }
+]

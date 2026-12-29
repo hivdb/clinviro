@@ -1,0 +1,170 @@
+[
+ {
+  "step": "changed",
+  "url": "/positive-controls/posctl-301",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive control View positive control View and/or edit positive control infomation.",
+   "Download Report Note:ANCHOR control (edit) Lot number:",
+   "Test code:AVRT (edit) Sequence:Upload...",
+   "pos.fasta (×) Genes:PR, RT Laboratory notes:",
+   "Fine.",
+   "(edit) ApplyReset"
+  ],
+  "fields": [
+   [
+    "lot_number",
+    "262229"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Apply"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Positive controls",
+    "/positive-controls"
+   ],
+   [
+    "View positive control",
+    "/positive-controls/301"
+   ],
+   [
+    "Download Report",
+    "/positive-controls/posctl-301/reports"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(×)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ]
+  ],
+  "queries": [
+   "positiveControls({\"first\":1,\"ids\":[\"301\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "applied",
+  "url": "/positive-controls/posctl-301",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive control View positive control View and/or edit positive control infomation.",
+   "Download Report Note:ANCHOR control (edit) Lot number:262229 (edit) Test code:AVRT (edit) Sequence:Upload...",
+   "pos.fasta (×) Genes:PR, RT Laboratory notes:",
+   "Fine.",
+   "(edit) ApplyReset"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Apply"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Positive controls",
+    "/positive-controls"
+   ],
+   [
+    "View positive control",
+    "/positive-controls/301"
+   ],
+   [
+    "Download Report",
+    "/positive-controls/posctl-301/reports"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ],
+   [
+    "(×)",
+    "#"
+   ],
+   [
+    "(edit)",
+    "#"
+   ]
+  ]
+ }
+]

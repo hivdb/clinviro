@@ -1,0 +1,13 @@
+{
+  "name": "clinviro-e2e",
+  "private": true,
+  "description": "Browser regression tests of the ClinViro frontend, on made-up data",
+  "scripts": {
+    "test": "playwright test --update-snapshots=none",
+    "update": "playwright test --update-snapshots=all"
+  },
+  "devDependencies": {
+    "graphql": "16.11.0",
+    "playwright": "1.63.0"
+  }
+}

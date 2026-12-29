@@ -1,0 +1,368 @@
+[
+ {
+  "step": "empty form",
+  "url": "/proficiency-samples/new",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeProficiency samplesNew proficiency sample Create proficiency sample Create a new proficiency sample.",
+   "Sample:, Accession #:",
+   "Received on:",
+   "Test code:",
+   "Select...",
+   "Sequence:Upload...",
+   "Unamplifiable Genes:Need sequence Notes:",
+   "Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "source_and_name0",
+    ""
+   ],
+   [
+    "source_and_name1",
+    ""
+   ],
+   [
+    "vnum",
+    ""
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "New proficiency sample",
+    "/proficiency-samples/new"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "complete",
+  "url": "/proficiency-samples/new",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeProficiency samplesNew proficiency sample Create proficiency sample Create a new proficiency sample.",
+   "Sample:CAP, 2026-B-02 Accession #:",
+   "Received on:",
+   "Test code:",
+   "AVRT × Sequence:Upload...",
+   "cap.fasta (×) Genes:PR, RT Notes:",
+   "Laboratory notes:",
+   "Preview & SubmitReset I found 4 similar sequences:",
+   "Patient:",
+   "Testkirk, James T (DOB:",
+   "03/22/1973) MRN:",
+   "20000002 Accession #:",
+   "26X-010VI0002 (Test code:",
+   "AVRT) Received on:",
+   "01/11/2026 Distance:",
+   "0.50% Patient:",
+   "Testuhura, Nyota MRN:",
+   "40000004 Accession #:",
+   "10X-126VI0004 (Test code:",
+   "PR) Received on:",
+   "05/07/2010 Distance:",
+   "0.50% Pos ANCHOR control Lot #:",
+   "262228 Test code:",
+   "AVRT Entered at:",
+   "01/05/2026 10:00 Distance:",
+   "0.88% CAP:",
+   "2026-A-01 Accession #:",
+   "26X-005VI0011 Test code:",
+   "AVRT Received on:",
+   "01/05/2026 Distance:",
+   "1.25%"
+  ],
+  "fields": [
+   [
+    "source_and_name0",
+    "CAP"
+   ],
+   [
+    "source_and_name1",
+    "2026-B-02"
+   ],
+   [
+    "vnum",
+    "26X-013VI0020"
+   ],
+   [
+    "received_at",
+    "01/13/2026"
+   ],
+   [
+    "test_code",
+    "AVRT"
+   ],
+   [
+    "notes",
+    "A note."
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "New proficiency sample",
+    "/proficiency-samples/new"
+   ],
+   [
+    "(×)",
+    "#"
+   ]
+  ],
+  "queries": [
+   "similarSequences({\"naseq\":\"CCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT\",\"removePositiveControls\":false})"
+  ]
+ },
+ {
+  "step": "preview",
+  "url": "/quality-control-report?data_url=blob:<random>&preview=__preview_<random>",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS Quality Control Report Note:",
+   "this report is just a preview.",
+   "EVERYTHING WILL BE LOST IF YOU DO NOT SUBMIT THE FORM!",
+   "Algorithm:",
+   "HIVDB 9.8 (last updated 2025-01-05) Generated at:",
+   "01/15/2026 12:00 (by s***k@example.com) Sample ID:",
+   "2026-A-01 Source:",
+   "CAP Received on:",
+   "01/11/2026 Accession #:",
+   "26X-005VI0011 Filename:",
+   "new.fasta Sequence includes PR codons:",
+   "1 - 99 Sequence includes RT codons:",
+   "1 - 240 # of similar sequences from other persons:",
+   "1 Indel mutations:",
+   "There is no indel mutation in this sequence Subtype:",
+   "B (2.30%) Sequence Quality Assessment There are no known sequence quality issues.",
+   "Drug Resistance Interpretation:",
+   "PR PI Major Mutations:",
+   "None PR Other Mutations:",
+   "L10I Protease Inhibitors atazanavir/r (ATV/r) Susceptible Drug Resistance Interpretation:",
+   "RT NRTI Mutations:",
+   "M184V, K65R NNRTI Mutations:",
+   "None Nucleoside Reverse Transcriptase Inhibitors abacavir (ABC) Intermediate Resistance lamivudine (3TC) High-Level Resistance PR Comments There is no comment.",
+   "PR Mutation Scores PI ATV/r Total 0 RT Comments M184V is made up here.",
+   "So is K65R.",
+   "RT Mutation Scores NRTI ABC 3TC M184V 15 60 K65R + M184V 30 5 Total 45 65 Similar Sequences These are past sequences which were found < 1.5% distance from current sample.",
+   "Name Accession Received on Entered on Distance Patient:",
+   "Testuhura, Nyota MRN:",
+   "40000004 10X-126VI0004 05/07/2010 01/14/2026 10:00 0.51% Comparison between sequence of Testuhura, Nyota on 05/07/2010 and current sequence:",
+   "Codon Previous NA Previous AA Current NA Current AA PR:",
+   "10 CTC L ATC I 12 ACA T TCA S RT:",
+   "184 ATG M GTG V The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 protease and RT.",
+   "Mutations are defined as differences from the wildtype consensus B reference sequence.",
+   "The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance.",
+   "The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines).",
+   "A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/.",
+   "Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304.",
+   "This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory.",
+   "It has not been cleared or approved by the U.S.",
+   "Food and Drug Administration.",
+   "Such approval is not required for tests validated by the performing laboratory.",
+   "Submit"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Submit"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "_blank"
+   ]
+  ]
+ },
+ {
+  "step": "submitted",
+  "url": "/proficiency-samples/profsample-9000",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeProficiency samplesView proficiency sample View proficiency sample View and/or edit proficiency sample infomation.",
+   "Download Report Sample:CAP, 2026-B-02 Accession #:26X-013VI0020 Received on:01/13/2026 Test code:AVRT Sequence:Detail...",
+   "cap.fasta Genes:PR, RT Notes:",
+   "A note.",
+   "Laboratory notes:",
+   "(empty)"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Detail..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "View proficiency sample",
+    "/proficiency-samples/9000"
+   ],
+   [
+    "Download Report",
+    "/proficiency-samples/profsample-9000/reports"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":1,\"ids\":[\"9000\"]})",
+   "userAuthenticated({})"
+  ],
+  "mutations": [
+   [
+    "createProficiencySample",
+    {
+     "filename": "cap.fasta",
+     "labnotes": "",
+     "name": "2026-B-02",
+     "notes": "A note.",
+     "receivedAt": "2026-01-13",
+     "sequence": "CCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT",
+     "source": "CAP",
+     "testCode": "AVRT",
+     "vnum": "26X-013VI0020"
+    }
+   ]
+  ]
+ }
+]

@@ -1,0 +1,297 @@
+[
+ {
+  "step": "redirected",
+  "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Email:",
+   "Password:",
+   "Sign in"
+  ],
+  "fields": [
+   [
+    "email",
+    ""
+   ],
+   [
+    "password",
+    ""
+   ]
+  ],
+  "buttons": [
+   [
+    "Sign in"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN IN",
+    "/users/login"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "wrong password",
+  "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Email:",
+   "Password:",
+   "Error:",
+   "incorrect email or password Sign in"
+  ],
+  "fields": [
+   [
+    "email",
+    "Spock@example.com"
+   ],
+   [
+    "password",
+    "illogical"
+   ]
+  ],
+  "buttons": [
+   [
+    "Sign in"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN IN",
+    "/users/login"
+   ]
+  ],
+  "mutations": [
+   [
+    "loginUser",
+    {
+     "email": "spock@example.com",
+     "password": "illogical"
+    }
+   ]
+  ]
+ },
+ {
+  "step": "enter does not submit",
+  "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Email:",
+   "Password:",
+   "Error:",
+   "incorrect email or password Sign in"
+  ],
+  "fields": [
+   [
+    "email",
+    "Spock@example.com"
+   ],
+   [
+    "password",
+    "fascinating"
+   ]
+  ],
+  "buttons": [
+   [
+    "Sign in"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN IN",
+    "/users/login"
+   ]
+  ]
+ },
+ {
+  "step": "signed in",
+  "url": "/patients?name_fuzzymatch=kirk&first=20",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
+   "Select a visit to open 02/01/2025 01/10/2026 View"
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    "kirk"
+   ],
+   [
+    "mrid",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ],
+   [
+    "View",
+    "/patients/patient-101"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":20,\"nameFuzzymatch\":\"kirk\"})"
+  ],
+  "mutations": [
+   [
+    "loginUser",
+    {
+     "email": "spock@example.com",
+     "password": "fascinating"
+    }
+   ]
+  ]
+ },
+ {
+  "step": "signed out",
+  "url": "/users/logout",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN You have been signed out of this account.",
+   "Please close this window."
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN IN",
+    "/users/login"
+   ]
+  ],
+  "mutations": [
+   [
+    "logoutUser",
+    {}
+   ]
+  ]
+ },
+ {
+  "step": "home needs to sign in",
+  "url": "/users/login",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Email:",
+   "Password:",
+   "Sign in"
+  ],
+  "fields": [
+   [
+    "email",
+    ""
+   ],
+   [
+    "password",
+    ""
+   ]
+  ],
+  "buttons": [
+   [
+    "Sign in"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN IN",
+    "/users/login"
+   ]
+  ]
+ }
+]

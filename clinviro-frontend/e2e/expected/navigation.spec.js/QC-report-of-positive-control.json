@@ -1,0 +1,74 @@
+[
+ {
+  "step": "report",
+  "url": "/quality-control-report?data_url=/depot/posctl-301.json",
+  "text": [
+   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS Quality Control Report This sample has passed positive control test.",
+   "At least one previous (passed) positive control was found with < 1.5% amino acid difference.",
+   "Sequence includes PR codons:",
+   "1 - 99 Sequence includes RT codons:",
+   "1 - 240 Lot Number:",
+   "262228 Entered at:",
+   "01/12/2026 09:00 # of similar sequences from other persons:",
+   "1 Indel mutations:",
+   "There is no indel mutation in this sequence Subtype:",
+   "B (2.30%) Sequence Quality Assessment There are no known sequence quality issues.",
+   "Drug Resistance Interpretation:",
+   "PR PI Major Mutations:",
+   "None PR Other Mutations:",
+   "L10I Protease Inhibitors atazanavir/r (ATV/r) Susceptible Drug Resistance Interpretation:",
+   "RT NRTI Mutations:",
+   "M184V, K65R NNRTI Mutations:",
+   "None Nucleoside Reverse Transcriptase Inhibitors abacavir (ABC) Intermediate Resistance lamivudine (3TC) High-Level Resistance PR Comments There is no comment.",
+   "PR Mutation Scores PI ATV/r Total 0 RT Comments M184V is made up here.",
+   "So is K65R.",
+   "RT Mutation Scores NRTI ABC 3TC M184V 15 60 K65R + M184V 30 5 Total 45 65 Similar Sequences These are past sequences which were found < 1.5% distance from current sample.",
+   "To prevent overflooding of this report page, only the first 10 closest previous positive control is included.",
+   "Name Accession Clinic Received on Entered on Distance Pos ANCHOR control (#262228) - - - 01/05/2026 10:00 0.00% Comparison between sequence of Pos ANCHOR control (#262228) on 01/05/2026 10:00 and current sequence:",
+   "Codon Previous NA Previous AA Current NA Current AA PR:",
+   "10 CTC L ATC I 12 ACA T TCA S RT:",
+   "184 ATG M GTG V The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 protease and RT.",
+   "Mutations are defined as differences from the wildtype consensus B reference sequence.",
+   "The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance.",
+   "The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines).",
+   "A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/.",
+   "Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304.",
+   "This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory.",
+   "It has not been cleared or approved by the U.S.",
+   "Food and Drug Administration.",
+   "Such approval is not required for tests validated by the performing laboratory."
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ }
+]
