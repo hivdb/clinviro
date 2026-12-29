@@ -1,0 +1,331 @@
+{
+ "data": {
+  "viewer": {
+   "sequenceAnalysis": [
+    {
+     "validationResults": [],
+     "alignedGeneSequences": [
+      {
+       "gene": {
+        "name": "IN",
+        "mutationTypes": [
+         "Major",
+         "Accessory",
+         "Other"
+        ]
+       },
+       "firstAA": 1,
+       "lastAA": 288,
+       "alignedNAs": "TTTTTAGATGGAATAGATAAGGCCCAAGATGAACATGAGAAATATCACAGTAATTGGAGAGCAATGGCTAGTGATTTTAACCTGCCACCTGTTGTAGCAAAAGAAATAGTTGCAAGCTGTGATAAATGTCAGCTAAAAGGAGAAGCCATGCATGGACAAGTAGACTGTAGTCCAGGAATATGGCAACTAGATTGTACACATTTAGAAGGTAAAGTTATCCTGGTAGCAGTTCATGTAGCCAGTGGATATATAGAAGCAGAAGTTATTCCGGCAGAAACAGGGCAGGAAACAGCATATTTTCTTTTAAAATTAGCTGGAAGATGGCCAGTAAAAACAATACATACTGACAATGGCAGCAATTTCACAGGTGCTACGGTTAGGGCCGCCTGTTGGTGGGCGGGAATCAAGCAGGAATTTAGCATTCCCTACAATCCCCAAAGTCACGGAGTAGTAGAATCTATGAATAAAGAATTAAAGAAAATTATAGGACAGGTAAGAGATCAGGCTGAACATCTTAAGACAGCAGTACAAATGGCAGTATTCATCCACAATTTTAAAAGAAAAGGGGGGATTGGGGGGTACAGTGCAGGGGAAAGAATAGTAGACATAATAGCAACAGACATACAAACTAAAGAATTACAAAAACAAATTACAAAAATTCAAAATTTTCGGGTTTATTACAGGGACAGCAGAAATCCACTCTGGAAAGGACCAGCAAAGCTCCTCTGGAAAGGTGAAGGGGCAGTTGTAATACAAGATAATAGTGACATAAAAGTAGTGCCAAGAAGAAAAGCAAAGATCATTAGGGATTATGGAAAACAGATGGCAGGTGATGATTGTGTAGCAAGTAGACAGGATGAGGAT",
+       "alignedAAs": "FLDGIDKAQDEHEKYHSNWRAMASDFNLPPVVAKEIVASCDKCQLKGEAMHGQVDCSPGIWQLDCTHLEGKVILVAVHVASGYIEAEVIPAETGQETAYFLLKLAGRWPVKTIHTDNGSNFTGATVRAACWWAGIKQEFSIPYNPQSHGVVESMNKELKKIIGQVRDQAEHLKTAVQMAVFIHNFKRKGGIGGYSAGERIVDIIATDIQTKELQKQITKIQNFRVYYRDSRNPLWKGPAKLLWKGEGAVVIQDNSDIKVVPRRKAKIIRDYGKQMAGDDCVASRQDED"
+      }
+     ],
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B",
+      "distancePcnt": "1.62%"
+     },
+     "drugResistance": [
+      {
+       "version": {
+        "text": "HIVDB_10.2",
+        "publishDate": "2026-04-26"
+       },
+       "gene": {
+        "name": "IN",
+        "drugClasses": [
+         {
+          "name": "INSTI",
+          "fullName": "Integrase Strand Transfer Inhibitor",
+          "drugs": [
+           {
+            "displayAbbr": "BIC",
+            "fullName": "bictegravir"
+           },
+           {
+            "displayAbbr": "CAB",
+            "fullName": "cabotegravir"
+           },
+           {
+            "displayAbbr": "DTG",
+            "fullName": "dolutegravir"
+           },
+           {
+            "displayAbbr": "EVG",
+            "fullName": "elvitegravir"
+           },
+           {
+            "displayAbbr": "RAL",
+            "fullName": "raltegravir"
+           }
+          ]
+         }
+        ],
+        "mutationTypes": [
+         "Major",
+         "Accessory",
+         "Other"
+        ]
+       },
+       "drugScores": [
+        {
+         "drug": {
+          "displayAbbr": "BIC"
+         },
+         "level": 4,
+         "text": "Intermediate Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "G140S"
+            }
+           ],
+           "score": 10.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "G140S"
+            },
+            {
+             "text": "Q148H"
+            }
+           ],
+           "score": 10.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "Q148H"
+            }
+           ],
+           "score": 25.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "CAB"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "G140S"
+            }
+           ],
+           "score": 15.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "Q148H"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "DTG"
+         },
+         "level": 4,
+         "text": "Intermediate Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "G140S"
+            }
+           ],
+           "score": 10.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "G140S"
+            },
+            {
+             "text": "Q148H"
+            }
+           ],
+           "score": 10.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "Q148H"
+            }
+           ],
+           "score": 25.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "EVG"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "G140S"
+            }
+           ],
+           "score": 30.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "Q148H"
+            }
+           ],
+           "score": 60.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "D232N"
+            }
+           ],
+           "score": 10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "RAL"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "G140S"
+            }
+           ],
+           "score": 30.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "Q148H"
+            }
+           ],
+           "score": 60.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "D232N"
+            }
+           ],
+           "score": 10.0
+          }
+         ]
+        }
+       ],
+       "mutationsByTypes": [
+        {
+         "mutationType": "Major",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "G140S"
+          },
+          {
+           "isIndel": false,
+           "text": "Q148H"
+          }
+         ]
+        },
+        {
+         "mutationType": "Accessory",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "D232N"
+          }
+         ]
+        },
+        {
+         "mutationType": "Other",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "E10D"
+          },
+          {
+           "isIndel": false,
+           "text": "I72V"
+          },
+          {
+           "isIndel": false,
+           "text": "S123G"
+          },
+          {
+           "isIndel": false,
+           "text": "T124A"
+          },
+          {
+           "isIndel": false,
+           "text": "K127R"
+          }
+         ]
+        }
+       ],
+       "commentsByTypes": [
+        {
+         "mutationType": "Major",
+         "comments": [
+          {
+           "text": "G140S/A/C are non-polymorphic mutations that usually occur with Q148 mutations. Alone, they have minimal effects on INSTI susceptibility. However, in combination with Q148 mutations they are associated with high-level resistance to RAL and EVG and intermediate reductions in DTG, BIC, and CAB susceptibility.",
+           "boundMutation": {
+            "displayAAs": "S",
+            "position": 140
+           }
+          },
+          {
+           "text": "Q148H/K/R are nonpolymorphic mutations reported in persons receiving RAL, EVG, CAB, and DTG. They nearly always occur in combination with G140A/S or E138K. In this setting they are associated with high-level resistance to RAL, EVG, and CAB, and low-to-intermediate reductions in DTG and BIC susceptibility.",
+           "boundMutation": {
+            "displayAAs": "H",
+            "position": 148
+           }
+          }
+         ]
+        },
+        {
+         "mutationType": "Accessory",
+         "comments": [
+          {
+           "text": "D232N is a common nonpolymorphic accessory mutation selected in persons receiving RAL and EVG. Alone, it has little effect on INSTI susceptibility.",
+           "boundMutation": {
+            "displayAAs": "N",
+            "position": 232
+           }
+          }
+         ]
+        },
+        {
+         "mutationType": "Dosage",
+         "comments": [
+          {
+           "text": "There is evidence for intermediate DTG resistance. If DTG is used, it should be administered twice daily.",
+           "boundMutation": null
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

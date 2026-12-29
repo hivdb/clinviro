@@ -1,0 +1,985 @@
+{
+ "docx": {
+  "content": {
+   "paragraphs": [
+    [
+     "First Paragraph",
+     "Note: this regenerated report was not the original report."
+    ],
+    [
+     "Body Text",
+     "\u00a0"
+    ],
+    [
+     "Compact",
+     "Clinic: Sample Clinic"
+    ],
+    [
+     "Compact",
+     "MRN: M-1002"
+    ],
+    [
+     "Compact",
+     "File Name: late.fasta"
+    ],
+    [
+     "Compact",
+     "Test Code: AVRT"
+    ],
+    [
+     "Compact",
+     "Sequence includes: PR codons 1 - 99; RT codons 1 - 300"
+    ],
+    [
+     "Compact",
+     "One previous test result was found for this patient: PR: 1; RT: 1; IN: 1 (01/10/2024)"
+    ],
+    [
+     "Compact",
+     "Subtype: B"
+    ],
+    [
+     "Compact",
+     "Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)"
+    ],
+    [
+     "Heading 2",
+     "Sequence Quality Assessment"
+    ],
+    [
+     "First Paragraph",
+     "There are no known sequence quality issues."
+    ],
+    [
+     "Heading 2",
+     "Drug Resistance Interpretation: PR"
+    ],
+    [
+     "First Paragraph",
+     "PI Major Resistance Mutations: None PI Accessory Resistance Mutations: None Other Mutations: I3V, N37S"
+    ],
+    [
+     "Body Text",
+     "Protease Inhibitor:"
+    ],
+    [
+     "Heading 2",
+     "Drug Resistance Interpretation: RT"
+    ],
+    [
+     "First Paragraph",
+     "NRTI Resistance Mutations: None NNRTI Resistance Mutations: K103N Other Mutations: K122E, F214L, A272P, K277R"
+    ],
+    [
+     "Body Text",
+     "Nucleoside Reverse Transcriptase Inhibitor:"
+    ],
+    [
+     "Body Text",
+     "Non-nucleoside Reverse Transcriptase Inhibitor:"
+    ],
+    [
+     "Heading 2",
+     "PR Comments"
+    ],
+    [
+     "First Paragraph",
+     "None"
+    ],
+    [
+     "Heading 2",
+     "RT Comments"
+    ],
+    [
+     "Compact",
+     "K103N is a non-polymorphic mutation that confers high-level reductions in NVP and EFV susceptibility. It is the most commonly transmitted DRM."
+    ],
+    [
+     "Heading 2",
+     "PR & RT Mutation Scores"
+    ],
+    [
+     "Body Text",
+     "\u00a0"
+    ],
+    [
+     "Body Text",
+     "\u00a0"
+    ],
+    [
+     "Body Text",
+     "\u00a0"
+    ],
+    [
+     "Heading 2",
+     "Previous PR & RT Mutations"
+    ],
+    [
+     "Body Text",
+     "\u00a0"
+    ],
+    [
+     "Body Text",
+     "\u00a0"
+    ],
+    [
+     "Normal",
+     ""
+    ],
+    [
+     "First Paragraph",
+     "The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 protease and RT. Mutations are defined as differences from the wildtype consensus B reference sequence. The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance. The report should be used in conjunction with a patient\u2019s clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines). A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/."
+    ],
+    [
+     "Body Text",
+     "Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304. This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory. It has not been cleared or approved by the U.S. Food and Drug Administration. Such approval is not required for tests validated by the performing laboratory."
+    ]
+   ],
+   "tables": [
+    {
+     "rows": [
+      [
+       "atazanavir/r (ATV/r)",
+       "Susceptible"
+      ],
+      [
+       "darunavir/r (DRV/r)",
+       "Susceptible"
+      ],
+      [
+       "fosamprenavir/r (FPV/r)",
+       "Susceptible"
+      ],
+      [
+       "indinavir/r (IDV/r)",
+       "Susceptible"
+      ],
+      [
+       "lopinavir/r (LPV/r)",
+       "Susceptible"
+      ],
+      [
+       "nelfinavir (NFV)",
+       "Susceptible"
+      ],
+      [
+       "saquinavir/r (SQV/r)",
+       "Susceptible"
+      ],
+      [
+       "tipranavir/r (TPV/r)",
+       "Susceptible"
+      ]
+     ],
+     "style": "Key Value Table"
+    },
+    {
+     "rows": [
+      [
+       "lamivudine (3TC)",
+       "Susceptible"
+      ],
+      [
+       "abacavir (ABC)",
+       "Susceptible"
+      ],
+      [
+       "zidovudine (AZT)",
+       "Susceptible"
+      ],
+      [
+       "stavudine (D4T)",
+       "Susceptible"
+      ],
+      [
+       "didanosine (DDI)",
+       "Susceptible"
+      ],
+      [
+       "emtricitabine (FTC)",
+       "Susceptible"
+      ],
+      [
+       "islatravir (ISL)",
+       "Susceptible"
+      ],
+      [
+       "tenofovir (TDF)",
+       "Susceptible"
+      ]
+     ],
+     "style": "Key Value Table"
+    },
+    {
+     "rows": [
+      [
+       "doravirine (DOR)",
+       "Susceptible"
+      ],
+      [
+       "dapivirine (DPV)",
+       "Susceptible"
+      ],
+      [
+       "efavirenz (EFV)",
+       "High-Level Resistance"
+      ],
+      [
+       "etravirine (ETR)",
+       "Susceptible"
+      ],
+      [
+       "nevirapine (NVP)",
+       "High-Level Resistance"
+      ],
+      [
+       "rilpivirine (RPV)",
+       "Susceptible"
+      ]
+     ],
+     "style": "Key Value Table"
+    },
+    {
+     "rows": [
+      [
+       "PI",
+       "ATV/r",
+       "DRV/r",
+       "FPV/r",
+       "IDV/r",
+       "LPV/r",
+       "NFV",
+       "SQV/r",
+       "TPV/r"
+      ],
+      [
+       "Total",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ],
+     "style": "Mutation Score Table"
+    },
+    {
+     "rows": [
+      [
+       "NRTI",
+       "3TC",
+       "ABC",
+       "AZT",
+       "D4T",
+       "DDI",
+       "FTC",
+       "ISL",
+       "TDF"
+      ],
+      [
+       "Total",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ]
+     ],
+     "style": "Mutation Score Table"
+    },
+    {
+     "rows": [
+      [
+       "NNRTI",
+       "DOR",
+       "DPV",
+       "EFV",
+       "ETR",
+       "NVP",
+       "RPV"
+      ],
+      [
+       "K103N",
+       "0",
+       "0",
+       "60",
+       "0",
+       "60",
+       "0"
+      ]
+     ],
+     "style": "Mutation Score Table"
+    },
+    {
+     "rows": [
+      [
+       "Date",
+       "Accession #",
+       "Distance %",
+       "PR Mutations"
+      ],
+      [
+       "01/10/2024",
+       "24V-1",
+       "0.00",
+       "I3V, N37S"
+      ]
+     ],
+     "style": "Mutation Score Table"
+    },
+    {
+     "rows": [
+      [
+       "Date",
+       "Accession #",
+       "Distance %",
+       "RT Mutations"
+      ],
+      [
+       "01/10/2024",
+       "24V-1",
+       "0.00",
+       "K103N, K122E, F214L, A272P, K277R"
+      ]
+     ],
+     "style": "Mutation Score Table"
+    }
+   ]
+  },
+  "download": "attachment;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.docx\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.docx",
+  "headers": [
+   "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "inline;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.docx\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.docx"
+  ]
+ },
+ "json": {
+  "content": {
+   "algorithm": {
+    "name": "HIVDB",
+    "publish_date": "04/26/2026",
+    "version": "HIVDB_10.2"
+   },
+   "amplifiable": true,
+   "auto_approved": true,
+   "clinic": {
+    "name": "Sample Clinic"
+   },
+   "collected_at": "01/10/2025",
+   "drug_resistance": [
+    {
+     "comments": [],
+     "drug_class_results": [
+      {
+       "drug_class": {
+        "fullname": "Protease Inhibitor",
+        "name": "PI"
+       },
+       "drug_levels": [
+        {
+         "drug": {
+          "fullname": "atazanavir/r",
+          "name": "ATV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "darunavir/r",
+          "name": "DRV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "fosamprenavir/r",
+          "name": "FPV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "indinavir/r",
+          "name": "IDV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "lopinavir/r",
+          "name": "LPV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "nelfinavir",
+          "name": "NFV"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "saquinavir/r",
+          "name": "SQV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "tipranavir/r",
+          "name": "TPV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        }
+       ],
+       "mutation_scores": []
+      }
+     ],
+     "gene": "PR",
+     "mutation_types": [
+      {
+       "label": "PI Major Resistance Mutations",
+       "name": "Major"
+      },
+      {
+       "label": "PI Accessory Resistance Mutations",
+       "name": "Accessory"
+      },
+      {
+       "label": "Other Mutations",
+       "name": "Other"
+      }
+     ],
+     "mutations": [
+      {
+       "is_indel": false,
+       "text": "I3V",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "N37S",
+       "type": "Other"
+      }
+     ]
+    },
+    {
+     "comments": [
+      {
+       "mutation_type": "NNRTI",
+       "position": 103,
+       "text": "K103N is a non-polymorphic mutation that confers high-level reductions in NVP and EFV susceptibility. It is the most commonly transmitted DRM.",
+       "triggered_aas": "N"
+      }
+     ],
+     "drug_class_results": [
+      {
+       "drug_class": {
+        "fullname": "Nucleoside Reverse Transcriptase Inhibitor",
+        "name": "NRTI"
+       },
+       "drug_levels": [
+        {
+         "drug": {
+          "fullname": "lamivudine",
+          "name": "3TC"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "abacavir",
+          "name": "ABC"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "zidovudine",
+          "name": "AZT"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "stavudine",
+          "name": "D4T"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "didanosine",
+          "name": "DDI"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "emtricitabine",
+          "name": "FTC"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "islatravir",
+          "name": "ISL"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "tenofovir",
+          "name": "TDF"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        }
+       ],
+       "mutation_scores": []
+      },
+      {
+       "drug_class": {
+        "fullname": "Non-nucleoside Reverse Transcriptase Inhibitor",
+        "name": "NNRTI"
+       },
+       "drug_levels": [
+        {
+         "drug": {
+          "fullname": "doravirine",
+          "name": "DOR"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "dapivirine",
+          "name": "DPV"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "efavirenz",
+          "name": "EFV"
+         },
+         "level": [
+          5
+         ],
+         "level_text": "High-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "etravirine",
+          "name": "ETR"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "nevirapine",
+          "name": "NVP"
+         },
+         "level": [
+          5
+         ],
+         "level_text": "High-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "rilpivirine",
+          "name": "RPV"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        }
+       ],
+       "mutation_scores": [
+        {
+         "drug_scores": {
+          "DOR": 0,
+          "DPV": 0,
+          "EFV": 60,
+          "ETR": 0,
+          "NVP": 60,
+          "RPV": 0
+         },
+         "mutations": [
+          "K103N"
+         ]
+        }
+       ]
+      }
+     ],
+     "gene": "RT",
+     "mutation_types": [
+      {
+       "label": "NRTI Resistance Mutations",
+       "name": "NRTI"
+      },
+      {
+       "label": "NNRTI Resistance Mutations",
+       "name": "NNRTI"
+      },
+      {
+       "label": "Other Mutations",
+       "name": "Other"
+      }
+     ],
+     "mutations": [
+      {
+       "is_indel": false,
+       "text": "K103N",
+       "type": "NNRTI"
+      },
+      {
+       "is_indel": false,
+       "text": "K122E",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "F214L",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "A272P",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "K277R",
+       "type": "Other"
+      }
+     ]
+    }
+   ],
+   "entered_at": "03/02/2026 10:10",
+   "generated_at": "03/03/2026 12:00",
+   "generated_by": "te**ter@*.com",
+   "indels": [],
+   "is_regenerated_report": true,
+   "labnotes": "",
+   "notes": "",
+   "patient": {
+    "birthday": "01/31/1970",
+    "firstname": "Ann",
+    "lastname": "Alpha-Omega",
+    "mrid": "M-1002",
+    "ptnum": 1
+   },
+   "physician": {
+    "firstname": "Eve",
+    "lastname": "Example"
+   },
+   "previous_sequence_dates": [
+    "01/10/2024"
+   ],
+   "previous_sequences": {
+    "PR": [
+     {
+      "collected_at": "01/10/2024",
+      "distance": 0.0,
+      "entered_at": "03/02/2026",
+      "mutations": "I3V, N37S",
+      "vnum": "24V-1"
+     }
+    ],
+    "RT": [
+     {
+      "collected_at": "01/10/2024",
+      "distance": 0.0,
+      "entered_at": "03/02/2026",
+      "mutations": "K103N, K122E, F214L, A272P, K277R",
+      "vnum": "24V-1"
+     }
+    ]
+   },
+   "previous_sequences_count": {
+    "IN": 1,
+    "PR": 1,
+    "RT": 1
+   },
+   "received_at": "01/11/2025",
+   "report_type": "patient",
+   "sequence": {
+    "filename": "late.fasta",
+    "gene_sequences": [
+     {
+      "first_aa": 1,
+      "gene": "PR",
+      "last_aa": 99
+     },
+     {
+      "first_aa": 1,
+      "gene": "RT",
+      "last_aa": 300
+     }
+    ],
+    "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG",
+    "neighboring_sequences": [
+     {
+      "count": 0,
+      "gene": "PR"
+     },
+     {
+      "count": 0,
+      "gene": "RT"
+     }
+    ],
+    "subtype": "B"
+   },
+   "similar_sequences": [],
+   "specimen_type": "plasma",
+   "test_code": "AVRT",
+   "validation_results": [],
+   "vnum": "25V-2"
+  },
+  "download": "attachment;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.json\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.json",
+  "headers": [
+   "application/json",
+   "inline;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.json\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.json"
+  ]
+ },
+ "pdf": {
+  "content": [
+   "HIV-1 RT/Prot Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version HIVDB_10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/03/2026 12:00 Note: this regenerated report was not the original report. Last name: DOB: Clinic: MRN: Test code: Collected on: Alpha-Omega 01/31/1970 Sample Clinic M-1002 AVRT 01/10/2025 First name: Physician: Accession #: File name: Received on: Ann Example, Eve 25V-2 (1) late.fasta 01/11/2025 Sequence includes: PR codons 1 - 99; RT codons 1 - 300 One previous test result was found for this patient: PR: 1; RT: 1; IN: 1 (01/10/2024) Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: PR PI Major Resistance Mutations: None PI Accessory Resistance Mutations: None Other Mutations: I3V, N37S Protease Inhibitor atazanavir/r (ATV/r) darunavir/r (DRV/r) fosamprenavir/r (FPV/r) indinavir/r (IDV/r) lopinavir/r (LPV/r) nelfinavir (NFV) saquinavir/r (SQV/r) tipranavir/r (TPV/r) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Drug Resistance Interpretation: RT NRTI Resistance Mutations: None NNRTI Resistance Mutations: K103N Other Mutations: K122E, F214L, A272P, K277R Nucleoside Reverse Transcriptase Inhibitor lamivudine (3TC) abacavir (ABC) zidovudine (AZT) stavudine (D4T) didanosine (DDI) emtricitabine (FTC) islatravir (ISL) tenofovir (TDF) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Non-nucleoside Reverse Transcriptase Inhibitor doravirine (DOR) dapivirine (DPV) Susceptible Susceptible Page 1 of 2 for Alpha-Omega, Ann ordered by Dr. Example, Eveon 01/11/2025",
+   "efavirenz (EFV) etravirine (ETR) nevirapine (NVP) rilpivirine (RPV) High-Level Resistance Susceptible High-Level Resistance Susceptible PR Comments None RT Comments l K103N is a non-polymorphic mutation that confers high-level reductions in NVP and EFV susceptibility. It is the most commonly transmitted DRM. PR & RT Mutation Scores PI ATV/r DRV/r FPV/r IDV/r LPV/r NFV SQV/r TPV/r Total 0 0 0 0 0 0 0 0 NRTI 3TC ABC AZT D4T DDI FTC ISL TDF Total 0 0 0 0 0 0 0 0 NNRTI DOR DPV EFV ETR NVP RPV K103N 0 0 60 0 60 0 Previous PR & RT mutations Date Accession # PR Mutations 01/10/2024 24V-1 I3V, N37S Date Accession # RT Mutations 01/10/2024 24V-1 K103N, K122E, F214L, A272P, K277R The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 protease and RT. Mutations are defined as differences from the wildtype consensus B reference sequence. The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance. The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines). A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/. Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304. This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory. It has not been cleared or approved by the U.S. Food and Drug Administration. Such approval is not required for tests validated by the performing laboratory. Page 2 of 2 for Alpha-Omega, Ann ordered by Dr. Example, Eveon 01/11/2025"
+  ],
+  "download": "attachment;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.pdf\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.pdf",
+  "headers": [
+   "application/pdf",
+   "inline;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.pdf\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.pdf"
+  ]
+ },
+ "txt": {
+  "content": [
+   "*Note: this regenerated report was not the original report.*",
+   "",
+   "- Clinic: Sample Clinic",
+   "- MRN: M-1002",
+   "- Accession #: 25V-2",
+   "- File Name: late.fasta",
+   "- Test Code: AVRT",
+   "- Sequence includes: PR codons 1 - 99; RT codons 1 - 300",
+   "- One previous test result was found for this patient:",
+   "PR: 1; RT: 1; IN: 1 (01/10/2024)",
+   "- Subtype: B",
+   "- Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)",
+   "",
+   "Sequence Quality Assessment",
+   "---------------------------",
+   "There are no known sequence quality issues.",
+   "",
+   "",
+   "",
+   "Drug Resistance Interpretation: PR",
+   "----------------------------------",
+   "",
+   "PI Major Resistance Mutations: None",
+   "PI Accessory Resistance Mutations: None",
+   "Other Mutations: I3V, N37S",
+   "",
+   "",
+   "Protease Inhibitor:",
+   "",
+   "         Drug                Level   ",
+   "=====================================",
+   "atazanavir/r (ATV/r)      Susceptible",
+   "darunavir/r (DRV/r)       Susceptible",
+   "fosamprenavir/r (FPV/r)   Susceptible",
+   "indinavir/r (IDV/r)       Susceptible",
+   "lopinavir/r (LPV/r)       Susceptible",
+   "nelfinavir (NFV)          Susceptible",
+   "saquinavir/r (SQV/r)      Susceptible",
+   "tipranavir/r (TPV/r)      Susceptible",
+   "",
+   "",
+   "",
+   "Drug Resistance Interpretation: RT",
+   "----------------------------------",
+   "",
+   "NRTI Resistance Mutations: None",
+   "NNRTI Resistance Mutations: K103N",
+   "Other Mutations: K122E, F214L, A272P, K277R",
+   "",
+   "",
+   "Nucleoside Reverse Transcriptase Inhibitor:",
+   "",
+   "       Drug              Level   ",
+   "=================================",
+   "lamivudine (3TC)      Susceptible",
+   "abacavir (ABC)        Susceptible",
+   "zidovudine (AZT)      Susceptible",
+   "stavudine (D4T)       Susceptible",
+   "didanosine (DDI)      Susceptible",
+   "emtricitabine (FTC)   Susceptible",
+   "islatravir (ISL)      Susceptible",
+   "tenofovir (TDF)       Susceptible",
+   "",
+   "Non-nucleoside Reverse Transcriptase Inhibitor:",
+   "",
+   "      Drug                  Level        ",
+   "=========================================",
+   "doravirine (DOR)    Susceptible          ",
+   "dapivirine (DPV)    Susceptible          ",
+   "efavirenz (EFV)     High-Level Resistance",
+   "etravirine (ETR)    Susceptible          ",
+   "nevirapine (NVP)    High-Level Resistance",
+   "rilpivirine (RPV)   Susceptible          ",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "PR Comments",
+   "-----------",
+   "None",
+   "",
+   "",
+   "",
+   "RT Comments",
+   "-----------",
+   "- K103N is a non-polymorphic mutation that confers high-level reductions in NVP",
+   "  and EFV susceptibility. It is the most commonly transmitted DRM.",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "PR & RT Mutation Scores",
+   "------------------",
+   "",
+   "",
+   " PI     ATV/r   DRV/r   FPV/r   IDV/r   LPV/r   NFV   SQV/r   TPV/r",
+   "===================================================================",
+   "Total   0       0       0       0       0       0     0       0    ",
+   "",
+   "",
+   "",
+   "NRTI    3TC   ABC   AZT   D4T   DDI   FTC   ISL   TDF",
+   "=====================================================",
+   "Total   0     0     0     0     0     0     0     0  ",
+   "",
+   "",
+   "NNRTI   DOR   DPV   EFV   ETR   NVP   RPV",
+   "=========================================",
+   "K103N   0     0     60    0     60    0  ",
+   "",
+   "",
+   "",
+   "Previous PR & RT Mutations",
+   "---------------------------------------",
+   "",
+   "",
+   "",
+   "   Date      Accession #   Distance %   PR Mutations",
+   "====================================================",
+   "01/10/2024   24V-1         0.00         I3V, N37S   ",
+   "",
+   "",
+   "",
+   "",
+   "   Date      Accession #   Distance %             RT Mutations           ",
+   "=========================================================================",
+   "01/10/2024   24V-1         0.00         K103N, K122E, F214L, A272P, K277R",
+   "",
+   "",
+   "",
+   "",
+   "------------------------------------------------",
+   "",
+   "",
+   "The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1",
+   "protease and RT. Mutations are defined as differences from the wildtype",
+   "consensus B reference sequence. The interpretation is based on published data",
+   "in the scientific and medical literature linking mutations and combinations of",
+   "mutations to phenotypic and clinical drug resistance. The report should be used",
+   "in conjunction with a patient's clinical history (including past treatments)",
+   "and with a solid understanding of the principles of antiretroviral treatment",
+   "(https://clinicalinfo.hiv.gov/en/guidelines). A more detailed description of",
+   "the test interpretation, which includes the consensus B protease and RT",
+   "sequence, all of the mutation scores, all of the mutation comments, and updates",
+   "can be found on the Stanford HIV Drug Resistance Database",
+   "https://hivdb.stanford.edu/page/release-notes/.",
+   "",
+   "Laboratory test performed by Stanford Health Care Virology Laboratory at 3375",
+   "Hillview Avenue, Palo Alto, CA 94304. This test was validated and its",
+   "performance characteristics determined by the Stanford Health Care Virology",
+   "Laboratory. It has not been cleared or approved by the U.S. Food and Drug",
+   "Administration. Such approval is not required for tests validated by the",
+   "performing laboratory."
+  ],
+  "download": "attachment;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.txt\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.txt",
+  "headers": [
+   "text/plain",
+   "inline;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.txt\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.txt"
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+[
+ "UG9zaXRpdmVDb250cm9sOjE=",
+ {
+  "positiveControls": {
+   "edges": [
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjE=",
+      "isApproved": false,
+      "labnotes": "control",
+      "lotNumber": "261111",
+      "note": "POSCTL 1",
+      "reports": [
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/json",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "POSCTL_POSCTL 1_261111_20260303T1820_AVRT_20260303T1820.json",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:20:00"
+         }
+        },
+        "contentType": "json",
+        "createdAt": "2026-03-03T18:20:00+00:00",
+        "id": "33"
+       }
+      ],
+      "sequence": {
+       "filename": "posctl.fasta",
+       "genes": [
+        "PR",
+        "RT"
+       ],
+       "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    }
+   ]
+  }
+ },
+ "UG9zaXRpdmVDb250cm9sOjI=",
+ {
+  "positiveControls": {
+   "edges": [
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjI=",
+      "isApproved": true,
+      "labnotes": "control",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl",
+      "reports": [
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/json",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "POSCTL_POSCTL posctl_261111_20260303T1820_AVRT_20260303T1820.json",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:20:00"
+         }
+        },
+        "contentType": "json",
+        "createdAt": "2026-03-03T18:20:00+00:00",
+        "id": "34"
+       }
+      ],
+      "sequence": {
+       "filename": "posctl.fasta",
+       "genes": [
+        "PR",
+        "RT"
+       ],
+       "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    }
+   ]
+  }
+ },
+ "UG9zaXRpdmVDb250cm9sOjM=",
+ {
+  "positiveControls": {
+   "edges": [
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjM=",
+      "isApproved": true,
+      "labnotes": "control",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl_changed",
+      "reports": [
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/json",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "POSCTL_POSCTL posctl_changed_261111_20260303T1820_AVRT_20260303T1820.json",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:20:00"
+         }
+        },
+        "contentType": "json",
+        "createdAt": "2026-03-03T18:20:00+00:00",
+        "id": "35"
+       }
+      ],
+      "sequence": {
+       "filename": "posctl_changed.fasta",
+       "genes": [
+        "PR",
+        "RT"
+       ],
+       "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGCTTGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "positiveControls": {
+   "edges": [
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjE=",
+      "lotNumber": "261111",
+      "note": "POSCTL 1",
+      "sequence": {
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    },
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjI=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl",
+      "sequence": {
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    },
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjM=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl_changed",
+      "sequence": {
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "positiveControls": {
+   "edges": [
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjE=",
+      "lotNumber": "261111",
+      "note": "POSCTL 1",
+      "sequence": {
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    },
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjI=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl",
+      "sequence": {
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    },
+    {
+     "node": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjM=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl_changed",
+      "sequence": {
+       "subtype": "B"
+      },
+      "testCode": "AVRT"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "positiveControls": {
+   "edges": []
+  }
+ }
+]

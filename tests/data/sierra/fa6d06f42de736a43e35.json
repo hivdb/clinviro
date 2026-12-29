@@ -1,0 +1,249 @@
+{
+ "data": {
+  "viewer": {
+   "sequenceAnalysis": [
+    {
+     "validationResults": [],
+     "alignedGeneSequences": [
+      {
+       "gene": {
+        "name": "IN",
+        "mutationTypes": [
+         "Major",
+         "Accessory",
+         "Other"
+        ]
+       },
+       "firstAA": 1,
+       "lastAA": 288,
+       "alignedNAs": "TTTTTAGATGGAATAGATAAGGCCCAAGATGAACATGAGAAATATCACAGTAATTGGAGAGCAATGGCCAGTGATTTTAACCTGCCACCTGTAGTAGCTAAAGAAATAGTAGCCAGCTGTGATAAATGTCAGCTAAAAGGAGAAGCCATGCATGGACAAGTGGACTGTAGTCCAGGCATATGGCAACTAGATTGTACACATTTAGAAGGAAAAGTTATCCTCGTAGCAGTTCATGTGGCGAGTGGTTATATAGAAGCAGAAGTTATTCCAGCCGAAACAGGGCAGGAAACAGCGTATTTTCTTTTAAAATTAGCAGGAAGATGGCCAGTAAAAACAATACATACTGACAATGGCAGCAATTTCACCGGTGCTACGGTTAGGGCCGCCTGTTGGTGGGCGGGAATCAAGCAGGAATTTGGGATTCCCTACAATCCCCAAAGTCAAGGAGTAGTAGAATCTATGCACAAAGAATTAAAGAAAATTATAGGACAGGTAAGAGATCAGGCTGAACATCTTAAGACAGCAGTTCAAATGGCAGTATTCATCCACAATTTTAAAAGAAAAGGGGGGATTGGGGGGTACAGTGCAGGGGAAAGAATAGTTGACATAATAGCAACAGACATACAAACTAAAGAATTACAAAAACAAATTACAAAAATTCAAAATTTTCGCGTCTATTACAGGGACAGCAGAAATCCACTCTGGAAAGGACCCGCAAAGCTCCTCTGGAAAGGTGAAGGGGCCGTAGTTATACAAGATAATAGTGACATAAAAGTAGTGCCAAGAAGAAAAGCAAAGATCATTAGGGATTATGGAAAACAGATGGCAGGAGATGATTGTGTGGCAAGTAGACAGGATGAGGAT",
+       "alignedAAs": "FLDGIDKAQDEHEKYHSNWRAMASDFNLPPVVAKEIVASCDKCQLKGEAMHGQVDCSPGIWQLDCTHLEGKVILVAVHVASGYIEAEVIPAETGQETAYFLLKLAGRWPVKTIHTDNGSNFTGATVRAACWWAGIKQEFGIPYNPQSQGVVESMHKELKKIIGQVRDQAEHLKTAVQMAVFIHNFKRKGGIGGYSAGERIVDIIATDIQTKELQKQITKIQNFRVYYRDSRNPLWKGPAKLLWKGEGAVVIQDNSDIKVVPRRKAKIIRDYGKQMAGDDCVASRQDED"
+      }
+     ],
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B",
+      "distancePcnt": "2.78%"
+     },
+     "drugResistance": [
+      {
+       "version": {
+        "text": "HIVDB_10.2",
+        "publishDate": "2026-04-26"
+       },
+       "gene": {
+        "name": "IN",
+        "drugClasses": [
+         {
+          "name": "INSTI",
+          "fullName": "Integrase Strand Transfer Inhibitor",
+          "drugs": [
+           {
+            "displayAbbr": "BIC",
+            "fullName": "bictegravir"
+           },
+           {
+            "displayAbbr": "CAB",
+            "fullName": "cabotegravir"
+           },
+           {
+            "displayAbbr": "DTG",
+            "fullName": "dolutegravir"
+           },
+           {
+            "displayAbbr": "EVG",
+            "fullName": "elvitegravir"
+           },
+           {
+            "displayAbbr": "RAL",
+            "fullName": "raltegravir"
+           }
+          ]
+         }
+        ],
+        "mutationTypes": [
+         "Major",
+         "Accessory",
+         "Other"
+        ]
+       },
+       "drugScores": [
+        {
+         "drug": {
+          "displayAbbr": "BIC"
+         },
+         "level": 2,
+         "text": "Potential Low-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "N155H"
+            }
+           ],
+           "score": 10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "CAB"
+         },
+         "level": 3,
+         "text": "Low-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "N155H"
+            }
+           ],
+           "score": 25.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "DTG"
+         },
+         "level": 2,
+         "text": "Potential Low-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "N155H"
+            }
+           ],
+           "score": 10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "EVG"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "N155H"
+            }
+           ],
+           "score": 60.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "D232N"
+            }
+           ],
+           "score": 10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "RAL"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "N155H"
+            }
+           ],
+           "score": 60.0
+          },
+          {
+           "mutations": [
+            {
+             "text": "D232N"
+            }
+           ],
+           "score": 10.0
+          }
+         ]
+        }
+       ],
+       "mutationsByTypes": [
+        {
+         "mutationType": "Major",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "N155H"
+          }
+         ]
+        },
+        {
+         "mutationType": "Accessory",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "D232N"
+          }
+         ]
+        },
+        {
+         "mutationType": "Other",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "E10D"
+          },
+          {
+           "isIndel": false,
+           "text": "I72V"
+          },
+          {
+           "isIndel": false,
+           "text": "S123G"
+          },
+          {
+           "isIndel": false,
+           "text": "T124A"
+          },
+          {
+           "isIndel": false,
+           "text": "K127R"
+          }
+         ]
+        }
+       ],
+       "commentsByTypes": [
+        {
+         "mutationType": "Major",
+         "comments": [
+          {
+           "text": "N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold.",
+           "boundMutation": {
+            "displayAAs": "H",
+            "position": 155
+           }
+          }
+         ]
+        },
+        {
+         "mutationType": "Accessory",
+         "comments": [
+          {
+           "text": "D232N is a common nonpolymorphic accessory mutation selected in persons receiving RAL and EVG. Alone, it has little effect on INSTI susceptibility.",
+           "boundMutation": {
+            "displayAAs": "N",
+            "position": 232
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,840 @@
+[
+ {
+  "clientMutationId": "34",
+  "data": {
+   "(json)": {
+    "algorithm": {
+     "name": "HIVDB",
+     "publish_date": "04/26/2026",
+     "version": "HIVDB_10.2"
+    },
+    "amplifiable": true,
+    "auto_approved": true,
+    "drug_resistance": [
+     {
+      "comments": [
+       {
+        "mutation_type": "Major",
+        "position": 90,
+        "text": "L90M is a non-polymorphic PI-selected mutation that reduces susceptibility to ATV and to a lesser extent LPV.",
+        "triggered_aas": "M"
+       }
+      ],
+      "drug_class_results": [
+       {
+        "drug_class": {
+         "fullname": "Protease Inhibitor",
+         "name": "PI"
+        },
+        "drug_levels": [
+         {
+          "drug": {
+           "fullname": "atazanavir/r",
+           "name": "ATV/r"
+          },
+          "level": [
+           3
+          ],
+          "level_text": "Low-Level Resistance"
+         },
+         {
+          "drug": {
+           "fullname": "darunavir/r",
+           "name": "DRV/r"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "fosamprenavir/r",
+           "name": "FPV/r"
+          },
+          "level": [
+           3
+          ],
+          "level_text": "Low-Level Resistance"
+         },
+         {
+          "drug": {
+           "fullname": "indinavir/r",
+           "name": "IDV/r"
+          },
+          "level": [
+           4
+          ],
+          "level_text": "Intermediate Resistance"
+         },
+         {
+          "drug": {
+           "fullname": "lopinavir/r",
+           "name": "LPV/r"
+          },
+          "level": [
+           2
+          ],
+          "level_text": "Potential Low-Level Resistance"
+         },
+         {
+          "drug": {
+           "fullname": "nelfinavir",
+           "name": "NFV"
+          },
+          "level": [
+           5
+          ],
+          "level_text": "High-Level Resistance"
+         },
+         {
+          "drug": {
+           "fullname": "saquinavir/r",
+           "name": "SQV/r"
+          },
+          "level": [
+           4
+          ],
+          "level_text": "Intermediate Resistance"
+         },
+         {
+          "drug": {
+           "fullname": "tipranavir/r",
+           "name": "TPV/r"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         }
+        ],
+        "mutation_scores": [
+         {
+          "drug_scores": {
+           "ATV/r": 20,
+           "DRV/r": 0,
+           "FPV/r": 20,
+           "IDV/r": 30,
+           "LPV/r": 10,
+           "NFV": 60,
+           "SQV/r": 45,
+           "TPV/r": 0
+          },
+          "mutations": [
+           "L90M"
+          ]
+         }
+        ]
+       }
+      ],
+      "gene": "PR",
+      "mutation_types": [
+       {
+        "label": "PI Major Resistance Mutations",
+        "name": "Major"
+       },
+       {
+        "label": "PI Accessory Resistance Mutations",
+        "name": "Accessory"
+       },
+       {
+        "label": "Other Mutations",
+        "name": "Other"
+       }
+      ],
+      "mutations": [
+       {
+        "is_indel": false,
+        "text": "L90M",
+        "type": "Major"
+       },
+       {
+        "is_indel": false,
+        "text": "I3V",
+        "type": "Other"
+       },
+       {
+        "is_indel": false,
+        "text": "N37S",
+        "type": "Other"
+       }
+      ]
+     },
+     {
+      "comments": [],
+      "drug_class_results": [
+       {
+        "drug_class": {
+         "fullname": "Nucleoside Reverse Transcriptase Inhibitor",
+         "name": "NRTI"
+        },
+        "drug_levels": [
+         {
+          "drug": {
+           "fullname": "lamivudine",
+           "name": "3TC"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "abacavir",
+           "name": "ABC"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "zidovudine",
+           "name": "AZT"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "stavudine",
+           "name": "D4T"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "didanosine",
+           "name": "DDI"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "emtricitabine",
+           "name": "FTC"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "islatravir",
+           "name": "ISL"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "tenofovir",
+           "name": "TDF"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         }
+        ],
+        "mutation_scores": []
+       },
+       {
+        "drug_class": {
+         "fullname": "Non-nucleoside Reverse Transcriptase Inhibitor",
+         "name": "NNRTI"
+        },
+        "drug_levels": [
+         {
+          "drug": {
+           "fullname": "doravirine",
+           "name": "DOR"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "dapivirine",
+           "name": "DPV"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "efavirenz",
+           "name": "EFV"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "etravirine",
+           "name": "ETR"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "nevirapine",
+           "name": "NVP"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         },
+         {
+          "drug": {
+           "fullname": "rilpivirine",
+           "name": "RPV"
+          },
+          "level": [
+           1
+          ],
+          "level_text": "Susceptible"
+         }
+        ],
+        "mutation_scores": []
+       }
+      ],
+      "gene": "RT",
+      "mutation_types": [
+       {
+        "label": "NRTI Resistance Mutations",
+        "name": "NRTI"
+       },
+       {
+        "label": "NNRTI Resistance Mutations",
+        "name": "NNRTI"
+       },
+       {
+        "label": "Other Mutations",
+        "name": "Other"
+       }
+      ],
+      "mutations": [
+       {
+        "is_indel": false,
+        "text": "K122E",
+        "type": "Other"
+       },
+       {
+        "is_indel": false,
+        "text": "F214L",
+        "type": "Other"
+       },
+       {
+        "is_indel": false,
+        "text": "A272P",
+        "type": "Other"
+       },
+       {
+        "is_indel": false,
+        "text": "K277R",
+        "type": "Other"
+       }
+      ]
+     }
+    ],
+    "entered_at": "03/03/2026 10:30",
+    "generated_at": "03/03/2026 10:30",
+    "generated_by": "te**ter@*.com",
+    "indels": [],
+    "is_regenerated_report": false,
+    "labnotes": null,
+    "name": "Panel 1",
+    "notes": null,
+    "previous_sequence_dates": [],
+    "previous_sequences": {},
+    "previous_sequences_count": {
+     "IN": 0,
+     "PR": 0,
+     "RT": 0
+    },
+    "received_at": "03/01/2026",
+    "report_type": "profsample",
+    "sequence": {
+     "filename": "prof.fasta",
+     "gene_sequences": [
+      {
+       "first_aa": 1,
+       "gene": "PR",
+       "last_aa": 99
+      },
+      {
+       "first_aa": 1,
+       "gene": "RT",
+       "last_aa": 300
+      }
+     ],
+     "naseq": "CCGCAGGTCACGCTTTGGCAACGGCCCCTGGTAACAATAAAGATAGGGGGTCAACTCAAGGAAGCTCTATTAGATACTGGGGCAGATGATACCGTATTAGAAGAAATGAGTTTGCCTGGCAGATGGAAACCGAAAATGATAGGAGGAATTGGAGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGGCATAAAGCTATAGGTACAGTATTAGTAGGACCTACCCCCGTCAACATAATTGGAAGAAATCTAATGACACAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTGAAATTAAAGCCAGGTATGGATGGCCCGAAAGTCAAACAATGGCCATTGACCGAAGAAAAAATAAAAGCATTAGTGGAAATTTGTACAGAGATGGAAAAGGAAGGAAAAATTTCGAAAATTGGGCCTGAAAATCCTTACAATACGCCAGTATTTGCAATAAAGAAAAAAGACAGTACAAAATGGAGAAAATTAGTGGATTTCAGAGAACTCAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCGGCCGGGTTAAAAAAGAAAAAATCTGTAACAGTACTGGATGTAGGCGATGCGTATTTTTCAGTTCCTTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACGCCGGGGATTAGATATCAGTACAATGTACTTCCACAGGGGTGGAAAGGATCACCCGCTATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTGGGATCTGACTTAGAAATAGGACAGCATAGAACAAAAATAGAGGAGCTGAGACAACATCTGTTGAGGTGGGGACTGACTACACCAGACAAAAAACATCAGAAAGAACCGCCCTTCCTCTGGATGGGTTATGAACTCCATCCAGATAAATGGACAGTACAGCCTATAGTGCTGCCTGAAAAAGACAGCTGGACTGTTAATGACATACAGAAGTTAGTTGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTCAGAGGAACCAAAGCACTAACAGAAGTAATACCGCTTACAGAAGAAGCAGAG",
+     "neighboring_sequences": [
+      {
+       "count": 0,
+       "gene": "PR"
+      },
+      {
+       "count": 0,
+       "gene": "RT"
+      }
+     ],
+     "subtype": "B"
+    },
+    "similar_sequences": [],
+    "source": "CAP",
+    "test_code": "AVRT",
+    "validation_results": [],
+    "vnum": "PT-1"
+   }
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": []
+  }
+ },
+ {
+  "clientMutationId": "35",
+  "proficiencySample": {
+   "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+   "latestReports": [
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "pdf"
+    }
+   ]
+  }
+ },
+ {
+  "clientMutationId": "36",
+  "proficiencySample": {
+   "id": "UHJvZmljaWVuY3lTYW1wbGU6Mg==",
+   "latestReports": [
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_VQA_Panel 1_VQ-2_AVIN_20260303T1830.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_VQA_Panel 1_VQ-2_AVIN_20260303T1830.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "pdf"
+    }
+   ]
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": [
+    {
+     "node": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+      "isApproved": true,
+      "labnotes": null,
+      "name": "Panel 1",
+      "notes": null,
+      "receivedAt": "2026-03-01",
+      "reports": [
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/json",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.json",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:30:00"
+         }
+        },
+        "contentType": "json",
+        "createdAt": "2026-03-03T18:30:00+00:00",
+        "id": "36"
+       },
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/pdf",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.pdf",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:30:00"
+         }
+        },
+        "contentType": "pdf",
+        "createdAt": "2026-03-03T18:30:00+00:00",
+        "id": "37"
+       }
+      ],
+      "sequence": {
+       "filename": "prof.fasta",
+       "genes": [
+        "PR",
+        "RT"
+       ],
+       "naseq": "CCGCAGGTCACGCTTTGGCAACGGCCCCTGGTAACAATAAAGATAGGGGGTCAACTCAAGGAAGCTCTATTAGATACTGGGGCAGATGATACCGTATTAGAAGAAATGAGTTTGCCTGGCAGATGGAAACCGAAAATGATAGGAGGAATTGGAGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGGCATAAAGCTATAGGTACAGTATTAGTAGGACCTACCCCCGTCAACATAATTGGAAGAAATCTAATGACACAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTGAAATTAAAGCCAGGTATGGATGGCCCGAAAGTCAAACAATGGCCATTGACCGAAGAAAAAATAAAAGCATTAGTGGAAATTTGTACAGAGATGGAAAAGGAAGGAAAAATTTCGAAAATTGGGCCTGAAAATCCTTACAATACGCCAGTATTTGCAATAAAGAAAAAAGACAGTACAAAATGGAGAAAATTAGTGGATTTCAGAGAACTCAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCGGCCGGGTTAAAAAAGAAAAAATCTGTAACAGTACTGGATGTAGGCGATGCGTATTTTTCAGTTCCTTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACGCCGGGGATTAGATATCAGTACAATGTACTTCCACAGGGGTGGAAAGGATCACCCGCTATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTGGGATCTGACTTAGAAATAGGACAGCATAGAACAAAAATAGAGGAGCTGAGACAACATCTGTTGAGGTGGGGACTGACTACACCAGACAAAAAACATCAGAAAGAACCGCCCTTCCTCTGGATGGGTTATGAACTCCATCCAGATAAATGGACAGTACAGCCTATAGTGCTGCCTGAAAAAGACAGCTGGACTGTTAATGACATACAGAAGTTAGTTGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTCAGAGGAACCAAAGCACTAACAGAAGTAATACCGCTTACAGAAGAAGCAGAG",
+       "subtype": "B"
+      },
+      "source": "CAP",
+      "testCode": "AVRT",
+      "vnum": "PT-1"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "clientMutationId": "37",
+  "updatedProficiencySample": {
+   "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+   "latestReports": [
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "pdf"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_CAP_Panel 1b_PT-1_AVRT_20260303T1830.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "PROFICIENCY_CAP_Panel 1b_PT-1_AVRT_20260303T1830.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:30:00"
+      }
+     },
+     "contentType": "pdf"
+    }
+   ]
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": [
+    {
+     "node": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+      "isApproved": true,
+      "labnotes": "changed",
+      "name": "Panel 1b",
+      "notes": null,
+      "receivedAt": "2026-03-01",
+      "reports": [
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/json",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.json",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:30:00"
+         }
+        },
+        "contentType": "json",
+        "createdAt": "2026-03-03T18:30:00+00:00",
+        "id": "36"
+       },
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/pdf",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "PROFICIENCY_CAP_Panel 1_PT-1_AVRT_20260303T1830.pdf",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:30:00"
+         }
+        },
+        "contentType": "pdf",
+        "createdAt": "2026-03-03T18:30:00+00:00",
+        "id": "37"
+       },
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/json",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "PROFICIENCY_CAP_Panel 1b_PT-1_AVRT_20260303T1830.json",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:30:00"
+         }
+        },
+        "contentType": "json",
+        "createdAt": "2026-03-03T18:30:00+00:00",
+        "id": "40"
+       },
+       {
+        "content": {
+         "(json)": {
+          "_public_url": null,
+          "content_type": "application/pdf",
+          "depot_name": "default",
+          "file_id": "<uuid>",
+          "filename": "PROFICIENCY_CAP_Panel 1b_PT-1_AVRT_20260303T1830.pdf",
+          "files": [
+           "default/<uuid>"
+          ],
+          "path": "default/<uuid>",
+          "uploaded_at": "2026-03-03 18:30:00"
+         }
+        },
+        "contentType": "pdf",
+        "createdAt": "2026-03-03T18:30:00+00:00",
+        "id": "41"
+       }
+      ],
+      "sequence": {
+       "filename": "changed.fasta",
+       "genes": [
+        "PR",
+        "RT"
+       ],
+       "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "subtype": "B"
+      },
+      "source": "CAP",
+      "testCode": "AVRT",
+      "vnum": "PT-1"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": [
+    {
+     "node": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+      "name": "Panel 1b",
+      "receivedAt": "2026-03-01",
+      "sequence": {
+       "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "subtype": "B"
+      },
+      "source": "CAP",
+      "testCode": "AVRT",
+      "vnum": "PT-1"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": [
+    {
+     "node": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6Mg==",
+      "name": "Panel 1",
+      "receivedAt": "2025-11-01",
+      "sequence": {
+       "naseq": "TTTTTAGATGGAATAGATAAGGCCCAAGATGAACATGAGAAATATCACAGTAATTGGAGAGCAATGGCCAGTGATTTTAACCTGCCACCTGTAGTAGCTAAAGAAATAGTAGCCAGCTGTGATAAATGTCAGCTAAAAGGAGAAGCCATGCATGGACAAGTGGACTGTAGTCCAGGCATATGGCAACTAGATTGTACACATTTAGAAGGAAAAGTTATCCTCGTAGCAGTTCATGTGGCGAGTGGTTATATAGAAGCAGAAGTTATTCCAGCCGAAACAGGGCAGGAAACAGCGTATTTTCTTTTAAAATTAGCAGGAAGATGGCCAGTAAAAACAATACATACTGACAATGGCAGCAATTTCACCGGTGCTACGGTTAGGGCCGCCTGTTGGTGGGCGGGAATCAAGCAGGAATTTGGGATTCCCTACAATCCCCAAAGTCAAGGAGTAGTAGAATCTATGCACAAAGAATTAAAGAAAATTATAGGACAGGTAAGAGATCAGGCTGAACATCTTAAGACAGCAGTTCAAATGGCAGTATTCATCCACAATTTTAAAAGAAAAGGGGGGATTGGGGGGTACAGTGCAGGGGAAAGAATAGTTGACATAATAGCAACAGACATACAAACTAAAGAATTACAAAAACAAATTACAAAAATTCAAAATTTTCGCGTCTATTACAGGGACAGCAGAAATCCACTCTGGAAAGGACCCGCAAAGCTCCTCTGGAAAGGTGAAGGGGCCGTAGTTATACAAGATAATAGTGACATAAAAGTAGTGCCAAGAAGAAAAGCAAAGATCATTAGGGATTATGGAAAACAGATGGCAGGAGATGATTGTGTGGCAAGTAGACAGGATGAGGAT",
+       "subtype": "B"
+      },
+      "source": "VQA",
+      "testCode": "AVIN",
+      "vnum": "VQ-2"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": [
+    {
+     "node": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+      "name": "Panel 1b",
+      "receivedAt": "2026-03-01",
+      "sequence": {
+       "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "subtype": "B"
+      },
+      "source": "CAP",
+      "testCode": "AVRT",
+      "vnum": "PT-1"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": []
+  }
+ },
+ {
+  "proficiencySamples": {
+   "edges": [
+    {
+     "node": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+      "name": "Panel 1b",
+      "receivedAt": "2026-03-01",
+      "sequence": {
+       "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "subtype": "B"
+      },
+      "source": "CAP",
+      "testCode": "AVRT",
+      "vnum": "PT-1"
+     }
+    }
+   ]
+  }
+ }
+]

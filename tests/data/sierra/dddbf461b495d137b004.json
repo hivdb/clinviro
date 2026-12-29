@@ -1,0 +1,112 @@
+{
+ "data": {
+  "viewer": {
+   "sequenceAnalysis": [
+    {
+     "inputSequence": {
+      "header": "1"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "2"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "3"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "4"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "5"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "6"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "7"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "8"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "9"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "10"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "11"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "12"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    },
+    {
+     "inputSequence": {
+      "header": "13"
+     },
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B"
+     }
+    }
+   ]
+  }
+ }
+}

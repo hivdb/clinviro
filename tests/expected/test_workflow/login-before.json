@@ -1,0 +1,22 @@
+[
+ {
+  "userAuthenticated": false
+ },
+ {
+  "version": {
+   "date": "2017-11-14T00:00:00",
+   "text": "0.3.2"
+  }
+ },
+ {
+  "clientMutationId": "1",
+  "userAuthenticated": false
+ },
+ {
+  "clientMutationId": "2",
+  "userAuthenticated": false
+ },
+ {
+  "userAuthenticated": false
+ }
+]

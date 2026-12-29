@@ -1,0 +1,201 @@
+[
+ {
+  "clientMutationId": "38",
+  "patient": {
+   "birthday": "1970-01-31",
+   "firstname": "Ann",
+   "id": "1",
+   "lastname": "Alpha-Omega",
+   "medicalRecords": [
+    {
+     "mrid": "M-1003",
+     "visitsCount": 0
+    },
+    {
+     "mrid": "M-1002",
+     "visitsCount": 1
+    },
+    {
+     "mrid": "M-1001",
+     "visitsCount": 3
+    }
+   ],
+   "ptnum": "1",
+   "visits": {
+    "edges": [
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "mrid": "M-1001"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "mrid": "M-1002"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "mrid": "M-1001"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "mrid": "M-1001"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "clientMutationId": "39",
+  "patient": {
+   "birthday": "1970-01-31",
+   "firstname": "Ann",
+   "id": "1",
+   "lastname": "Alpha-Omega",
+   "medicalRecords": [
+    {
+     "mrid": "M-1003",
+     "visitsCount": 3
+    },
+    {
+     "mrid": "M-1002",
+     "visitsCount": 1
+    }
+   ],
+   "ptnum": "1",
+   "visits": {
+    "edges": [
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "mrid": "M-1003"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "mrid": "M-1002"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "mrid": "M-1003"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "mrid": "M-1003"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "clientMutationId": "40",
+  "patient": {
+   "birthday": "1970-01-31",
+   "firstname": "Ann",
+   "id": "1",
+   "lastname": "Alpha-Omega",
+   "medicalRecords": [
+    {
+     "mrid": "M-1003",
+     "visitsCount": 3
+    },
+    {
+     "mrid": "M-1002",
+     "visitsCount": 1
+    }
+   ],
+   "ptnum": "1",
+   "visits": {
+    "edges": [
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "mrid": "M-1003"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "mrid": "M-1002"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "mrid": "M-1003"
+      }
+     },
+     {
+      "node": {
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "mrid": "M-1003"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "patients": {
+   "edges": [
+    {
+     "node": {
+      "birthday": "1970-01-31",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Ann",
+      "lastname": "Alpha-Omega",
+      "medicalRecords": [
+       {
+        "mrid": "M-1003"
+       },
+       {
+        "mrid": "M-1002"
+       }
+      ],
+      "ptnum": "1",
+      "visits": {
+       "edges": [
+        {
+         "node": {
+          "collectedAt": "2024-01-10",
+          "id": "UGF0aWVudFZpc2l0OjE="
+         }
+        },
+        {
+         "node": {
+          "collectedAt": "2025-01-10",
+          "id": "UGF0aWVudFZpc2l0OjI="
+         }
+        },
+        {
+         "node": {
+          "collectedAt": "2026-02-20",
+          "id": "UGF0aWVudFZpc2l0OjQ="
+         }
+        },
+        {
+         "node": {
+          "collectedAt": "2026-02-25",
+          "id": "UGF0aWVudFZpc2l0OjU="
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ }
+]

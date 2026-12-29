@@ -1,0 +1,177 @@
+[
+ {
+  "clientMutationId": "12",
+  "patient": {
+   "ptnum": "1"
+  }
+ },
+ {
+  "clientMutationId": "13",
+  "patient": {
+   "ptnum": "2"
+  }
+ },
+ {
+  "clientMutationId": "14",
+  "patient": {
+   "ptnum": "3"
+  }
+ },
+ {
+  "patients": {
+   "edges": [
+    {
+     "node": {
+      "birthday": "1970-01-31",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Ann",
+      "lastname": "Alpha",
+      "medicalRecords": [
+       {
+        "mrid": "M-1002"
+       },
+       {
+        "mrid": "M-1001"
+       }
+      ],
+      "ptnum": "1",
+      "visits": {
+       "edges": []
+      }
+     }
+    },
+    {
+     "node": {
+      "birthday": "1971-02-28",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Ann",
+      "lastname": "Alphb",
+      "medicalRecords": [
+       {
+        "mrid": "M-2001"
+       }
+      ],
+      "ptnum": "2",
+      "visits": {
+       "edges": []
+      }
+     }
+    },
+    {
+     "node": {
+      "birthday": "1955-12-01",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Se\u00f1or \u010capek",
+      "lastname": "Gamma-Ray",
+      "medicalRecords": [
+       {
+        "mrid": "M-3001"
+       }
+      ],
+      "ptnum": "3",
+      "visits": {
+       "edges": []
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "patients": {
+   "edges": [
+    {
+     "node": {
+      "birthday": "1970-01-31",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Ann",
+      "lastname": "Alpha",
+      "medicalRecords": [
+       {
+        "mrid": "M-1002"
+       },
+       {
+        "mrid": "M-1001"
+       }
+      ],
+      "ptnum": "1",
+      "visits": {
+       "edges": []
+      }
+     }
+    },
+    {
+     "node": {
+      "birthday": "1971-02-28",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Ann",
+      "lastname": "Alphb",
+      "medicalRecords": [
+       {
+        "mrid": "M-2001"
+       }
+      ],
+      "ptnum": "2",
+      "visits": {
+       "edges": []
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "patients": {
+   "edges": [
+    {
+     "node": {
+      "birthday": "1970-01-31",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Ann",
+      "lastname": "Alpha",
+      "medicalRecords": [
+       {
+        "mrid": "M-1002"
+       },
+       {
+        "mrid": "M-1001"
+       }
+      ],
+      "ptnum": "1",
+      "visits": {
+       "edges": []
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "patients": {
+   "edges": []
+  }
+ },
+ {
+  "patients": {
+   "edges": [
+    {
+     "node": {
+      "birthday": "1971-02-28",
+      "createdAt": "2026-03-02T17:10:00+00:00",
+      "firstname": "Ann",
+      "lastname": "Alphb",
+      "medicalRecords": [
+       {
+        "mrid": "M-2001"
+       }
+      ],
+      "ptnum": "2",
+      "visits": {
+       "edges": []
+      }
+     }
+    }
+   ]
+  }
+ }
+]

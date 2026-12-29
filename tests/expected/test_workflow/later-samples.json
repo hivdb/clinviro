@@ -1,0 +1,322 @@
+[
+ {
+  "clientMutationId": "21",
+  "patientSample": {
+   "id": "5",
+   "latestReports": [
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "pdf"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.docx",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "docx"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "text/plain",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.txt",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "txt"
+    }
+   ]
+  },
+  "patientVisit": {
+   "id": "UGF0aWVudFZpc2l0OjQ=",
+   "ptnum": 1
+  }
+ },
+ {
+  "clientMutationId": "22",
+  "patientSample": {
+   "id": "6",
+   "latestReports": [
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "pdf"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.docx",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "docx"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "text/plain",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.txt",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "txt"
+    }
+   ]
+  },
+  "patientVisit": {
+   "id": "UGF0aWVudFZpc2l0OjU=",
+   "ptnum": 1
+  }
+ },
+ {
+  "clientMutationId": "23",
+  "patientSample": {
+   "id": "7",
+   "latestReports": [
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "pdf"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.docx",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "docx"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "text/plain",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.txt",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "txt"
+    }
+   ]
+  },
+  "patientVisit": {
+   "id": "UGF0aWVudFZpc2l0OjY=",
+   "ptnum": 2
+  }
+ },
+ {
+  "clientMutationId": "24",
+  "patientSample": {
+   "id": "8",
+   "latestReports": [
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/json",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.json",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "json"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/pdf",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.pdf",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "pdf"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.docx",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "docx"
+    },
+    {
+     "content": {
+      "(json)": {
+       "_public_url": null,
+       "content_type": "text/plain",
+       "depot_name": "default",
+       "file_id": "<uuid>",
+       "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.txt",
+       "files": [
+        "default/<uuid>"
+       ],
+       "path": "default/<uuid>",
+       "uploaded_at": "2026-03-03 18:00:00"
+      }
+     },
+     "contentType": "txt"
+    }
+   ]
+  },
+  "patientVisit": {
+   "id": "UGF0aWVudFZpc2l0Ojc=",
+   "ptnum": 2
+  }
+ }
+]

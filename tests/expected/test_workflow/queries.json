@@ -1,0 +1,5142 @@
+[
+ {
+  "data": {
+   "clinics": {
+    "edges": [
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjM=",
+       "isActive": true,
+       "name": "another clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjI=",
+       "isActive": true,
+       "name": "M\u00fcller Sons Clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjE=",
+       "isActive": true,
+       "name": "Sample Clinic"
+      }
+     }
+    ]
+   },
+   "physicians": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Eve",
+       "id": "UGh5c2ljaWFuOjE=",
+       "lastname": "Example"
+      }
+     },
+     {
+      "node": {
+       "firstname": "",
+       "id": "UGh5c2ljaWFuOjM=",
+       "lastname": "Mononym"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Zo\u00eb",
+       "id": "UGh5c2ljaWFuOjI=",
+       "lastname": "O'Test"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "form-options",
+  "variables": {}
+ },
+ {
+  "data": {
+   "clinics": {
+    "edges": [
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjE=",
+       "isActive": true,
+       "name": "Sample Clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjM=",
+       "isActive": true,
+       "name": "another clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjI=",
+       "isActive": true,
+       "name": "M\u00fcller Sons Clinic"
+      }
+     }
+    ]
+   },
+   "physicians": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Eve",
+       "id": "UGh5c2ljaWFuOjE=",
+       "lastname": "Example"
+      }
+     },
+     {
+      "node": {
+       "firstname": "",
+       "id": "UGh5c2ljaWFuOjM=",
+       "lastname": "Mononym"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Zo\u00eb",
+       "id": "UGh5c2ljaWFuOjI=",
+       "lastname": "O'Test"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "form-options",
+  "variables": {
+   "ptnum": "1"
+  }
+ },
+ {
+  "data": {
+   "clinics": {
+    "edges": [
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjE=",
+       "isActive": true,
+       "name": "Sample Clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjM=",
+       "isActive": true,
+       "name": "another clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjI=",
+       "isActive": true,
+       "name": "M\u00fcller Sons Clinic"
+      }
+     }
+    ]
+   },
+   "physicians": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Eve",
+       "id": "UGh5c2ljaWFuOjE=",
+       "lastname": "Example"
+      }
+     },
+     {
+      "node": {
+       "firstname": "",
+       "id": "UGh5c2ljaWFuOjM=",
+       "lastname": "Mononym"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Zo\u00eb",
+       "id": "UGh5c2ljaWFuOjI=",
+       "lastname": "O'Test"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "form-options",
+  "variables": {
+   "ptnum": "3"
+  }
+ },
+ {
+  "data": {
+   "clinics": {
+    "edges": [
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjE=",
+       "isActive": true,
+       "name": "Sample Clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjM=",
+       "isActive": true,
+       "name": "another clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjI=",
+       "isActive": true,
+       "name": "M\u00fcller Sons Clinic"
+      }
+     }
+    ]
+   },
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "birthday": "1970-01-31",
+       "firstname": "Ann",
+       "id": "1",
+       "lastname": "Alpha-Omega",
+       "medicalRecords": [
+        {
+         "mrid": "M-1003"
+        },
+        {
+         "mrid": "M-1002"
+        }
+       ],
+       "ptnum": "1",
+       "visits": {
+        "edges": [
+         {
+          "node": {
+           "collectedAt": "2024-01-10",
+           "id": "UGF0aWVudFZpc2l0OjE=",
+           "samples": [
+            {
+             "amplifiable": true,
+             "id": "2",
+             "receivedAt": "2024-01-12",
+             "sequence": {
+              "genes": [
+               "IN"
+              ],
+              "naseq": "TTTTTAGATGGAATAGATAAGGCCCAAGATGAACATGAGAAATATCACAGTAATTGGAGAGCAATGGCTAGTGATTTTAACCTGCCACCTGTTGTAGCAAAAGAAATAGTTGCAAGCTGTGATAAATGTCAGCTAAAAGGAGAAGCCATGCATGGACAAGTAGACTGTAGTCCAGGAATATGGCAACTAGATTGTACACATTTAGAAGGTAAAGTTATCCTGGTAGCAGTTCATGTAGCCAGTGGATATATAGAAGCAGAAGTTATTCCGGCAGAAACAGGGCAGGAAACAGCATATTTTCTTTTAAAATTAGCTGGAAGATGGCCAGTAAAAACAATACATACTGACAATGGCAGCAATTTCACAGGTGCTACGGTTAGGGCCGCCTGTTGGTGGGCGGGAATCAAGCAGGAATTTAGCATTCCCTACAATCCCCAAAGTCACGGAGTAGTAGAATCTATGAATAAAGAATTAAAGAAAATTATAGGACAGGTAAGAGATCAGGCTGAACATCTTAAGACAGCAGTACAAATGGCAGTATTCATCCACAATTTTAAAAGAAAAGGGGGGATTGGGGGGTACAGTGCAGGGGAAAGAATAGTAGACATAATAGCAACAGACATACAAACTAAAGAATTACAAAAACAAATTACAAAAATTCAAAATTTTCGGGTTTATTACAGGGACAGCAGAAATCCACTCTGGAAAGGACCAGCAAAGCTCCTCTGGAAAGGTGAAGGGGCAGTTGTAATACAAGATAATAGTGACATAAAAGTAGTGCCAAGAAGAAAAGCAAAGATCATTAGGGATTATGGAAAACAGATGGCAGGTGATGATTGTGTAGCAAGTAGACAGGATGAGGAT"
+             },
+             "testCode": "AVIN",
+             "vnum": "24V-1"
+            },
+            {
+             "amplifiable": true,
+             "id": "1",
+             "receivedAt": "2024-01-12",
+             "sequence": {
+              "genes": [
+               "PR",
+               "RT"
+              ],
+              "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG"
+             },
+             "testCode": "AVRT",
+             "vnum": "24V-1"
+            }
+           ]
+          }
+         },
+         {
+          "node": {
+           "collectedAt": "2025-01-10",
+           "id": "UGF0aWVudFZpc2l0OjI=",
+           "samples": [
+            {
+             "amplifiable": true,
+             "id": "3",
+             "receivedAt": "2025-01-11",
+             "sequence": {
+              "genes": [
+               "PR",
+               "RT"
+              ],
+              "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG"
+             },
+             "testCode": "AVRT",
+             "vnum": "25V-2"
+            }
+           ]
+          }
+         },
+         {
+          "node": {
+           "collectedAt": "2026-02-20",
+           "id": "UGF0aWVudFZpc2l0OjQ=",
+           "samples": [
+            {
+             "amplifiable": true,
+             "id": "5",
+             "receivedAt": "2026-02-21",
+             "sequence": {
+              "genes": [
+               "PR",
+               "RT"
+              ],
+              "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATAATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAGACCTGATGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGTTGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTTACACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG"
+             },
+             "testCode": "AVRT",
+             "vnum": "26V-4"
+            }
+           ]
+          }
+         },
+         {
+          "node": {
+           "collectedAt": "2026-02-25",
+           "id": "UGF0aWVudFZpc2l0OjU=",
+           "samples": [
+            {
+             "amplifiable": true,
+             "id": "6",
+             "receivedAt": "2026-02-26",
+             "sequence": {
+              "genes": [
+               "PR",
+               "RT"
+              ],
+              "naseq": "CCTCAGGTCACTCTTTGGCAACGACCGCTCGTGACTATAAAGATAGGAGGCCAACTAAAGGAAGCCCTCTTAGATACTGGGGCAGATGATACTGTCTTAGAAGAAATGAGTTTGCCTGGAAGATGGAAACCTAAAATGATAGGTGGTATTGGGGGTTTTATCAAAGTGAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGTACTGTATTAGTAGGACCTACTCCCGTGAACATAATTGGCAGAAATCTATTGACTCAGATTGGTTGCACCTTAAATTTTCCGATTAGCCCTATTGAGACAGTCCCAGTAAAATTAAAGCCAGGAATGGATGGCCCCAAAGTAAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCGTTAGTCGAAATTTGTACCGAGATGGAAAAGGAAGGGAAAATTTCTAAAATTGGTCCAGAAAATCCATACAATACGCCAGTGTTTGCAATAAAGAAAAAAGACAGTACCAAATGGAGAAAATTAGTTGATTTCAGAGAACTAAATAAGAGAACCCAAGACTTCTGGGAAGTGCAATTAGGGATACCACATCCTGCAGGGTTAAAAAAGAAAAAATCTGTAACTGTTCTAGATGTGGGTGATGCATATTTTTCGGTACCCTTAGATGAAGACTTCAGGAAGTATACTGCGTTTACCATACCCAGTATAAACAATGAGACACCAGGCATTAGATATCAGTACAATGTTCTTCCTCAGGGATGGAAAGGTTCACCAGCGATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTCATCTATCAATACATRGATGATTTGTATGTTGGTTCGGACTTAGAAATAGGACAGCATAGAACCAAAATAGAGGAGCTGAGACAACATCTCTTGAGGTGGGGACTCACAACACCAGACAAAAAACATCAGAAAGAACCGCCATTCCTTTGGATGGGATATGAACTGCATCCCGATAAATGGACAGTGCAGCCGATAGTACTTCCTGAAAAAGACAGCTGGACGGTCAATGACATACAGAAGTTAGTAGGGAAATTGAATTGGGCCAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTGCTAAGAGGAACCAAAGCTCTGACCGAAGTCATACCCCTGACGGAAGAAGCAGAG"
+             },
+             "testCode": "AVRT",
+             "vnum": "26V-5"
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "physicians": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Eve",
+       "id": "UGh5c2ljaWFuOjE=",
+       "lastname": "Example"
+      }
+     },
+     {
+      "node": {
+       "firstname": "",
+       "id": "UGh5c2ljaWFuOjM=",
+       "lastname": "Mononym"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Zo\u00eb",
+       "id": "UGh5c2ljaWFuOjI=",
+       "lastname": "O'Test"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "new-sample",
+  "variables": {
+   "ptnum": "1"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "mrid": "M-1003",
+       "samples": [
+        {
+         "amplifiable": true,
+         "clinic": {
+          "id": "Q2xpbmljOjE="
+         },
+         "id": "2",
+         "isApproved": true,
+         "labnotes": "",
+         "notes": "",
+         "physician": {
+          "id": "UGh5c2ljaWFuOjE="
+         },
+         "receivedAt": "2024-01-12",
+         "sequence": {
+          "filename": "a_in.fasta",
+          "genes": [
+           "IN"
+          ],
+          "naseq": "TTTTTAGATGGAATAGATAAGGCCCAAGATGAACATGAGAAATATCACAGTAATTGGAGAGCAATGGCTAGTGATTTTAACCTGCCACCTGTTGTAGCAAAAGAAATAGTTGCAAGCTGTGATAAATGTCAGCTAAAAGGAGAAGCCATGCATGGACAAGTAGACTGTAGTCCAGGAATATGGCAACTAGATTGTACACATTTAGAAGGTAAAGTTATCCTGGTAGCAGTTCATGTAGCCAGTGGATATATAGAAGCAGAAGTTATTCCGGCAGAAACAGGGCAGGAAACAGCATATTTTCTTTTAAAATTAGCTGGAAGATGGCCAGTAAAAACAATACATACTGACAATGGCAGCAATTTCACAGGTGCTACGGTTAGGGCCGCCTGTTGGTGGGCGGGAATCAAGCAGGAATTTAGCATTCCCTACAATCCCCAAAGTCACGGAGTAGTAGAATCTATGAATAAAGAATTAAAGAAAATTATAGGACAGGTAAGAGATCAGGCTGAACATCTTAAGACAGCAGTACAAATGGCAGTATTCATCCACAATTTTAAAAGAAAAGGGGGGATTGGGGGGTACAGTGCAGGGGAAAGAATAGTAGACATAATAGCAACAGACATACAAACTAAAGAATTACAAAAACAAATTACAAAAATTCAAAATTTTCGGGTTTATTACAGGGACAGCAGAAATCCACTCTGGAAAGGACCAGCAAAGCTCCTCTGGAAAGGTGAAGGGGCAGTTGTAATACAAGATAATAGTGACATAAAAGTAGTGCCAAGAAGAAAAGCAAAGATCATTAGGGATTATGGAAAACAGATGGCAGGTGATGATTGTGTAGCAAGTAGACAGGATGAGGAT",
+          "subtype": "B"
+         },
+         "testCode": "AVIN",
+         "vnum": "24V-1"
+        },
+        {
+         "amplifiable": true,
+         "clinic": {
+          "id": "Q2xpbmljOjE="
+         },
+         "id": "1",
+         "isApproved": true,
+         "labnotes": "ok",
+         "notes": "First <sample> & more",
+         "physician": {
+          "id": "UGh5c2ljaWFuOjE="
+         },
+         "receivedAt": "2024-01-12",
+         "sequence": {
+          "filename": "a1.fasta",
+          "genes": [
+           "PR",
+           "RT"
+          ],
+          "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG",
+          "subtype": "B"
+         },
+         "testCode": "AVRT",
+         "vnum": "24V-1"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "operation": "one-sample",
+  "variables": {
+   "visitId": "UGF0aWVudFZpc2l0OjE="
+  }
+ },
+ {
+  "data": {
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "birthday": "1970-01-31",
+       "firstname": "Ann",
+       "id": "1",
+       "lastname": "Alpha-Omega",
+       "medicalRecords": [
+        {
+         "mrid": "M-1003",
+         "visitsCount": 3
+        },
+        {
+         "mrid": "M-1002",
+         "visitsCount": 1
+        }
+       ],
+       "ptnum": "1",
+       "visits": {
+        "edges": [
+         {
+          "node": {
+           "collectedAt": "2024-01-10",
+           "id": "UGF0aWVudFZpc2l0OjE=",
+           "mrid": "M-1003",
+           "samples": [
+            {
+             "clinic": {
+              "id": "Q2xpbmljOjE=",
+              "name": "Sample Clinic"
+             },
+             "id": "2",
+             "physician": {
+              "firstname": "Eve",
+              "id": "UGh5c2ljaWFuOjE=",
+              "lastname": "Example"
+             },
+             "testCode": "AVIN"
+            },
+            {
+             "clinic": {
+              "id": "Q2xpbmljOjE=",
+              "name": "Sample Clinic"
+             },
+             "id": "1",
+             "physician": {
+              "firstname": "Eve",
+              "id": "UGh5c2ljaWFuOjE=",
+              "lastname": "Example"
+             },
+             "testCode": "AVRT"
+            }
+           ],
+           "samplesCount": 2
+          }
+         },
+         {
+          "node": {
+           "collectedAt": "2025-01-10",
+           "id": "UGF0aWVudFZpc2l0OjI=",
+           "mrid": "M-1002",
+           "samples": [
+            {
+             "clinic": {
+              "id": "Q2xpbmljOjE=",
+              "name": "Sample Clinic"
+             },
+             "id": "3",
+             "physician": {
+              "firstname": "Eve",
+              "id": "UGh5c2ljaWFuOjE=",
+              "lastname": "Example"
+             },
+             "testCode": "AVRT"
+            }
+           ],
+           "samplesCount": 1
+          }
+         },
+         {
+          "node": {
+           "collectedAt": "2026-02-20",
+           "id": "UGF0aWVudFZpc2l0OjQ=",
+           "mrid": "M-1003",
+           "samples": [
+            {
+             "clinic": {
+              "id": "Q2xpbmljOjE=",
+              "name": "Sample Clinic"
+             },
+             "id": "5",
+             "physician": {
+              "firstname": "Eve",
+              "id": "UGh5c2ljaWFuOjE=",
+              "lastname": "Example"
+             },
+             "testCode": "AVRT"
+            }
+           ],
+           "samplesCount": 1
+          }
+         },
+         {
+          "node": {
+           "collectedAt": "2026-02-25",
+           "id": "UGF0aWVudFZpc2l0OjU=",
+           "mrid": "M-1003",
+           "samples": [
+            {
+             "clinic": {
+              "id": "Q2xpbmljOjE=",
+              "name": "Sample Clinic"
+             },
+             "id": "6",
+             "physician": {
+              "firstname": "Eve",
+              "id": "UGh5c2ljaWFuOjE=",
+              "lastname": "Example"
+             },
+             "testCode": "AVRT"
+            }
+           ],
+           "samplesCount": 1
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  "operation": "one-patient",
+  "variables": {
+   "ptnum": "1"
+  }
+ },
+ {
+  "data": {
+   "patients": {
+    "edges": []
+   }
+  },
+  "operation": "one-patient",
+  "variables": {
+   "ptnum": "99999"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [],
+    "pageInfo": {
+     "hasNextPage": false
+    }
+   }
+  },
+  "operation": "daily-reports",
+  "variables": {
+   "end": "2026-03-08T08:00:00.000Z",
+   "first": 100,
+   "sampleIds": [],
+   "start": "2026-03-01T08:00:00.000Z"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "node": {
+       "collectedAt": "2026-02-20",
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       },
+       "ptnum": 2,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "7",
+         "isApproved": false,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-21",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0OjY="
+         },
+         "vnum": "26V-6"
+        }
+       ]
+      }
+     },
+     {
+      "node": {
+       "collectedAt": "2025-01-10",
+       "mrid": "M-1002",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       },
+       "ptnum": 1,
+       "samples": [
+        {
+         "enteredAt": "2026-03-02T18:10:00+00:00",
+         "id": "3",
+         "isApproved": true,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 20:00:00"
+            }
+           },
+           "contentType": "txt"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 20:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 20:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 20:00:00"
+            }
+           },
+           "contentType": "pdf"
+          }
+         ],
+         "receivedAt": "2025-01-11",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0OjI="
+         },
+         "vnum": "25V-2"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "hasNextPage": true
+    }
+   }
+  },
+  "operation": "daily-reports",
+  "variables": {
+   "first": 2,
+   "sampleIds": [
+    "1",
+    "3",
+    "7"
+   ]
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "node": {
+       "collectedAt": "2026-02-25",
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       },
+       "ptnum": 2,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "8",
+         "isApproved": false,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-26",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0Ojc="
+         },
+         "vnum": "26V-7"
+        }
+       ]
+      }
+     },
+     {
+      "node": {
+       "collectedAt": "2026-02-20",
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       },
+       "ptnum": 2,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "7",
+         "isApproved": false,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-21",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0OjY="
+         },
+         "vnum": "26V-6"
+        }
+       ]
+      }
+     },
+     {
+      "node": {
+       "collectedAt": "2026-02-25",
+       "mrid": "M-1003",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       },
+       "ptnum": 1,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "6",
+         "isApproved": false,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-26",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0OjU="
+         },
+         "vnum": "26V-5"
+        }
+       ]
+      }
+     },
+     {
+      "node": {
+       "collectedAt": "2026-02-20",
+       "mrid": "M-1003",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       },
+       "ptnum": 1,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "5",
+         "isApproved": true,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-21",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0OjQ="
+         },
+         "vnum": "26V-4"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "hasNextPage": false
+    }
+   }
+  },
+  "operation": "daily-reports",
+  "variables": {
+   "first": 5,
+   "start": "2026-03-03T00:00:00-08:00"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "node": {
+       "collectedAt": "2026-02-20",
+       "mrid": "M-2001",
+       "samples": [
+        {
+         "amplifiable": true,
+         "id": "7",
+         "receivedAt": "2026-02-21",
+         "reports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json",
+           "createdAt": "2026-03-03T18:00:00+00:00",
+           "id": "25"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf",
+           "createdAt": "2026-03-03T18:00:00+00:00",
+           "id": "26"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx",
+           "createdAt": "2026-03-03T18:00:00+00:00",
+           "id": "27"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt",
+           "createdAt": "2026-03-03T18:00:00+00:00",
+           "id": "28"
+          }
+         ],
+         "testCode": "AVRT",
+         "vnum": "26V-6"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "birthday": "1971-02-28",
+       "firstname": "Ann",
+       "lastname": "Alphb"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "patient-reports",
+  "variables": {
+   "ptnum": "2",
+   "visitId": "UGF0aWVudFZpc2l0OjY="
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2025-01-10",
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "3",
+         "patientVisitId": 2,
+         "physicianId": "1",
+         "sequenceId": 13,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjE=",
+     "hasNextPage": true,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "first": 2
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjU=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjY=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjY=",
+     "hasNextPage": false,
+     "hasPreviousPage": true,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjU="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "last": 2
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2026-02-03",
+       "id": "UGF0aWVudFZpc2l0OjM=",
+       "ptnum": 3,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "4",
+         "patientVisitId": 3,
+         "physicianId": "1",
+         "sequenceId": 3,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjM=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjQ=",
+      "node": {
+       "collectedAt": "2025-01-10",
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "3",
+         "patientVisitId": 2,
+         "physicianId": "1",
+         "sequenceId": 13,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjU=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjY=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "6",
+         "patientVisitId": 5,
+         "physicianId": "1",
+         "sequenceId": 5,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjY=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "orderBy": [
+    "ptnum_desc",
+    "collected_at_asc"
+   ]
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "6",
+         "patientVisitId": 5,
+         "physicianId": "1",
+         "sequenceId": 5,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjI=",
+     "hasNextPage": true,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "first": 3,
+   "orderBy": [
+    "collected_at_desc"
+   ]
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2025-01-10",
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "3",
+         "patientVisitId": 2,
+         "physicianId": "1",
+         "sequenceId": 13,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjM=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "6",
+         "patientVisitId": 5,
+         "physicianId": "1",
+         "sequenceId": 5,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjQ=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjU=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjU=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "namePrefix": "alph"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2025-01-10",
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "3",
+         "patientVisitId": 2,
+         "physicianId": "1",
+         "sequenceId": 13,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjM=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "6",
+         "patientVisitId": 5,
+         "physicianId": "1",
+         "sequenceId": 5,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjM=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "namePrefix": "alpha, ann"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2025-01-10",
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "3",
+         "patientVisitId": 2,
+         "physicianId": "1",
+         "sequenceId": 13,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-03",
+       "id": "UGF0aWVudFZpc2l0OjM=",
+       "ptnum": 3,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "4",
+         "patientVisitId": 3,
+         "physicianId": "1",
+         "sequenceId": 3,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjM=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjQ=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "6",
+         "patientVisitId": 5,
+         "physicianId": "1",
+         "sequenceId": 5,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjU=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjY=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjY=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "clinicPrefix": "sample"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjE=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "mrid": "M-2001"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2026-02-03",
+       "id": "UGF0aWVudFZpc2l0OjM=",
+       "ptnum": 3,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "4",
+         "patientVisitId": 3,
+         "physicianId": "1",
+         "sequenceId": 3,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjI=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "ptnums": [
+    "2",
+    "3"
+   ]
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2026-02-03",
+       "id": "UGF0aWVudFZpc2l0OjM=",
+       "ptnum": 3,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "4",
+         "patientVisitId": 3,
+         "physicianId": "1",
+         "sequenceId": 3,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjI=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "collectedAtEnd": "2026-02-20T00:00:00",
+   "collectedAtStart": "2026-02-01T00:00:00"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "6",
+         "patientVisitId": 5,
+         "physicianId": "1",
+         "sequenceId": 5,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjE=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "receivedAtStart": "2026-02-26T00:00:00Z"
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2025-01-10",
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "3",
+         "patientVisitId": 2,
+         "physicianId": "1",
+         "sequenceId": 13,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjE=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "receivedAtEnd": "2025-02-26T00:00:00Z"
+  }
+ },
+ {
+  "data": {
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Ann",
+       "hivdbPtid": null,
+       "id": "2",
+       "lastname": "Alphb"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Ann",
+       "hivdbPtid": null,
+       "id": "1",
+       "lastname": "Alpha-Omega"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "patients-by",
+  "variables": {
+   "namePrefix": "alph"
+  }
+ },
+ {
+  "data": {
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Ann",
+       "hivdbPtid": null,
+       "id": "2",
+       "lastname": "Alphb"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Ann",
+       "hivdbPtid": null,
+       "id": "1",
+       "lastname": "Alpha-Omega"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "patients-by",
+  "variables": {
+   "birthdayStart": "1960-01-01T00:00:00Z"
+  }
+ },
+ {
+  "data": {
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Se\u00f1or \u010capek",
+       "hivdbPtid": null,
+       "id": "3",
+       "lastname": "Gamma-Ray"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "patients-by",
+  "variables": {
+   "birthdayEnd": "1960-01-01T00:00:00Z"
+  }
+ },
+ {
+  "data": {
+   "clinics": {
+    "edges": [
+     {
+      "node": {
+       "canonicalId": null,
+       "id": "Q2xpbmljOjM=",
+       "name": "another clinic"
+      }
+     },
+     {
+      "node": {
+       "canonicalId": null,
+       "id": "Q2xpbmljOjI=",
+       "name": "M\u00fcller Sons Clinic"
+      }
+     },
+     {
+      "node": {
+       "canonicalId": null,
+       "id": "Q2xpbmljOjE=",
+       "name": "Sample Clinic"
+      }
+     }
+    ]
+   },
+   "physicians": {
+    "edges": [
+     {
+      "node": {
+       "lastname": "O'Test"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "names",
+  "variables": {
+   "prefix": "o"
+  }
+ },
+ {
+  "data": {
+   "auditLogs": {
+    "edges": [
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6Mjk=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 17
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 18
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 19
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 20
+          }
+         ],
+         "sample_id": 5,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6MzA=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 49
+          },
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 46
+          },
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 47
+          },
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 48
+          }
+         ],
+         "sample_id": 3,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6MzE=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 36
+          },
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 37
+          },
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 40
+          },
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 41
+          }
+         ],
+         "sample_id": 1,
+         "sample_type": "proficiency_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     }
+    ]
+   }
+  },
+  "operation": "audit-logs",
+  "variables": {
+   "first": 3
+  }
+ },
+ {
+  "data": {
+   "auditLogs": {
+    "edges": [
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6Mjk=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 17
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 18
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 19
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 20
+          }
+         ],
+         "sample_id": 5,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6MzA=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 49
+          },
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 46
+          },
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 47
+          },
+          {
+           "created_at": "2026-03-03T19:10:00+00:00",
+           "report_id": 48
+          }
+         ],
+         "sample_id": 3,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6MzE=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 36
+          },
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 37
+          },
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 40
+          },
+          {
+           "created_at": "2026-03-03T18:30:00+00:00",
+           "report_id": 41
+          }
+         ],
+         "sample_id": 1,
+         "sample_type": "proficiency_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6MzI=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:20:00+00:00",
+           "report_id": 33
+          }
+         ],
+         "sample_id": 1,
+         "sample_type": "positive_control"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6MzM=",
+       "operationType": "DELETE",
+       "payload": {
+        "(json)": {
+         "reports": [],
+         "sample_id": 5,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6MzQ=",
+       "operationType": "DELETE",
+       "payload": {
+        "(json)": {
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 17
+          }
+         ],
+         "sample_id": 4,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T19:10:00+00:00",
+       "id": "QXVkaXRMb2c6Mjc=",
+       "operationType": "MODIFY",
+       "payload": {
+        "(json)": {
+         "changed_fields": [
+          {
+           "field": "collected_at",
+           "new_value": "2026-02-03",
+           "old_value": "2026-02-01"
+          },
+          {
+           "field": "vnum",
+           "new_value": "26V-3x",
+           "old_value": "26V-3"
+          },
+          {
+           "field": "physician_id",
+           "new_value": 1,
+           "old_value": 2
+          },
+          {
+           "field": "clinic_id",
+           "new_value": 1,
+           "old_value": 2
+          },
+          {
+           "field": "received_at",
+           "new_value": "2026-02-04",
+           "old_value": "2026-02-02"
+          },
+          {
+           "field": "notes",
+           "new_value": "edited",
+           "old_value": ""
+          },
+          {
+           "field": "sequence_filename",
+           "new_value": "c-renamed.fasta",
+           "old_value": "c.fasta"
+          }
+         ],
+         "manually_approved": false,
+         "patient_sample_id": 4,
+         "patient_visit_id": 3,
+         "ptnum": 3
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T19:10:00+00:00",
+       "id": "QXVkaXRMb2c6Mjg=",
+       "operationType": "MODIFY",
+       "payload": {
+        "(json)": {
+         "changed_fields": [
+          {
+           "field": "amplifiable",
+           "new_value": true,
+           "old_value": false
+          },
+          {
+           "field": "notes",
+           "new_value": "",
+           "old_value": "Unable to amplify"
+          },
+          {
+           "field": "labnotes",
+           "new_value": "",
+           "old_value": "NB on Gel"
+          },
+          {
+           "field": "sequence_naseq",
+           "new_value": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG",
+           "old_value": null
+          },
+          {
+           "field": "sequence_filename",
+           "new_value": "late.fasta",
+           "old_value": null
+          }
+         ],
+         "manually_approved": true,
+         "patient_sample_id": 3,
+         "patient_visit_id": 2,
+         "ptnum": 1
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T19:00:00+00:00",
+       "id": "QXVkaXRMb2c6MjQ=",
+       "operationType": "MODIFY",
+       "payload": {
+        "(json)": {
+         "changed_fields": [
+          {
+           "field": "lastname",
+           "new_value": "Alpha-Omega",
+           "old_value": "Alpha"
+          },
+          {
+           "field": "mrids",
+           "new_value": [
+            "M-1001",
+            "M-1002",
+            "M-1003"
+           ],
+           "old_value": [
+            "M-1001",
+            "M-1002"
+           ]
+          }
+         ],
+         "ptnum": 1
+        }
+       },
+       "target": "PATIENT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T19:00:00+00:00",
+       "id": "QXVkaXRMb2c6MjU=",
+       "operationType": "MODIFY",
+       "payload": {
+        "(json)": {
+         "changed_fields": [
+          {
+           "field": "mrids",
+           "new_value": [
+            "M-1002",
+            "M-1003"
+           ],
+           "old_value": [
+            "M-1001",
+            "M-1002",
+            "M-1003"
+           ]
+          }
+         ],
+         "ptnum": 1
+        }
+       },
+       "target": "PATIENT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T19:00:00+00:00",
+       "id": "QXVkaXRMb2c6MjY=",
+       "operationType": "MODIFY",
+       "payload": {
+        "(json)": {
+         "changed_fields": [],
+         "ptnum": 1
+        }
+       },
+       "target": "PATIENT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:30:00+00:00",
+       "id": "QXVkaXRMb2c6MjE=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "entered_at": "2026-03-03T18:30:00+00:00",
+         "name": "Panel 1",
+         "proficiency_sample_id": 1,
+         "received_at": "2026-03-01",
+         "source": "CAP",
+         "test_code": "AVRT",
+         "vnum": "PT-1"
+        }
+       },
+       "target": "PROFICIENCY_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:30:00+00:00",
+       "id": "QXVkaXRMb2c6MjI=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "entered_at": "2026-03-03T18:30:00+00:00",
+         "name": "Panel 1",
+         "proficiency_sample_id": 2,
+         "received_at": "2025-11-01",
+         "source": "VQA",
+         "test_code": "AVIN",
+         "vnum": "VQ-2"
+        }
+       },
+       "target": "PROFICIENCY_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:30:00+00:00",
+       "id": "QXVkaXRMb2c6MjM=",
+       "operationType": "MODIFY",
+       "payload": {
+        "(json)": {
+         "changed_fields": [
+          {
+           "field": "name",
+           "new_value": "Panel 1b",
+           "old_value": "Panel 1"
+          },
+          {
+           "field": "labnotes",
+           "new_value": "changed",
+           "old_value": null
+          },
+          {
+           "field": "sequence_naseq",
+           "new_value": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+           "old_value": "CCGCAGGTCACGCTTTGGCAACGGCCCCTGGTAACAATAAAGATAGGGGGTCAACTCAAGGAAGCTCTATTAGATACTGGGGCAGATGATACCGTATTAGAAGAAATGAGTTTGCCTGGCAGATGGAAACCGAAAATGATAGGAGGAATTGGAGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGGCATAAAGCTATAGGTACAGTATTAGTAGGACCTACCCCCGTCAACATAATTGGAAGAAATCTAATGACACAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTGAAATTAAAGCCAGGTATGGATGGCCCGAAAGTCAAACAATGGCCATTGACCGAAGAAAAAATAAAAGCATTAGTGGAAATTTGTACAGAGATGGAAAAGGAAGGAAAAATTTCGAAAATTGGGCCTGAAAATCCTTACAATACGCCAGTATTTGCAATAAAGAAAAAAGACAGTACAAAATGGAGAAAATTAGTGGATTTCAGAGAACTCAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCGGCCGGGTTAAAAAAGAAAAAATCTGTAACAGTACTGGATGTAGGCGATGCGTATTTTTCAGTTCCTTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACGCCGGGGATTAGATATCAGTACAATGTACTTCCACAGGGGTGGAAAGGATCACCCGCTATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTGGGATCTGACTTAGAAATAGGACAGCATAGAACAAAAATAGAGGAGCTGAGACAACATCTGTTGAGGTGGGGACTGACTACACCAGACAAAAAACATCAGAAAGAACCGCCCTTCCTCTGGATGGGTTATGAACTCCATCCAGATAAATGGACAGTACAGCCTATAGTGCTGCCTGAAAAAGACAGCTGGACTGTTAATGACATACAGAAGTTAGTTGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTCAGAGGAACCAAAGCACTAACAGAAGTAATACCGCTTACAGAAGAAGCAGAG"
+          },
+          {
+           "field": "sequence_filename",
+           "new_value": "changed.fasta",
+           "old_value": "prof.fasta"
+          }
+         ],
+         "proficiency_sample_id": 1
+        }
+       },
+       "target": "PROFICIENCY_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:20:00+00:00",
+       "id": "QXVkaXRMb2c6MTg=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "entered_at": "2026-03-03T18:20:00+00:00",
+         "lot_number": "261111",
+         "positive_control_id": 1,
+         "test_code": "AVRT"
+        }
+       },
+       "target": "POSITIVE_CONTROL",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:20:00+00:00",
+       "id": "QXVkaXRMb2c6MTk=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "entered_at": "2026-03-03T18:20:00+00:00",
+         "lot_number": "261111",
+         "positive_control_id": 2,
+         "test_code": "AVRT"
+        }
+       },
+       "target": "POSITIVE_CONTROL",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:20:00+00:00",
+       "id": "QXVkaXRMb2c6MjA=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "entered_at": "2026-03-03T18:20:00+00:00",
+         "lot_number": "261111",
+         "positive_control_id": 3,
+         "test_code": "AVRT"
+        }
+       },
+       "target": "POSITIVE_CONTROL",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:00:00+00:00",
+       "id": "QXVkaXRMb2c6MTQ=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": true,
+         "clinic": "Sample Clinic",
+         "collected_at": "2026-02-20",
+         "entered_at": "2026-03-03T18:00:00+00:00",
+         "patient_sample_id": 5,
+         "patient_visit_id": 4,
+         "physician": "Example, Eve",
+         "ptnum": 1,
+         "received_at": "2026-02-21",
+         "test_code": "AVRT",
+         "vnum": "26V-4"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:00:00+00:00",
+       "id": "QXVkaXRMb2c6MTU=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": true,
+         "clinic": "Sample Clinic",
+         "collected_at": "2026-02-25",
+         "entered_at": "2026-03-03T18:00:00+00:00",
+         "patient_sample_id": 6,
+         "patient_visit_id": 5,
+         "physician": "Example, Eve",
+         "ptnum": 1,
+         "received_at": "2026-02-26",
+         "test_code": "AVRT",
+         "vnum": "26V-5"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:00:00+00:00",
+       "id": "QXVkaXRMb2c6MTY=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": true,
+         "clinic": "Sample Clinic",
+         "collected_at": "2026-02-20",
+         "entered_at": "2026-03-03T18:00:00+00:00",
+         "patient_sample_id": 7,
+         "patient_visit_id": 6,
+         "physician": "Mononym",
+         "ptnum": 2,
+         "received_at": "2026-02-21",
+         "test_code": "AVRT",
+         "vnum": "26V-6"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-03T18:00:00+00:00",
+       "id": "QXVkaXRMb2c6MTc=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": true,
+         "clinic": "Sample Clinic",
+         "collected_at": "2026-02-25",
+         "entered_at": "2026-03-03T18:00:00+00:00",
+         "patient_sample_id": 8,
+         "patient_visit_id": 7,
+         "physician": "Example, Eve",
+         "ptnum": 2,
+         "received_at": "2026-02-26",
+         "test_code": "AVRT",
+         "vnum": "26V-7"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T18:10:00+00:00",
+       "id": "QXVkaXRMb2c6MTA=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": true,
+         "clinic": "Sample Clinic",
+         "collected_at": "2024-01-10",
+         "entered_at": "2026-03-02T18:10:00+00:00",
+         "patient_sample_id": 1,
+         "patient_visit_id": 1,
+         "physician": "Example, Eve",
+         "ptnum": 1,
+         "received_at": "2024-01-12",
+         "test_code": "AVRT",
+         "vnum": "24V-1"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T18:10:00+00:00",
+       "id": "QXVkaXRMb2c6MTE=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": true,
+         "clinic": "Sample Clinic",
+         "collected_at": "2024-01-10",
+         "entered_at": "2026-03-02T18:10:00+00:00",
+         "patient_sample_id": 2,
+         "patient_visit_id": 1,
+         "physician": "Example, Eve",
+         "ptnum": 1,
+         "received_at": "2024-01-12",
+         "test_code": "AVIN",
+         "vnum": "24V-1"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T18:10:00+00:00",
+       "id": "QXVkaXRMb2c6MTI=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": false,
+         "clinic": "Sample Clinic",
+         "collected_at": "2025-01-10",
+         "entered_at": "2026-03-02T18:10:00+00:00",
+         "patient_sample_id": 3,
+         "patient_visit_id": 2,
+         "physician": "Example, Eve",
+         "ptnum": 1,
+         "received_at": "2025-01-11",
+         "test_code": "AVRT",
+         "vnum": "25V-2"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T18:10:00+00:00",
+       "id": "QXVkaXRMb2c6MTM=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "amplifiable": true,
+         "clinic": "M\u00fcller Sons Clinic",
+         "collected_at": "2026-02-01",
+         "entered_at": "2026-03-02T18:10:00+00:00",
+         "patient_sample_id": 4,
+         "patient_visit_id": 3,
+         "physician": "O'Test, Zo\u00eb",
+         "ptnum": 3,
+         "received_at": "2026-02-02",
+         "test_code": "AVRT",
+         "vnum": "26V-3"
+        }
+       },
+       "target": "PATIENT_SAMPLE",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:10:00+00:00",
+       "id": "QXVkaXRMb2c6Nw==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "birthday": "1970-01-31",
+         "fullname": "Alpha, Ann",
+         "mrids": "M-1001, M-1002",
+         "ptnum": 1
+        }
+       },
+       "target": "PATIENT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:10:00+00:00",
+       "id": "QXVkaXRMb2c6OA==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "birthday": "1971-02-28",
+         "fullname": "Alphb, Ann",
+         "mrids": "M-2001",
+         "ptnum": 2
+        }
+       },
+       "target": "PATIENT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:10:00+00:00",
+       "id": "QXVkaXRMb2c6OQ==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "birthday": "1955-12-01",
+         "fullname": "Gamma-Ray, Se\u00f1or \u010capek",
+         "mrids": "M-3001",
+         "ptnum": 3
+        }
+       },
+       "target": "PATIENT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:05:00+00:00",
+       "id": "QXVkaXRMb2c6MQ==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "clinic_id": 1,
+         "name": "Sample Clinic"
+        }
+       },
+       "target": "CLINIC",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:05:00+00:00",
+       "id": "QXVkaXRMb2c6Mg==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "clinic_id": 2,
+         "name": "M\u00fcller Sons Clinic"
+        }
+       },
+       "target": "CLINIC",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:05:00+00:00",
+       "id": "QXVkaXRMb2c6Mw==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "clinic_id": 3,
+         "name": "another clinic"
+        }
+       },
+       "target": "CLINIC",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:05:00+00:00",
+       "id": "QXVkaXRMb2c6NA==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "name": "Example, Eve",
+         "physician_id": 1
+        }
+       },
+       "target": "PHYSICIAN",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:05:00+00:00",
+       "id": "QXVkaXRMb2c6NQ==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "name": "O'Test, Zo\u00eb",
+         "physician_id": 2
+        }
+       },
+       "target": "PHYSICIAN",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     },
+     {
+      "node": {
+       "createdAt": "2026-03-02T17:05:00+00:00",
+       "id": "QXVkaXRMb2c6Ng==",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "name": "Mononym",
+         "physician_id": 3
+        }
+       },
+       "target": "PHYSICIAN",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     }
+    ]
+   }
+  },
+  "operation": "audit-logs",
+  "variables": {}
+ },
+ {
+  "data": {
+   "auditLogs": {
+    "edges": [
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6Mjk=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 17
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 18
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 19
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 20
+          }
+         ],
+         "sample_id": 5,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     }
+    ]
+   }
+  },
+  "operation": "audit-logs",
+  "variables": {
+   "first": 1,
+   "userId": "1"
+  }
+ },
+ {
+  "data": {
+   "auditLogs": {
+    "edges": []
+   }
+  },
+  "operation": "audit-logs",
+  "variables": {
+   "userId": "2"
+  }
+ },
+ {
+  "data": {
+   "node": {
+    "__typename": "Clinic",
+    "id": "Q2xpbmljOjE=",
+    "name": "Sample Clinic"
+   }
+  },
+  "operation": "node",
+  "variables": {
+   "id": "Q2xpbmljOjE="
+  }
+ },
+ {
+  "data": {
+   "node": {
+    "__typename": "PatientVisit",
+    "collectedAt": "2024-01-10",
+    "id": "UGF0aWVudFZpc2l0OjE=",
+    "samplesCount": 2
+   }
+  },
+  "operation": "node",
+  "variables": {
+   "id": "UGF0aWVudFZpc2l0OjE="
+  }
+ },
+ {
+  "data": {
+   "similarSequences": []
+  },
+  "operation": "similar-sequences",
+  "variables": {}
+ },
+ {
+  "data": {
+   "similarSequences": [
+    {
+     "enteredAt": "2026-03-02T18:10:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "3",
+      "receivedAt": "2025-01-11",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-1002",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       }
+      },
+      "vnum": "25V-2"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "7",
+      "receivedAt": "2026-02-21",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       }
+      },
+      "vnum": "26V-6"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-02T18:10:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "1",
+      "receivedAt": "2024-01-12",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-1003",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       }
+      },
+      "vnum": "24V-1"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 1,
+     "patientSample": {
+      "id": "8",
+      "receivedAt": "2026-02-26",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       }
+      },
+      "vnum": "26V-7"
+     },
+     "pident": 99.916,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 8,
+     "patientSample": {
+      "id": "5",
+      "receivedAt": "2026-02-21",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-1003",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       }
+      },
+      "vnum": "26V-4"
+     },
+     "pident": 99.332,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    }
+   ]
+  },
+  "operation": "similar-sequences",
+  "variables": {
+   "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG"
+  }
+ },
+ {
+  "data": {
+   "similarSequences": [
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "7",
+      "receivedAt": "2026-02-21",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       }
+      },
+      "vnum": "26V-6"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 1,
+     "patientSample": {
+      "id": "8",
+      "receivedAt": "2026-02-26",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       }
+      },
+      "vnum": "26V-7"
+     },
+     "pident": 99.916,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    }
+   ]
+  },
+  "operation": "similar-sequences",
+  "variables": {
+   "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG",
+   "ptnumExclude": "1"
+  }
+ },
+ {
+  "data": {
+   "similarSequences": [
+    {
+     "enteredAt": "2026-03-02T18:10:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "3",
+      "receivedAt": "2025-01-11",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-1002",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       }
+      },
+      "vnum": "25V-2"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-02T18:10:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "1",
+      "receivedAt": "2024-01-12",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-1003",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       }
+      },
+      "vnum": "24V-1"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    }
+   ]
+  },
+  "operation": "similar-sequences",
+  "variables": {
+   "enteredBefore": "2026-03-03T00:00:00.000Z",
+   "naseq": "CCACAGGTCACTCTTTGGCAACGACCCCTCGTTACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTATTAGATACAGGAGCCGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGAATTGGCGGTTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCTATAGGAACAGTATTAGTAGGCCCTACACCTGTCAACATAATTGGAAGAAATCTGTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCTAAAGTTAAACAATGGCCATTGACAGAAGAAAAAATAAAAGCATTAGTTGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCTGAAAATCCATACAATACACCAGTATTTGCGATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAACAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTCCTTCCCCAGGGATGGAAAGGATCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTTTTGAGGTGGGGACTTACCACACCCGACAAAAAACATCAGAAAGAACCTCCATTCCTTTGGATGGGCTATGAACTCCATCCGGATAAATGGACAGTACAGCCTATAGTGCTGCCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGGAAATTGAATTGGGCAAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGAACCAAAGCGCTAACAGAAGTAATACCACTAACCGAAGAAGCAGAG"
+  }
+ },
+ {
+  "data": {
+   "similarSequences": [
+    {
+     "enteredAt": "2026-03-03T18:30:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": null,
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+      "name": "Panel 1b",
+      "receivedAt": "2026-03-01",
+      "source": "CAP",
+      "testCode": "AVRT",
+      "vnum": "PT-1"
+     },
+     "type": "proficiency_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:20:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": null,
+     "pident": 100.0,
+     "positiveControl": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjI=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl",
+      "testCode": "AVRT"
+     },
+     "proficiencySample": null,
+     "type": "positive_control"
+    },
+    {
+     "enteredAt": "2026-03-03T18:20:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": null,
+     "pident": 100.0,
+     "positiveControl": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjE=",
+      "lotNumber": "261111",
+      "note": "POSCTL 1",
+      "testCode": "AVRT"
+     },
+     "proficiencySample": null,
+     "type": "positive_control"
+    },
+    {
+     "enteredAt": "2026-03-03T18:20:00+00:00",
+     "length": 1197,
+     "mismatch": 2,
+     "patientSample": null,
+     "pident": 99.833,
+     "positiveControl": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjM=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl_changed",
+      "testCode": "AVRT"
+     },
+     "proficiencySample": null,
+     "type": "positive_control"
+    }
+   ]
+  },
+  "operation": "similar-sequences",
+  "variables": {
+   "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+   "removePositiveControls": true
+  }
+ },
+ {
+  "data": {
+   "similarSequences": [
+    {
+     "enteredAt": "2026-03-02T18:10:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "3",
+      "receivedAt": "2025-01-11",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-1002",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       }
+      },
+      "vnum": "25V-2"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": {
+      "id": "7",
+      "receivedAt": "2026-02-21",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       }
+      },
+      "vnum": "26V-6"
+     },
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 1,
+     "patientSample": {
+      "id": "8",
+      "receivedAt": "2026-02-26",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       }
+      },
+      "vnum": "26V-7"
+     },
+     "pident": 99.916,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:00:00+00:00",
+     "length": 1197,
+     "mismatch": 8,
+     "patientSample": {
+      "id": "5",
+      "receivedAt": "2026-02-21",
+      "testCode": "AVRT",
+      "visit": {
+       "mrid": "M-1003",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       }
+      },
+      "vnum": "26V-4"
+     },
+     "pident": 99.332,
+     "positiveControl": null,
+     "proficiencySample": null,
+     "type": "patient_sample"
+    }
+   ]
+  },
+  "operation": "similar-sequences",
+  "variables": {
+   "sequenceId": "1"
+  }
+ },
+ {
+  "data": {
+   "clinics": {
+    "edges": [
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjM=",
+       "isActive": true,
+       "name": "another clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjI=",
+       "isActive": true,
+       "name": "M\u00fcller Sons Clinic"
+      }
+     },
+     {
+      "node": {
+       "aliases": {
+        "edges": []
+       },
+       "canonical": null,
+       "id": "Q2xpbmljOjE=",
+       "isActive": true,
+       "name": "Sample Clinic"
+      }
+     }
+    ]
+   },
+   "physicians": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Eve",
+       "id": "UGh5c2ljaWFuOjE=",
+       "lastname": "Example"
+      }
+     },
+     {
+      "node": {
+       "firstname": "",
+       "id": "UGh5c2ljaWFuOjM=",
+       "lastname": "Mononym"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Zo\u00eb",
+       "id": "UGh5c2ljaWFuOjI=",
+       "lastname": "O'Test"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "form-options",
+  "variables": {
+   "ptnum": null
+  }
+ },
+ {
+  "data": {
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "birthday": "1971-02-28",
+       "createdAt": "2026-03-02T17:10:00+00:00",
+       "firstname": "Ann",
+       "lastname": "Alphb",
+       "medicalRecords": [
+        {
+         "mrid": "M-2001"
+        }
+       ],
+       "ptnum": "2",
+       "visits": {
+        "edges": [
+         {
+          "node": {
+           "collectedAt": "2026-02-20",
+           "id": "UGF0aWVudFZpc2l0OjY="
+          }
+         },
+         {
+          "node": {
+           "collectedAt": "2026-02-25",
+           "id": "UGF0aWVudFZpc2l0Ojc="
+          }
+         }
+        ]
+       }
+      }
+     },
+     {
+      "node": {
+       "birthday": "1955-12-01",
+       "createdAt": "2026-03-02T17:10:00+00:00",
+       "firstname": "Se\u00f1or \u010capek",
+       "lastname": "Gamma-Ray",
+       "medicalRecords": [
+        {
+         "mrid": "M-3001"
+        }
+       ],
+       "ptnum": "3",
+       "visits": {
+        "edges": [
+         {
+          "node": {
+           "collectedAt": "2026-02-03",
+           "id": "UGF0aWVudFZpc2l0OjM="
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  "operation": "patients",
+  "variables": {
+   "first": 2,
+   "mrid": null,
+   "nameFuzzymatch": null
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "node": {
+       "collectedAt": "2026-02-25",
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       },
+       "ptnum": 2,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "8",
+         "isApproved": false,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-7_AVRT_Example,Eve_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-26",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0Ojc="
+         },
+         "vnum": "26V-7"
+        }
+       ]
+      }
+     },
+     {
+      "node": {
+       "collectedAt": "2026-02-20",
+       "mrid": "M-2001",
+       "patient": {
+        "birthday": "1971-02-28",
+        "firstname": "Ann",
+        "lastname": "Alphb"
+       },
+       "ptnum": 2,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "7",
+         "isApproved": false,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alphb_M-2001_26V-6_AVRT_Mononym_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-21",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0OjY="
+         },
+         "vnum": "26V-6"
+        }
+       ]
+      }
+     },
+     {
+      "node": {
+       "collectedAt": "2026-02-25",
+       "mrid": "M-1003",
+       "patient": {
+        "birthday": "1970-01-31",
+        "firstname": "Ann",
+        "lastname": "Alpha-Omega"
+       },
+       "ptnum": 1,
+       "samples": [
+        {
+         "enteredAt": "2026-03-03T18:00:00+00:00",
+         "id": "6",
+         "isApproved": false,
+         "latestReports": [
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/json",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.json",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "json"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/pdf",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.pdf",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "pdf"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.docx",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "docx"
+          },
+          {
+           "content": {
+            "(json)": {
+             "_public_url": null,
+             "content_type": "text/plain",
+             "depot_name": "default",
+             "file_id": "<uuid>",
+             "filename": "Sample Clinic_Alpha_M-1001_26V-5_AVRT_Example,Eve_20260303T1800.txt",
+             "files": [
+              "default/<uuid>"
+             ],
+             "path": "default/<uuid>",
+             "uploaded_at": "2026-03-03 18:00:00"
+            }
+           },
+           "contentType": "txt"
+          }
+         ],
+         "receivedAt": "2026-02-26",
+         "testCode": "AVRT",
+         "visit": {
+          "id": "UGF0aWVudFZpc2l0OjU="
+         },
+         "vnum": "26V-5"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "hasNextPage": true
+    }
+   }
+  },
+  "operation": "daily-reports",
+  "variables": {
+   "end": null,
+   "first": 3,
+   "sampleIds": null,
+   "start": null
+  }
+ },
+ {
+  "data": {
+   "positiveControls": {
+    "edges": [
+     {
+      "node": {
+       "enteredAt": "2026-03-03T18:20:00+00:00",
+       "id": "UG9zaXRpdmVDb250cm9sOjE=",
+       "lotNumber": "261111",
+       "note": "POSCTL 1",
+       "sequence": {
+        "subtype": "B"
+       },
+       "testCode": "AVRT"
+      }
+     },
+     {
+      "node": {
+       "enteredAt": "2026-03-03T18:20:00+00:00",
+       "id": "UG9zaXRpdmVDb250cm9sOjI=",
+       "lotNumber": "261111",
+       "note": "POSCTL posctl",
+       "sequence": {
+        "subtype": "B"
+       },
+       "testCode": "AVRT"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "positive-controls",
+  "variables": {
+   "enteredAfter": null,
+   "enteredBefore": null,
+   "first": 2
+  }
+ },
+ {
+  "data": {
+   "proficiencySamples": {
+    "edges": [
+     {
+      "node": {
+       "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+       "name": "Panel 1b",
+       "receivedAt": "2026-03-01",
+       "sequence": {
+        "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+        "subtype": "B"
+       },
+       "source": "CAP",
+       "testCode": "AVRT",
+       "vnum": "PT-1"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "proficiency-samples",
+  "variables": {
+   "first": 1,
+   "receivedAfter": null,
+   "receivedBefore": null,
+   "source": null,
+   "vnumPrefix": null
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjE=",
+      "node": {
+       "collectedAt": "2025-01-10",
+       "id": "UGF0aWVudFZpc2l0OjI=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "3",
+         "patientVisitId": 2,
+         "physicianId": "1",
+         "sequenceId": 13,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-03",
+       "id": "UGF0aWVudFZpc2l0OjM=",
+       "ptnum": 3,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "4",
+         "patientVisitId": 3,
+         "physicianId": "1",
+         "sequenceId": 3,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjM=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjQ=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0OjU=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "6",
+         "patientVisitId": 5,
+         "physicianId": "1",
+         "sequenceId": 5,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjU=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjY=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "7",
+         "patientVisitId": 6,
+         "physicianId": "3",
+         "sequenceId": 6,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjY=",
+      "node": {
+       "collectedAt": "2026-02-25",
+       "id": "UGF0aWVudFZpc2l0Ojc=",
+       "ptnum": 2,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "8",
+         "patientVisitId": 7,
+         "physicianId": "1",
+         "sequenceId": 7,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjY=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "after": null,
+   "before": null,
+   "clinicPrefix": null,
+   "collectedAtStart": null,
+   "first": null,
+   "last": null,
+   "mrid": null,
+   "namePrefix": null,
+   "orderBy": null,
+   "ptnums": null,
+   "receivedAtEnd": null
+  }
+ },
+ {
+  "data": {
+   "patients": {
+    "edges": [
+     {
+      "node": {
+       "firstname": "Ann",
+       "hivdbPtid": null,
+       "id": "2",
+       "lastname": "Alphb"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Se\u00f1or \u010capek",
+       "hivdbPtid": null,
+       "id": "3",
+       "lastname": "Gamma-Ray"
+      }
+     },
+     {
+      "node": {
+       "firstname": "Ann",
+       "hivdbPtid": null,
+       "id": "1",
+       "lastname": "Alpha-Omega"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "patients-by",
+  "variables": {
+   "birthdayEnd": null,
+   "namePrefix": null
+  }
+ },
+ {
+  "data": {
+   "clinics": {
+    "edges": [
+     {
+      "node": {
+       "canonicalId": null,
+       "id": "Q2xpbmljOjM=",
+       "name": "another clinic"
+      }
+     },
+     {
+      "node": {
+       "canonicalId": null,
+       "id": "Q2xpbmljOjI=",
+       "name": "M\u00fcller Sons Clinic"
+      }
+     },
+     {
+      "node": {
+       "canonicalId": null,
+       "id": "Q2xpbmljOjE=",
+       "name": "Sample Clinic"
+      }
+     }
+    ]
+   },
+   "physicians": {
+    "edges": [
+     {
+      "node": {
+       "lastname": "Example"
+      }
+     },
+     {
+      "node": {
+       "lastname": "Mononym"
+      }
+     },
+     {
+      "node": {
+       "lastname": "O'Test"
+      }
+     }
+    ]
+   }
+  },
+  "operation": "names",
+  "variables": {
+   "prefix": null
+  }
+ },
+ {
+  "data": {
+   "auditLogs": {
+    "edges": [
+     {
+      "node": {
+       "createdAt": "2026-03-03T20:00:00+00:00",
+       "id": "QXVkaXRMb2c6Mjk=",
+       "operationType": "CREATE",
+       "payload": {
+        "(json)": {
+         "is_regenerated_report": true,
+         "reports": [
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 17
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 18
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 19
+          },
+          {
+           "created_at": "2026-03-03T18:00:00+00:00",
+           "report_id": 20
+          }
+         ],
+         "sample_id": 5,
+         "sample_type": "patient_sample"
+        }
+       },
+       "target": "REPORT",
+       "user": {
+        "createdAt": "2026-03-01T00:00:00+00:00",
+        "id": "1",
+        "maskedEmail": "te**ter@*.com"
+       },
+       "userId": 1
+      }
+     }
+    ]
+   }
+  },
+  "operation": "audit-logs",
+  "variables": {
+   "first": 1,
+   "userId": null
+  }
+ },
+ {
+  "data": {
+   "similarSequences": [
+    {
+     "enteredAt": "2026-03-03T18:30:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": null,
+     "pident": 100.0,
+     "positiveControl": null,
+     "proficiencySample": {
+      "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ==",
+      "name": "Panel 1b",
+      "receivedAt": "2026-03-01",
+      "source": "CAP",
+      "testCode": "AVRT",
+      "vnum": "PT-1"
+     },
+     "type": "proficiency_sample"
+    },
+    {
+     "enteredAt": "2026-03-03T18:20:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": null,
+     "pident": 100.0,
+     "positiveControl": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjI=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl",
+      "testCode": "AVRT"
+     },
+     "proficiencySample": null,
+     "type": "positive_control"
+    },
+    {
+     "enteredAt": "2026-03-03T18:20:00+00:00",
+     "length": 1197,
+     "mismatch": 0,
+     "patientSample": null,
+     "pident": 100.0,
+     "positiveControl": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjE=",
+      "lotNumber": "261111",
+      "note": "POSCTL 1",
+      "testCode": "AVRT"
+     },
+     "proficiencySample": null,
+     "type": "positive_control"
+    },
+    {
+     "enteredAt": "2026-03-03T18:20:00+00:00",
+     "length": 1197,
+     "mismatch": 2,
+     "patientSample": null,
+     "pident": 99.833,
+     "positiveControl": {
+      "enteredAt": "2026-03-03T18:20:00+00:00",
+      "id": "UG9zaXRpdmVDb250cm9sOjM=",
+      "lotNumber": "261111",
+      "note": "POSCTL posctl_changed",
+      "testCode": "AVRT"
+     },
+     "proficiencySample": null,
+     "type": "positive_control"
+    }
+   ]
+  },
+  "operation": "similar-sequences",
+  "variables": {
+   "enteredBefore": null,
+   "naseq": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGTATGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+   "ptnumExclude": null,
+   "removePositiveControls": null,
+   "sequenceId": null
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjI=",
+      "node": {
+       "collectedAt": "2026-02-03",
+       "id": "UGF0aWVudFZpc2l0OjM=",
+       "ptnum": 3,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "4",
+         "patientVisitId": 3,
+         "physicianId": "1",
+         "sequenceId": 3,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     },
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjM=",
+      "node": {
+       "collectedAt": "2026-02-20",
+       "id": "UGF0aWVudFZpc2l0OjQ=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "5",
+         "patientVisitId": 4,
+         "physicianId": "1",
+         "sequenceId": 4,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjM=",
+     "hasNextPage": true,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjI="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "after": "YXJyYXljb25uZWN0aW9uOjE=",
+   "first": 2
+  }
+ },
+ {
+  "data": {
+   "patientVisits": {
+    "edges": [
+     {
+      "cursor": "YXJyYXljb25uZWN0aW9uOjA=",
+      "node": {
+       "collectedAt": "2024-01-10",
+       "id": "UGF0aWVudFZpc2l0OjE=",
+       "ptnum": 1,
+       "samples": [
+        {
+         "clinicId": "1",
+         "id": "2",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 2,
+         "specimenType": "plasma"
+        },
+        {
+         "clinicId": "1",
+         "id": "1",
+         "patientVisitId": 1,
+         "physicianId": "1",
+         "sequenceId": 1,
+         "specimenType": "plasma"
+        }
+       ]
+      }
+     }
+    ],
+    "pageInfo": {
+     "endCursor": "YXJyYXljb25uZWN0aW9uOjA=",
+     "hasNextPage": false,
+     "hasPreviousPage": false,
+     "startCursor": "YXJyYXljb25uZWN0aW9uOjA="
+    }
+   }
+  },
+  "operation": "visits",
+  "variables": {
+   "before": "YXJyYXljb25uZWN0aW9uOjE=",
+   "last": 1
+  }
+ }
+]
