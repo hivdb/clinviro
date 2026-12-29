@@ -353,12 +353,20 @@ greatly appreciated.
 
 [donation]: https://giving.stanford.edu/goto/shafergift
 
-### Run the regression tests
+### Update the Python packages
 
-The tests need Docker, [Pipenv](https://pipenv.pypa.io/), Pandoc and BLAST+. They start their own PostgreSQL and Elasticsearch, and never call the Sierra web service: its answers were recorded. All patients in them are made up.
+The packages are listed in `pyproject.toml`, and their exact versions are in `uv.lock`. `uv run` installs them when needed. To get newer versions:
 
 ```sh
-pipenv install --dev
+uv lock --upgrade
+make test
+```
+
+### Run the regression tests
+
+The tests need Docker, [uv](https://docs.astral.sh/uv/), Pandoc and BLAST+. They start their own PostgreSQL and Elasticsearch, and never call the Sierra web service: its answers were recorded. All patients in them are made up.
+
+```sh
 make test
 ```
 

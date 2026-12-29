@@ -7,11 +7,17 @@ PLATFORM ?= linux/amd64
 force-build:
 	@DOCKER_BUILDKIT=1 docker build . --platform $(PLATFORM) --force-rm --no-cache -t hivdb/clinviro:latest
 
-build: requirements.txt
+build:
 	@DOCKER_BUILDKIT=1 docker build . --platform $(PLATFORM) -t hivdb/clinviro:latest
 
 # following are development commands, do not use them in production
 # use docker image instead!
+export FLASK_APP ?= clinviro/__init__.py
+# local settings, such as DATABASE_URI
+ifneq ($(wildcard .env),)
+export UV_ENV_FILE = .env
+endif
+
 console:
 	@docker run --rm -it hivdb/clinviro:latest shell
 
@@ -28,7 +34,7 @@ devdb:
 		postgres:9.6
 
 init_devdb:
-	@pipenv run flask db upgrade
+	@uv run flask db upgrade
 
 deves:
 	@docker rm -f clinviro-deves 2>/dev/null || true
@@ -42,13 +48,13 @@ deves:
 		docker.elastic.co/elasticsearch/elasticsearch:7.17.4
 
 sync-deves:
-	@pipenv run flask patients create-index --autoremove
+	@uv run flask patients create-index --autoremove
 
 sync-blastdb:
-	@pipenv run flask makeblastdb
+	@uv run flask makeblastdb
 
 sync-schema:
-	@pipenv run flask export-relay-schema clinviro-frontend/schema.json
+	@uv run flask export-relay-schema clinviro-frontend/schema.json
 	@rm -r clinviro-frontend/node_modules/.cache 2>/dev/null || true
 
 psql-devdb:
@@ -65,19 +71,16 @@ dumpdb-without-patients:
 	@echo '`local/clinviro_dump-without_patients.sql` created.'
 
 blastdb:
-	@pipenv run flask makeblastdb
+	@uv run flask makeblastdb
 
 shell:
-	@pipenv run flask shell
+	@uv run flask shell
 
 run-frontend: sync-schema
 	@cd clinviro-frontend; yarn start
 
 _run:
-	@pipenv run gunicorn -w 4 -b 127.0.0.1:4999 -b '[::1]:4999' clinviro:app
-
-requirements.txt: Pipfile Pipfile.lock
-	@(echo '# Generated from Pipfile.lock by `make requirements.txt`'; pipenv requirements) > requirements.txt
+	@uv run gunicorn -w 4 -b 127.0.0.1:4999 -b '[::1]:4999' clinviro:app
 
 run: sync-blastdb sync-schema _run
 
@@ -85,6 +88,6 @@ test-services:
 	@docker compose -f tests/docker-compose.yml up -d --wait
 
 test: test-services
-	@pipenv run pytest
+	@uv run pytest
 
 .PHONY: force-build build test test-services console devdb psql-devdb dumpdb psql-devdb-migrate dumpdb-without-patients blastdb shell run _run init_devdb
