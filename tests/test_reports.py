@@ -103,3 +103,10 @@ def test_hash_password(app, cli):
         assert not context.verify('another', hashed)
         # hashes made by the command that the README used to give
         assert context.verify('password', 'FxrfCVBMYiUxs')
+
+
+def test_blast_errors_are_not_ignored(app):
+    """No result because of an error looked like no similar sequence"""
+    from clinviro.models.blastdb import BlastError, run_blast
+    with pytest.raises(BlastError):
+        run_blast(['blastn', '-db', '/nowhere/missing'], '>a\nACGT\n')

@@ -15,7 +15,9 @@
   <script>
     ReactDOM.createRoot(document.getElementById('graphiql')).render(
       React.createElement(GraphiQL, {
-        fetcher: GraphiQL.createFetcher({url: window.location.pathname})
+        fetcher: GraphiQL.createFetcher({url: window.location.pathname}),
+        query: new URLSearchParams(window.location.search).get('query') ||
+          undefined
       })
     );
   </script>
