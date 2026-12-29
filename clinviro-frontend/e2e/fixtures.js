@@ -34,13 +34,34 @@ function readPage() {
   // Calendars and announcements to screen readers belong to third-party
   // components. The tests check their effect instead.
   const ignored = Array.from(document.querySelectorAll(
-    '[aria-live], [class*="datepicker-popper"], [class*="datepicker__tether"],' +
+    '[aria-live], [id$="-live-region"], [class*="datepicker-popper"], [class*="datepicker__tether"],' +
     '.react-datepicker, .react-datepicker__aria-live, .Select-aria-only'
   )).filter(elem => elem.style.display !== 'none');
   ignored.forEach(elem => {
     elem.style.display = 'none';
   });
-  const text = document.body.innerText;
+  const parts = [];
+  (function collect(node, isText) {
+    // Spaces and line breaks between elements are a matter of layout. A mark
+    // that empties a dropdown is one of its component library.
+    for (const child of node.childNodes) {
+      if (child.nodeType === Node.TEXT_NODE) {
+        isText ? parts.push(parts.pop() + child.data) : parts.push(child.data);
+        isText = true;
+      }
+      else if (child.nodeType === Node.ELEMENT_NODE) {
+        isText = false;
+        if (
+          !['SCRIPT', 'STYLE', 'TEXTAREA', 'NOSCRIPT'].includes(child.tagName) &&
+          (child.tagName === 'OPTION' || child.checkVisibility())
+        ) {
+          collect(child, false);
+        }
+      }
+    }
+  })(document.body, false);
+  const text = parts.map(part => part.trim())
+    .filter(part => part && part !== '×').join(' ');
   ignored.forEach(elem => {
     elem.style.display = '';
   });
@@ -79,7 +100,7 @@ function readPage() {
       .filter(isVisible)
       .map(elem => [
         singleLine(elem.innerText) || elem.title, elem.getAttribute('href'),
-        ...(elem.target ? [elem.target] : [])
+        ...(elem.target && elem.target !== '_self' ? [elem.target] : [])
       ])
   };
 }

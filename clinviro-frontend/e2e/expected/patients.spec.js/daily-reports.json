@@ -3,7 +3,7 @@
   "step": "last week",
   "url": "/patients/daily-reports",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list All 2 patient visits were retrieved.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
    "Entered date start:",
    "End:",
    "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testuhura, Nyota - 40000004 10X-126VI0004 05/06/2010 05/07/2010 01/14/2026 PR Testkirk, James T 03/22/1973 20000002 26X-010VI0002 26X-010VI0003 01/10/2026 01/11/2026 01/12/2026 01/12/2026 01/13/2026 AVRT AVIN"
@@ -145,7 +145,7 @@
   "step": "link of a selected sample",
   "url": "/patients/daily-reports",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list All 2 patient visits were retrieved.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
    "Entered date start:",
    "End:",
    "Hide approved reports Permanent link for selected samples Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testuhura, Nyota - 40000004 10X-126VI0004 05/06/2010 05/07/2010 01/14/2026 PR Testkirk, James T 03/22/1973 20000002 26X-010VI0002 26X-010VI0003 01/10/2026 01/11/2026 01/12/2026 01/12/2026 01/13/2026 AVRT AVIN"
@@ -289,7 +289,7 @@
   "step": "without approved ones",
   "url": "/patients/daily-reports?end=01-16-2026&remove_approved=true&start=01-08-2026",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list There is only one patient visit in this time range.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
    "Entered date start:",
    "End:",
    "Hide approved reports Permanent link for selected samples Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 20000002 26X-010VI0003 01/10/2026 01/12/2026 01/13/2026 AVIN"
@@ -386,8 +386,10 @@
   "step": "from another date",
   "url": "/patients/daily-reports?end=01-16-2026&start=02-01-2025",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list All 3 patient visits were retrieved.",
-   "Entered date start:End:Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testuhura, Nyota - 40000004 10X-126VI0004 05/06/2010 05/07/2010 01/14/2026 PR Testkirk, James T 03/22/1973 20000002 26X-010VI0002 26X-010VI0003 01/10/2026 01/11/2026 01/12/2026 01/12/2026 01/13/2026 AVRT AVIN Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 3 patient visits were retrieved.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testuhura, Nyota - 40000004 10X-126VI0004 05/06/2010 05/07/2010 01/14/2026 PR Testkirk, James T 03/22/1973 20000002 26X-010VI0002 26X-010VI0003 01/10/2026 01/11/2026 01/12/2026 01/12/2026 01/13/2026 AVRT AVIN Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
   ],
   "fields": [
    [
@@ -558,8 +560,10 @@
   "step": "until another date",
   "url": "/patients/daily-reports?end=03-01-2025&start=02-01-2025",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list There is only one patient visit in this time range.",
-   "Entered date start:End:Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
   ],
   "fields": [
    [
@@ -653,8 +657,10 @@
   "step": "link of the dates",
   "url": "/patients/daily-reports?end=03-01-2025&start=02-01-2025",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list There is only one patient visit in this time range.",
-   "Entered date start:End:Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
   ],
   "fields": [
    [
@@ -751,7 +757,7 @@
   "step": "chosen samples",
   "url": "/patients/daily-reports?sample_ids=901,903",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list All 2 patient visits were retrieved.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
    "Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 20000002 26X-010VI0003 01/10/2026 01/12/2026 01/13/2026 AVIN Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
   ],
   "fields": [
@@ -866,7 +872,7 @@
   "step": "link of the chosen samples",
   "url": "/patients/daily-reports?sample_ids=901,903",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsDaily reports Patient report list All 2 patient visits were retrieved.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
    "Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 20000002 26X-010VI0003 01/10/2026 01/12/2026 01/13/2026 AVIN Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
   ],
   "fields": [

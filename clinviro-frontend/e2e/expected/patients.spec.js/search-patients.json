@@ -3,7 +3,7 @@
   "step": "all",
   "url": "/patients",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
    "Medical record number:",
    "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
    "Select a visit to open 02/01/2025 01/10/2026 View 102 Testuhura Nyota UNKNOWN 40000004 06/01/2024 00:00 1 time:",
@@ -88,7 +88,7 @@
   "step": "by name",
   "url": "/patients?name_fuzzymatch=testk",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
    "Medical record number:",
    "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
    "Select a visit to open 02/01/2025 01/10/2026 View"
@@ -154,7 +154,7 @@
   "step": "by MRN",
   "url": "/patients?mrid=40000004",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
    "Medical record number:",
    "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 102 Testuhura Nyota UNKNOWN 40000004 06/01/2024 00:00 1 time:",
    "Select a visit to open 05/06/2010 View"
@@ -220,7 +220,7 @@
   "step": "no result",
   "url": "/patients?mrid=123",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
    "Medical record number:",
    "Add new patient sample No result was found."
   ],
@@ -277,7 +277,7 @@
   "step": "from the address",
   "url": "/patients?name_fuzzymatch=testk&first=1",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
    "Medical record number:",
    "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
    "Select a visit to open 02/01/2025 01/10/2026 View"
@@ -344,16 +344,28 @@
   "step": "open a visit",
   "url": "/patients/patient-101/visits/501",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsView patientView visit This sample has been approved or auto-approved for reporting out.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View visit This sample has been approved or auto-approved for reporting out.",
    "View patient visit & sample View and/or edit patient visit & sample.",
-   "Download Report Fullname:Testkirk, James T MRN:10000001 DOB:03/22/1973 Collected on:02/01/2025 Received on:02/02/2025 Accession #:25X-032VI0001 Physician:McCoy, Leonard Clinic:Starfleet Medical Test code:AVRT Sequence:Detail...",
-   "old.fasta Genes:PR, RT Subtype:B Notes for physician:",
+   "Download Report Fullname:",
+   "Testkirk, James T MRN:",
+   "10000001 DOB:",
+   "03/22/1973 Collected on:",
+   "02/01/2025 Received on:",
+   "02/02/2025 Accession #:",
+   "25X-032VI0001 Physician:",
+   "McCoy, Leonard Clinic:",
+   "Starfleet Medical Test code:",
+   "AVRT Sequence:",
+   "Detail...",
+   "old.fasta Genes:",
+   "PR, RT Subtype:",
+   "B Notes for physician:",
    "First sample.",
    "Laboratory notes:",
-   "(empty) Add new sample MRN:",
-   "12345678 Physician:",
-   "McCoy, Leonard clinic:",
-   "Starfleet Medical Collected on:",
+   "(empty) Add new sample MRN :",
+   "12345678 Physician :",
+   "McCoy, Leonard clinic :",
+   "Starfleet Medical Collected on :",
    "2347-06-18 To boldly go where no man has gone before."
   ],
   "fields": [],

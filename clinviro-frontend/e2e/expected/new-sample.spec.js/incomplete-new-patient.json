@@ -3,10 +3,11 @@
   "step": "errors",
   "url": "/patients/new-sample",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
    "Error:",
    "Please fix following errors.",
-   "Fullname:, Error:",
+   "Fullname:",
+   ", Error:",
    "This field is required in Lastname, Firstname format.",
    "MRN:",
    "Select...",
@@ -34,12 +35,15 @@
    "Select...",
    "Error:",
    "This field is required.",
-   "Sequence:Upload...",
+   "Sequence:",
+   "Upload...",
    "Unamplifiable Error:",
    "Sequence field is required for an amplifiable sample.",
-   "Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician:",
    "Laboratory notes:",
-   "Preview & SubmitReset"
+   "Preview & Submit Reset"
   ],
   "fields": [
    [
@@ -139,10 +143,11 @@
   "step": "unamplifiable",
   "url": "/patients/new-sample",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
    "Error:",
    "Please fix following errors.",
-   "Fullname:, Error:",
+   "Fullname:",
+   ", Error:",
    "This field is required in Lastname, Firstname format.",
    "MRN:",
    "Select...",
@@ -170,10 +175,11 @@
    "Select...",
    "Error:",
    "This field is required.",
-   "Sequence:Upload...",
+   "Sequence:",
+   "Upload...",
    "Unamplifiable Notes for physician:",
    "Laboratory notes:",
-   "Preview & SubmitReset"
+   "Preview & Submit Reset"
   ],
   "fields": [
    [
@@ -268,10 +274,11 @@
   "step": "invalid date",
   "url": "/patients/new-sample",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
    "Error:",
    "Please fix following errors.",
-   "Fullname:Testdata, Error:",
+   "Fullname:",
+   "Testdata , Error:",
    "This field is required in Lastname, Firstname format.",
    "MRN:",
    "Select...",
@@ -299,10 +306,11 @@
    "Select...",
    "Error:",
    "This field is required.",
-   "Sequence:Upload...",
+   "Sequence:",
+   "Upload...",
    "Unamplifiable Notes for physician:",
    "Laboratory notes:",
-   "Preview & SubmitReset No similar name patient was found."
+   "Preview & Submit Reset No similar name patient was found."
   ],
   "fields": [
    [
@@ -399,10 +407,11 @@
   "step": "date in the future",
   "url": "/patients/new-sample",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
    "Error:",
    "Please fix following errors.",
-   "Fullname:Testdata, Error:",
+   "Fullname:",
+   "Testdata , Error:",
    "This field is required in Lastname, Firstname format.",
    "MRN:",
    "Select...",
@@ -430,10 +439,11 @@
    "Select...",
    "Error:",
    "This field is required.",
-   "Sequence:Upload...",
+   "Sequence:",
+   "Upload...",
    "Unamplifiable Notes for physician:",
    "Laboratory notes:",
-   "Preview & SubmitReset No similar name patient was found."
+   "Preview & Submit Reset No similar name patient was found."
   ],
   "fields": [
    [
@@ -527,8 +537,9 @@
   "step": "reset",
   "url": "/patients/new-sample",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatientsNew patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
-   "Fullname:, MRN:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Fullname:",
+   ", MRN:",
    "Select...",
    "DOB:",
    "Collected on:",
@@ -540,8 +551,11 @@
    "Select...",
    "Test code:",
    "Select...",
-   "Sequence:Upload...",
-   "Unamplifiable Genes:Need sequence Subtype:Need sequence Notes for physician:",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician:",
    "Laboratory notes:"
   ],
   "fields": [

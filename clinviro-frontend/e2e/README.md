@@ -18,7 +18,7 @@ Needs Node 20 or later. In `e2e/`, once:
 npm install && npx playwright install chromium
 ```
 
-Then, after `yarn build` in the folder above:
+Then, after `npm run build` in the folder above:
 
 ```sh
 npm test

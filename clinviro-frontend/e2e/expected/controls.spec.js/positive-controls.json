@@ -3,7 +3,7 @@
   "step": "list",
   "url": "/positive-controls",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controls Positive control sequence list Entered after:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls Positive control sequence list Entered after:",
    "Entered before:",
    "Add new positive control sequence Note Lot number Test code Subtype Entered at Options ANCHOR control 262228 AVRT B 01/05/2026 View ANCHOR control 262111 AVIN B 11/05/2025 View"
   ],
@@ -71,7 +71,8 @@
   "step": "after a date",
   "url": "/positive-controls?entered_after=01-01-2026",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controls Positive control sequence list Entered after:Entered before:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls Positive control sequence list Entered after:",
+   "Entered before:",
    "Add new positive control sequence Note Lot number Test code Subtype Entered at Options ANCHOR control 262228 AVRT B 01/05/2026 View"
   ],
   "fields": [
@@ -132,7 +133,7 @@
   "step": "before a date",
   "url": "/positive-controls?entered_before=01-01-2026",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controls Positive control sequence list Entered after:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls Positive control sequence list Entered after:",
    "Entered before:",
    "Add new positive control sequence Note Lot number Test code Subtype Entered at Options ANCHOR control 262111 AVIN B 11/05/2025 View"
   ],
@@ -195,11 +196,16 @@
   "step": "not approved",
   "url": "/positive-controls/posctl-302",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive control This sample has not been approved or auto-approved.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls View positive control This sample has not been approved or auto-approved.",
    "Further review is required.",
    "View positive control View and/or edit positive control infomation.",
-   "Download Report Note:ANCHOR control Lot number:262111 Test code:AVIN Sequence:Detail...",
-   "pos2.fasta Genes:IN Laboratory notes:",
+   "Download Report Note:",
+   "ANCHOR control Lot number:",
+   "262111 Test code:",
+   "AVIN Sequence:",
+   "Detail...",
+   "pos2.fasta Genes:",
+   "IN Laboratory notes:",
    "(empty)"
   ],
   "fields": [],
@@ -254,10 +260,10 @@
   "step": "reports",
   "url": "/positive-controls/posctl-301/reports",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive controlView reports Download resistance reports List, download and re-generate positive control resistance & QC reports.",
-   "Pos ANCHOR control Lot #:",
-   "262228 Test code:",
-   "AVRT Entered at:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls View positive control View reports Download resistance reports List, download and re-generate positive control resistance & QC reports.",
+   "Pos ANCHOR control Lot # :",
+   "262228 Test code :",
+   "AVRT Entered at :",
    "01/05/2026 10:00 QC report Generate Report Add disclaimer for re-generated report Below lists all historical reports that generated for current viewing sample:",
    "Version QC report 01/05/2026 10:01"
   ],
@@ -329,10 +335,10 @@
   "step": "no reports",
   "url": "/positive-controls/posctl-302/reports",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive controlView reports Download resistance reports List, download and re-generate positive control resistance & QC reports.",
-   "Pos ANCHOR control Lot #:",
-   "262111 Test code:",
-   "AVIN Entered at:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls View positive control View reports Download resistance reports List, download and re-generate positive control resistance & QC reports.",
+   "Pos ANCHOR control Lot # :",
+   "262111 Test code :",
+   "AVIN Entered at :",
    "11/05/2025 10:00 Generate Report Add disclaimer for re-generated report No previous report was found."
   ],
   "fields": [
@@ -393,10 +399,10 @@
   "step": "first report",
   "url": "/positive-controls/posctl-302/reports",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive controlView reports Download resistance reports List, download and re-generate positive control resistance & QC reports.",
-   "Pos ANCHOR control Lot #:",
-   "262111 Test code:",
-   "AVIN Entered at:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls View positive control View reports Download resistance reports List, download and re-generate positive control resistance & QC reports.",
+   "Pos ANCHOR control Lot # :",
+   "262111 Test code :",
+   "AVIN Entered at :",
    "11/05/2025 10:00 QC report Generate Report Add disclaimer for re-generated report Below lists all historical reports that generated for current viewing sample:",
    "Version QC report 01/15/2026 12:00"
   ],

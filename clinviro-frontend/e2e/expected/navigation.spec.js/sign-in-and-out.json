@@ -3,7 +3,7 @@
   "step": "redirected",
   "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Clinical Virology Database Home Add new patient sample Sign in Sign in Please sign in to access this website.",
    "Email:",
    "Password:",
    "Sign in"
@@ -49,7 +49,7 @@
   "step": "wrong password",
   "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Clinical Virology Database Home Add new patient sample Sign in Sign in Please sign in to access this website.",
    "Email:",
    "Password:",
    "Error:",
@@ -102,7 +102,7 @@
   "step": "enter does not submit",
   "url": "/users/login?q=?name_fuzzymatch=kirk&first=20&r=/patients",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Clinical Virology Database Home Add new patient sample Sign in Sign in Please sign in to access this website.",
    "Email:",
    "Password:",
    "Error:",
@@ -146,7 +146,7 @@
   "step": "signed in",
   "url": "/patients?name_fuzzymatch=kirk&first=20",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
    "Medical record number:",
    "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
    "Select a visit to open 02/01/2025 01/10/2026 View"
@@ -221,7 +221,7 @@
   "step": "signed out",
   "url": "/users/logout",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN You have been signed out of this account.",
+   "Clinical Virology Database Home Add new patient sample Sign in You have been signed out of this account.",
    "Please close this window."
   ],
   "fields": [],
@@ -255,7 +255,7 @@
   "step": "home needs to sign in",
   "url": "/users/login",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN IN Sign in Please sign in to access this website.",
+   "Clinical Virology Database Home Add new patient sample Sign in Sign in Please sign in to access this website.",
    "Email:",
    "Password:",
    "Sign in"

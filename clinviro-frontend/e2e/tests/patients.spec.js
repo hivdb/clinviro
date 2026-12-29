@@ -1,6 +1,6 @@
 const {test, expect} = require('../fixtures');
 const {
-  group, edit, fillText, fillParts, fillDate, openSelect, choose
+  group, edit, fillText, fillParts, fillDate, openSelect, choose, tick
 } = require('../form');
 
 test('search patients', async ({page, journal}) => {
@@ -25,10 +25,10 @@ test('search patients', async ({page, journal}) => {
 test('daily reports', async ({page, journal}) => {
   await page.goto('/patients/daily-reports');
   await journal.observe('last week');
-  await page.locator('input[name=sample_ids]').last().check({force: true});
+  await tick(page.locator('input[name=sample_ids]').last());
   await page.getByRole('button', {name: 'Permanent link'}).click();
   await journal.observe('link of a selected sample');
-  await page.locator('input[name=remove_approved]').check({force: true});
+  await tick(page.locator('input[name=remove_approved]'));
   await expect(page).toHaveURL(/remove_approved=true/);
   await journal.observe('without approved ones');
   await page.goto('/patients/daily-reports');
@@ -164,11 +164,11 @@ test.describe('with edits enabled', () => {
   test('approve a sample', async ({page, journal}) => {
     await page.goto('/patients/patient-101/visits/502/sample-903');
     await journal.observe('unamplifiable sample');
-    await page.locator('input[name=manually_approved]').check({force: true});
+    await tick(page.locator('input[name=manually_approved]'));
     await journal.observe('to be approved');
     await page.getByRole('button', {name: 'Reset'}).click();
     await journal.observe('reset');
-    await page.locator('input[name=manually_approved]').check({force: true});
+    await tick(page.locator('input[name=manually_approved]'));
     await page.getByRole('button', {name: 'Preview & Submit'}).click();
     const popup = await journal.observePopup('preview');
     await popup.getByRole('button', {name: 'Submit'}).click();
@@ -179,10 +179,10 @@ test.describe('with edits enabled', () => {
   test('refresh the notes of a sample', async ({page, journal}) => {
     await page.goto('/patients/patient-101/visits/502/sample-902');
     journal.confirmAnswer = false;
-    await page.locator('label[for=notes] a').click();
+    await page.getByTitle(/physician notes$/).click();
     await journal.observe('not confirmed');
     journal.confirmAnswer = true;
-    await page.locator('label[for=notes] a').click();
+    await page.getByTitle(/physician notes$/).click();
     await expect(page.getByText('Additional drug-resistance')).toBeVisible();
     await journal.observe('refreshed');
   });
@@ -221,8 +221,7 @@ test('patient reports', async ({page, journal}) => {
   await page.getByRole('button', {name: 'Generate Report'}).click();
   await journal.observe('not confirmed');
   journal.confirmAnswer = true;
-  await page.locator('input[name=is_regenerated_report]')
-    .uncheck({force: true});
+  await tick(page.locator('input[name=is_regenerated_report]'), false);
   await page.getByRole('button', {name: 'Generate Report'}).click();
   await expect(page.locator('tbody tr')).toHaveCount(3);
   await journal.observe('generated');

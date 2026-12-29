@@ -3,7 +3,7 @@
   "step": "settings",
   "url": "/users/self/settings",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home User settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
    "You can temporarily gain the ability to perform edit operations with the upper button.",
    "After finished your modifications, please come back here and disable this privilege.",
    "It will also be disabled automatically after 1 hour since enabled."
@@ -52,7 +52,7 @@
   "step": "not confirmed",
   "url": "/users/self/settings",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home User settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
    "You can temporarily gain the ability to perform edit operations with the upper button.",
    "After finished your modifications, please come back here and disable this privilege.",
    "It will also be disabled automatically after 1 hour since enabled."
@@ -104,7 +104,7 @@
   "step": "enabled",
   "url": "/users/self/settings",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Disable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home User settings User settings Disable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
    "You can temporarily gain the ability to perform edit operations with the upper button.",
    "After finished your modifications, please come back here and disable this privilege.",
    "It will also be disabled automatically after 1 hour since enabled."
@@ -156,7 +156,7 @@
   "step": "patients can be edited",
   "url": "/patients",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePatients Patient list Patient name:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
    "Medical record number:",
    "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
    "Select a visit to open 02/01/2025 01/10/2026 View / Edit 102 Testuhura Nyota UNKNOWN 40000004 06/01/2024 00:00 1 time:",
@@ -241,7 +241,7 @@
   "step": "disabled",
   "url": "/users/self/settings",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomeUser settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home User settings User settings Enable edit operations The edit operations (modify and delete existing patients, visits or samples) were disabled by default to prevent incidents.",
    "You can temporarily gain the ability to perform edit operations with the upper button.",
    "After finished your modifications, please come back here and disable this privilege.",
    "It will also be disabled automatically after 1 hour since enabled."

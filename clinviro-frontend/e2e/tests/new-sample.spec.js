@@ -1,7 +1,7 @@
 const {test, expect} = require('../fixtures');
 const {
   fillText, fillParts, fillDate, openSelect, listOptions, choose,
-  pasteSequence, uploadSequence
+  pasteSequence, tick, uploadSequence
 } = require('../form');
 const {SEQUENCES} = require('../mock/database');
 
@@ -67,7 +67,7 @@ test('incomplete new patient', async ({page, journal}) => {
   await fillText(page, 'Accession #:', 'x');
   await page.getByRole('button', {name: 'Preview & Submit'}).click();
   await journal.observe('errors');
-  await page.locator('input[name=unamplifiable]').check({force: true});
+  await tick(page.locator('input[name=unamplifiable]'));
   await journal.observe('unamplifiable');
   await fillParts(page, 'Fullname:', 'Testdata');
   await expect(page.getByText('No similar name')).toBeVisible();
@@ -90,7 +90,7 @@ test('unamplifiable sample of a new patient', async ({page, journal}) => {
   await choose(page, 'Physician:', 'Bashir');
   await choose(page, 'Clinic:', 'Sickbay');
   await choose(page, 'Test code:', 'AVIN');
-  await page.locator('input[name=unamplifiable]').check({force: true});
+  await tick(page.locator('input[name=unamplifiable]'));
   await journal.observe('complete');
   await page.getByRole('button', {name: 'Preview & Submit'}).click();
   const popup = await journal.observePopup('preview');

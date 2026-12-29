@@ -3,7 +3,7 @@
   "step": "report",
   "url": "/quality-control-report?data_url=/depot/profsample-401.json",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS Quality Control Report Algorithm:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Quality Control Report Algorithm:",
    "HIVDB 9.8 (last updated 2025-01-05) Generated at:",
    "01/15/2026 12:00 (by s***k@example.com) Sample ID:",
    "2026-A-01 Source:",
@@ -35,7 +35,7 @@
    "Mutations are defined as differences from the wildtype consensus B reference sequence.",
    "The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance.",
    "The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines).",
-   "A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/.",
+   "A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/ .",
    "Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304.",
    "This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory.",
    "It has not been cleared or approved by the U.S.",

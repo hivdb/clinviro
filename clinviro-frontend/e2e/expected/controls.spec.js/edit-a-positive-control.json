@@ -3,12 +3,16 @@
   "step": "changed",
   "url": "/positive-controls/posctl-301",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive control View positive control View and/or edit positive control infomation.",
-   "Download Report Note:ANCHOR control (edit) Lot number:",
-   "Test code:AVRT (edit) Sequence:Upload...",
-   "pos.fasta (×) Genes:PR, RT Laboratory notes:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls View positive control View positive control View and/or edit positive control infomation.",
+   "Download Report Note:",
+   "ANCHOR control (edit) Lot number:",
+   "Test code:",
+   "AVRT (edit) Sequence:",
+   "Upload...",
+   "pos.fasta (×) Genes:",
+   "PR, RT Laboratory notes:",
    "Fine.",
-   "(edit) ApplyReset"
+   "(edit) Apply Reset"
   ],
   "fields": [
    [
@@ -90,11 +94,16 @@
   "step": "applied",
   "url": "/positive-controls/posctl-301",
   "text": [
-   "Clinical Virology Database HOMEADD NEW PATIENT SAMPLE SIGN OUT SETTINGS HomePositive controlsView positive control View positive control View and/or edit positive control infomation.",
-   "Download Report Note:ANCHOR control (edit) Lot number:262229 (edit) Test code:AVRT (edit) Sequence:Upload...",
-   "pos.fasta (×) Genes:PR, RT Laboratory notes:",
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls View positive control View positive control View and/or edit positive control infomation.",
+   "Download Report Note:",
+   "ANCHOR control (edit) Lot number:",
+   "262229 (edit) Test code:",
+   "AVRT (edit) Sequence:",
+   "Upload...",
+   "pos.fasta (×) Genes:",
+   "PR, RT Laboratory notes:",
    "Fine.",
-   "(edit) ApplyReset"
+   "(edit) Apply Reset"
   ],
   "fields": [],
   "buttons": [

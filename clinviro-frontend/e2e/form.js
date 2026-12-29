@@ -40,8 +40,8 @@ async function fillDate(page, label, value) {
   const input = group(page, label).locator('input').first();
   await input.click();
   await input.press('ControlOrMeta+a');
-  await input.press('Delete');
-  await page.keyboard.type(value);
+  // In one go, lists search again when the user pauses with half a date
+  await page.keyboard.insertText(value);
   // Tab may open the calendar of the next field, a click elsewhere closes it
   await input.press('Tab');
   await page.locator('h1').click();
@@ -72,6 +72,18 @@ async function choose(page, label, option, typed) {
   await options.filter({hasText: option}).first().click();
 }
 
+/** Ticks or unticks a checkbox, which can be hidden behind its label. */
+async function tick(input, checked = true) {
+  if (await input.isVisible()) {
+    await input.setChecked(checked, {force: true});
+  }
+  else if (await input.isChecked() !== checked) {
+    const id = await input.getAttribute('id');
+    await input.page().locator(`label[for="${id}"]`).click();
+  }
+  await expect(input).toBeChecked({checked});
+}
+
 /** Opens the dialog and pastes a sequence. */
 async function pasteSequence(page, fasta) {
   await page.getByRole('button', {name: 'Upload...'}).click();
@@ -87,5 +99,5 @@ async function uploadSequence(page, name, fasta) {
 
 module.exports = {
   group, edit, fillText, fillParts, fillDate, openSelect, listOptions, choose,
-  pasteSequence, uploadSequence
+  tick, pasteSequence, uploadSequence
 };
