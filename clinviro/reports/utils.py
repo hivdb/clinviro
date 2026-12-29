@@ -345,7 +345,8 @@ def prepare_sequence_data(sequence, similar_sequence,
             data.get('validationResults')),
         'algorithm': {
             'name': 'HIVDB',
-            'version': version['text'],
+            # Sierra returns "HIVDB_10.2", and the reports print the name too
+            'version': version['text'].removeprefix('HIVDB_'),
             'publish_date': (datetime
                              .strptime(version['publishDate'], '%Y-%m-%d')
                              .strftime('%m/%d/%Y'))

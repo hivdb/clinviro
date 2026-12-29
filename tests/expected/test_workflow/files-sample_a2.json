@@ -40,7 +40,7 @@
     ],
     [
      "Compact",
-     "Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)"
+     "Algorithm: HIVDB version 10.2 (last updated 04/26/2026)"
     ],
     [
      "Heading 2",
@@ -363,7 +363,7 @@
    "algorithm": {
     "name": "HIVDB",
     "publish_date": "04/26/2026",
-    "version": "HIVDB_10.2"
+    "version": "10.2"
    },
    "amplifiable": true,
    "auto_approved": true,
@@ -809,7 +809,7 @@
  },
  "pdf": {
   "content": [
-   "HIV-1 RT/Prot Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version HIVDB_10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/03/2026 12:00 Note: this regenerated report was not the original report. Last name: DOB: Clinic: MRN: Test code: Collected on: Alpha-Omega 01/31/1970 Sample Clinic M-1002 AVRT 01/10/2025 First name: Physician: Accession #: File name: Received on: Ann Example, Eve 25V-2 (1) late.fasta 01/11/2025 Sequence includes: PR codons 1 - 99; RT codons 1 - 300 One previous test result was found for this patient: PR: 1; RT: 1; IN: 1 (01/10/2024) Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: PR PI Major Resistance Mutations: None PI Accessory Resistance Mutations: None Other Mutations: I3V, N37S Protease Inhibitor atazanavir/r (ATV/r) darunavir/r (DRV/r) fosamprenavir/r (FPV/r) indinavir/r (IDV/r) lopinavir/r (LPV/r) nelfinavir (NFV) saquinavir/r (SQV/r) tipranavir/r (TPV/r) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Drug Resistance Interpretation: RT NRTI Resistance Mutations: None NNRTI Resistance Mutations: K103N Other Mutations: K122E, F214L, A272P, K277R Nucleoside Reverse Transcriptase Inhibitor lamivudine (3TC) abacavir (ABC) zidovudine (AZT) stavudine (D4T) didanosine (DDI) emtricitabine (FTC) islatravir (ISL) tenofovir (TDF) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Non-nucleoside Reverse Transcriptase Inhibitor doravirine (DOR) dapivirine (DPV) Susceptible Susceptible Page 1 of 2 for Alpha-Omega, Ann ordered by Dr. Example, Eveon 01/11/2025",
+   "HIV-1 RT/Prot Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version 10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/03/2026 12:00 Note: this regenerated report was not the original report. Last name: DOB: Clinic: MRN: Test code: Collected on: Alpha-Omega 01/31/1970 Sample Clinic M-1002 AVRT 01/10/2025 First name: Physician: Accession #: File name: Received on: Ann Example, Eve 25V-2 (1) late.fasta 01/11/2025 Sequence includes: PR codons 1 - 99; RT codons 1 - 300 One previous test result was found for this patient: PR: 1; RT: 1; IN: 1 (01/10/2024) Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: PR PI Major Resistance Mutations: None PI Accessory Resistance Mutations: None Other Mutations: I3V, N37S Protease Inhibitor atazanavir/r (ATV/r) darunavir/r (DRV/r) fosamprenavir/r (FPV/r) indinavir/r (IDV/r) lopinavir/r (LPV/r) nelfinavir (NFV) saquinavir/r (SQV/r) tipranavir/r (TPV/r) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Drug Resistance Interpretation: RT NRTI Resistance Mutations: None NNRTI Resistance Mutations: K103N Other Mutations: K122E, F214L, A272P, K277R Nucleoside Reverse Transcriptase Inhibitor lamivudine (3TC) abacavir (ABC) zidovudine (AZT) stavudine (D4T) didanosine (DDI) emtricitabine (FTC) islatravir (ISL) tenofovir (TDF) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Non-nucleoside Reverse Transcriptase Inhibitor doravirine (DOR) dapivirine (DPV) Susceptible Susceptible Page 1 of 2 for Alpha-Omega, Ann ordered by Dr. Example, Eveon 01/11/2025",
    "efavirenz (EFV) etravirine (ETR) nevirapine (NVP) rilpivirine (RPV) High-Level Resistance Susceptible High-Level Resistance Susceptible PR Comments None RT Comments l K103N is a non-polymorphic mutation that confers high-level reductions in NVP and EFV susceptibility. It is the most commonly transmitted DRM. PR & RT Mutation Scores PI ATV/r DRV/r FPV/r IDV/r LPV/r NFV SQV/r TPV/r Total 0 0 0 0 0 0 0 0 NRTI 3TC ABC AZT D4T DDI FTC ISL TDF Total 0 0 0 0 0 0 0 0 NNRTI DOR DPV EFV ETR NVP RPV K103N 0 0 60 0 60 0 Previous PR & RT mutations Date Accession # PR Mutations 01/10/2024 24V-1 I3V, N37S Date Accession # RT Mutations 01/10/2024 24V-1 K103N, K122E, F214L, A272P, K277R The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 protease and RT. Mutations are defined as differences from the wildtype consensus B reference sequence. The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance. The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines). A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/. Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304. This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory. It has not been cleared or approved by the U.S. Food and Drug Administration. Such approval is not required for tests validated by the performing laboratory. Page 2 of 2 for Alpha-Omega, Ann ordered by Dr. Example, Eveon 01/11/2025"
   ],
   "download": "attachment;filename=\"Sample Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example,Eve_20260303T2000.pdf\";filename*=utf-8''Sample%20Clinic_Alpha-Omega_M-1002_25V-2_AVRT_Example%2CEve_20260303T2000.pdf",
@@ -831,7 +831,7 @@
    "- One previous test result was found for this patient:",
    "PR: 1; RT: 1; IN: 1 (01/10/2024)",
    "- Subtype: B",
-   "- Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)",
+   "- Algorithm: HIVDB version 10.2 (last updated 04/26/2026)",
    "",
    "Sequence Quality Assessment",
    "---------------------------",

@@ -32,7 +32,7 @@
     ],
     [
      "Compact",
-     "Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)"
+     "Algorithm: HIVDB version 10.2 (last updated 04/26/2026)"
     ],
     [
      "Heading 2",
@@ -325,7 +325,7 @@
    "algorithm": {
     "name": "HIVDB",
     "publish_date": "04/26/2026",
-    "version": "HIVDB_10.2"
+    "version": "10.2"
    },
    "amplifiable": true,
    "auto_approved": true,
@@ -752,7 +752,7 @@
  },
  "pdf": {
   "content": [
-   "HIV-1 RT/Prot Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version HIVDB_10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/03/2026 11:10 Last name: DOB: Clinic: MRN: Test code: Collected on: Gamma-Ray 12/01/1955 Sample Clinic M-3001 AVRT 02/03/2026 First name: Physician: Accession #: File name: Received on: Se\u00f1or napek Example, Eve 26V-3x (3) c-renamed.fasta 02/04/2026 Sequence includes: PR codons 1 - 99; RT codons 1 - 300 No previous test result was found for this patient. Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: PR PI Major Resistance Mutations: M46I PI Accessory Resistance Mutations: None Other Mutations: I3V, N37S Protease Inhibitor atazanavir/r (ATV/r) darunavir/r (DRV/r) fosamprenavir/r (FPV/r) indinavir/r (IDV/r) lopinavir/r (LPV/r) nelfinavir (NFV) saquinavir/r (SQV/r) tipranavir/r (TPV/r) Potential Low-Level Resistance Susceptible Potential Low-Level Resistance Potential Low-Level Resistance Potential Low-Level Resistance Intermediate Resistance Potential Low-Level Resistance Susceptible Drug Resistance Interpretation: RT NRTI Resistance Mutations: None NNRTI Resistance Mutations: None Other Mutations: K122E, F214L, A272P, K277R Nucleoside Reverse Transcriptase Inhibitor lamivudine (3TC) abacavir (ABC) zidovudine (AZT) stavudine (D4T) didanosine (DDI) emtricitabine (FTC) islatravir (ISL) tenofovir (TDF) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Non-nucleoside Reverse Transcriptase Inhibitor doravirine (DOR) dapivirine (DPV) efavirenz (EFV) etravirine (ETR) Susceptible Susceptible Susceptible Susceptible Page 1 of 2 for Gamma-Ray, Se\u00f1or napek ordered by Dr. Example, Eveon 02/04/2026",
+   "HIV-1 RT/Prot Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version 10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/03/2026 11:10 Last name: DOB: Clinic: MRN: Test code: Collected on: Gamma-Ray 12/01/1955 Sample Clinic M-3001 AVRT 02/03/2026 First name: Physician: Accession #: File name: Received on: Se\u00f1or napek Example, Eve 26V-3x (3) c-renamed.fasta 02/04/2026 Sequence includes: PR codons 1 - 99; RT codons 1 - 300 No previous test result was found for this patient. Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: PR PI Major Resistance Mutations: M46I PI Accessory Resistance Mutations: None Other Mutations: I3V, N37S Protease Inhibitor atazanavir/r (ATV/r) darunavir/r (DRV/r) fosamprenavir/r (FPV/r) indinavir/r (IDV/r) lopinavir/r (LPV/r) nelfinavir (NFV) saquinavir/r (SQV/r) tipranavir/r (TPV/r) Potential Low-Level Resistance Susceptible Potential Low-Level Resistance Potential Low-Level Resistance Potential Low-Level Resistance Intermediate Resistance Potential Low-Level Resistance Susceptible Drug Resistance Interpretation: RT NRTI Resistance Mutations: None NNRTI Resistance Mutations: None Other Mutations: K122E, F214L, A272P, K277R Nucleoside Reverse Transcriptase Inhibitor lamivudine (3TC) abacavir (ABC) zidovudine (AZT) stavudine (D4T) didanosine (DDI) emtricitabine (FTC) islatravir (ISL) tenofovir (TDF) Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Susceptible Non-nucleoside Reverse Transcriptase Inhibitor doravirine (DOR) dapivirine (DPV) efavirenz (EFV) etravirine (ETR) Susceptible Susceptible Susceptible Susceptible Page 1 of 2 for Gamma-Ray, Se\u00f1or napek ordered by Dr. Example, Eveon 02/04/2026",
    "nevirapine (NVP) rilpivirine (RPV) Susceptible Susceptible PR Comments l M46I/L are relatively non-polymorphic PI-selected mutations. In combination with other PI-resistance mutations, they are associated with reduced susceptibility to each of the PIs except DRV. RT Comments None Notes edited PR & RT Mutation Scores PI ATV/r DRV/r FPV/r IDV/r LPV/r NFV SQV/r TPV/r M46I 10 0 10 10 10 30 10 5 NRTI 3TC ABC AZT D4T DDI FTC ISL TDF Total 0 0 0 0 0 0 0 0 NNRTI DOR DPV EFV ETR NVP RPV Total 0 0 0 0 0 0 Previous PR & RT mutations None The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 protease and RT. Mutations are defined as differences from the wildtype consensus B reference sequence. The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance. The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines). A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/. Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304. This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory. It has not been cleared or approved by the U.S. Food and Drug Administration. Such approval is not required for tests validated by the performing laboratory. Page 2 of 2 for Gamma-Ray, Se\u00f1or napek ordered by Dr. Example, Eveon 02/04/2026"
   ],
   "download": "attachment;filename=\"Sample Clinic_Gamma-Ray_M-3001_26V-3x_AVRT_Example,Eve_20260303T1910.pdf\";filename*=utf-8''Sample%20Clinic_Gamma-Ray_M-3001_26V-3x_AVRT_Example%2CEve_20260303T1910.pdf",
@@ -771,7 +771,7 @@
    "- Sequence includes: PR codons 1 - 99; RT codons 1 - 300",
    "- No previous test result was found for this patient.",
    "- Subtype: B",
-   "- Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)",
+   "- Algorithm: HIVDB version 10.2 (last updated 04/26/2026)",
    "",
    "Sequence Quality Assessment",
    "---------------------------",

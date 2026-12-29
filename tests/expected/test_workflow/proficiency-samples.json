@@ -6,7 +6,7 @@
     "algorithm": {
      "name": "HIVDB",
      "publish_date": "04/26/2026",
-     "version": "HIVDB_10.2"
+     "version": "10.2"
     },
     "amplifiable": true,
     "auto_approved": true,

@@ -32,7 +32,7 @@
     ],
     [
      "Compact",
-     "Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)"
+     "Algorithm: HIVDB version 10.2 (last updated 04/26/2026)"
     ],
     [
      "Heading 2",
@@ -195,7 +195,7 @@
    "algorithm": {
     "name": "HIVDB",
     "publish_date": "04/26/2026",
-    "version": "HIVDB_10.2"
+    "version": "10.2"
    },
    "amplifiable": true,
    "auto_approved": true,
@@ -460,7 +460,7 @@
  },
  "pdf": {
   "content": [
-   "HIV-1 Integrase Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version HIVDB_10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/02/2026 10:10 Last name: DOB: Clinic: MRN: Test code: Collected on: Alpha 01/31/1970 Sample Clinic M-1001 AVIN 01/10/2024 First name: Physician: Accession #: File name: Received on: Ann Example, Eve 24V-1 (1) a_in.fasta 01/12/2024 Sequence includes: IN codons 1 - 288 No previous test result was found for this patient. Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: IN INSTI Major Resistance Mutations: G140S, Q148H INSTI Accessory Resistance Mutations: D232N Other Mutations: E10D, I72V, S123G, T124A, K127R Integrase Strand Transfer Inhibitor bictegravir (BIC) cabotegravir (CAB) dolutegravir (DTG) elvitegravir (EVG) raltegravir (RAL) IN Comments Intermediate Resistance High-Level Resistance Intermediate Resistance High-Level Resistance High-Level Resistance l l l l G140S/A/C are non-polymorphic mutations that usually occur with Q148 mutations. Alone, they have minimal effects on INSTI susceptibility. However, in combination with Q148 mutations they are associated with high-level resistance to RAL and EVG and intermediate reductions in DTG, BIC, and CAB susceptibility. Q148H/K/R are nonpolymorphic mutations reported in persons receiving RAL, EVG, CAB, and DTG. They nearly always occur in combination with G140A/S or E138K. In this setting they are associated with high-level resistance to RAL, EVG, and CAB, and low-to-intermediate reductions in DTG and BIC susceptibility. D232N is a common nonpolymorphic accessory mutation selected in persons receiving RAL and EVG. Alone, it has little effect on INSTI susceptibility. There is evidence for intermediate DTG resistance. If DTG is used, it should be administered twice daily. Page 1 of 2 for Alpha, Ann ordered by Dr. Example, Eveon 01/12/2024",
+   "HIV-1 Integrase Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version 10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/02/2026 10:10 Last name: DOB: Clinic: MRN: Test code: Collected on: Alpha 01/31/1970 Sample Clinic M-1001 AVIN 01/10/2024 First name: Physician: Accession #: File name: Received on: Ann Example, Eve 24V-1 (1) a_in.fasta 01/12/2024 Sequence includes: IN codons 1 - 288 No previous test result was found for this patient. Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: IN INSTI Major Resistance Mutations: G140S, Q148H INSTI Accessory Resistance Mutations: D232N Other Mutations: E10D, I72V, S123G, T124A, K127R Integrase Strand Transfer Inhibitor bictegravir (BIC) cabotegravir (CAB) dolutegravir (DTG) elvitegravir (EVG) raltegravir (RAL) IN Comments Intermediate Resistance High-Level Resistance Intermediate Resistance High-Level Resistance High-Level Resistance l l l l G140S/A/C are non-polymorphic mutations that usually occur with Q148 mutations. Alone, they have minimal effects on INSTI susceptibility. However, in combination with Q148 mutations they are associated with high-level resistance to RAL and EVG and intermediate reductions in DTG, BIC, and CAB susceptibility. Q148H/K/R are nonpolymorphic mutations reported in persons receiving RAL, EVG, CAB, and DTG. They nearly always occur in combination with G140A/S or E138K. In this setting they are associated with high-level resistance to RAL, EVG, and CAB, and low-to-intermediate reductions in DTG and BIC susceptibility. D232N is a common nonpolymorphic accessory mutation selected in persons receiving RAL and EVG. Alone, it has little effect on INSTI susceptibility. There is evidence for intermediate DTG resistance. If DTG is used, it should be administered twice daily. Page 1 of 2 for Alpha, Ann ordered by Dr. Example, Eveon 01/12/2024",
    "IN Mutation Scores INSTI G140S G140S + Q148H Q148H D232N Total BIC CAB DTG EVG RAL 10 10 25 0 45 15 0 60 0 75 10 10 25 0 30 0 60 10 30 0 60 10 45 100 100 Previous IN mutations None The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 integrase. Mutations are defined as differences from the wildtype consensus B reference sequence. The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance. The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines). A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/. Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304. This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory. It has not been cleared or approved by the U.S. Food and Drug Administration. Such approval is not required for tests validated by the performing laboratory. Page 2 of 2 for Alpha, Ann ordered by Dr. Example, Eveon 01/12/2024"
   ],
   "download": "attachment;filename=\"Sample Clinic_Alpha_M-1001_24V-1_AVIN_Example,Eve_20260302T1810.pdf\";filename*=utf-8''Sample%20Clinic_Alpha_M-1001_24V-1_AVIN_Example%2CEve_20260302T1810.pdf",
@@ -479,7 +479,7 @@
    "- Sequence includes: IN codons 1 - 288",
    "- No previous test result was found for this patient.",
    "- Subtype: B",
-   "- Algorithm: HIVDB version HIVDB_10.2 (last updated 04/26/2026)",
+   "- Algorithm: HIVDB version 10.2 (last updated 04/26/2026)",
    "",
    "Sequence Quality Assessment",
    "---------------------------",

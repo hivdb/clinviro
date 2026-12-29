@@ -3,6 +3,7 @@
 - Upgraded the backend to Python 3.13, Flask 3.1, SQLAlchemy 2.0, Graphene 3.4 and Debian 13. The GraphQL schema and the database are unchanged.
 - Added regression tests of the backend.
 - Added the command `flask hash-password`.
+- Fixed the repeated name in the algorithm version of reports, "HIVDB version HIVDB_10.2".
 - Fixed PDF reports failing when a name or note contained `&` or `<`.
 - Fixed errors of BLAST being ignored, which disabled the detection of similar sequences.
 - Fixed the scheduled jobs of the Docker image, which did not get the environment variables.
