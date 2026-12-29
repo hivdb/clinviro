@@ -36,6 +36,10 @@ export default class QualityControlReportLoader extends React.Component {
   async loadData() {
     let {data_url} = this.props.match.location.query;
     this.setState({data: null, hasError: false});
+    if (!data_url) {
+      this.setState({hasError: true});
+      return;
+    }
     if (!data_url.startsWith('blob:http')) {
       data_url = BACKEND_URL + data_url;
     }

@@ -19,19 +19,30 @@
 import React from 'react';
 import {FaSignOutAlt} from '@react-icons/all-files/fa/FaSignOutAlt';
 
+import Loader from '@hivdb/ui/loader';
+
 import {logoutUser} from '../../mutations';
 import {setAuthenticated} from '../../utils/session';
 import ErrorBox from '../errors/error-box';
 
 export default function LogoutUser() {
+  const [done, setDone] = React.useState(false);
+
   React.useEffect(
     () => {
-      logoutUser().then(
-        ({userAuthenticated}) => setAuthenticated(userAuthenticated)
-      );
+      logoutUser().then(({userAuthenticated}) => {
+        setAuthenticated(userAuthenticated);
+        setDone(!userAuthenticated);
+      }).catch(() => {
+        // The user was told, and is still signed in
+      });
     },
     []
   );
+
+  if (!done) {
+    return <Loader />;
+  }
 
   return (
     <ErrorBox IconComponent={FaSignOutAlt}>
