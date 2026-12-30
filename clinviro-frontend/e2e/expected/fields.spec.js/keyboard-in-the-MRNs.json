@@ -1,0 +1,15 @@
+[
+ {
+  "name": "add",
+  "log": [
+   "[\"open\",{\"inputs\":[\"\"],\"focused\":false}]",
+   "[\"focus\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=555\",{\"inputs\":[\"555\"],\"focused\":true}]",
+   "[\"Enter\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=555\",{\"inputs\":[\"555\"],\"focused\":true}]",
+   "[\"Enter\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=a b\",{\"inputs\":[\"a b\"],\"focused\":true}]",
+   "[\"leave\",{\"text\":\"MRNs: 10000001 20000002 30000003 a b (edit) Warning: MRN \\\"a b\\\" contains non-numeric characters. Please check if there is a mistake.\"}]"
+  ]
+ }
+]
