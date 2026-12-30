@@ -45,15 +45,15 @@ class GenerateReport(graphene.ClientIDMutation):
     @staticmethod
     @login_required
     def mutate_and_get_payload(root, info, **input_):
-        rtype = input_['type']
+        rtype = input_['type'].value
         uid = get_numeric_id(input_['uid'])
         is_regenerated_report = input_['is_regenerated_report']
         if rtype == 'patient_sample':
-            sample = models.PatientSample.query.get(uid)
+            sample = db.session.get(models.PatientSample, uid)
         elif rtype == 'proficiency_sample':
-            sample = models.ProficiencySample.query.get(uid)
+            sample = db.session.get(models.ProficiencySample, uid)
         else:
-            sample = models.PositiveControl.query.get(uid)
+            sample = db.session.get(models.PositiveControl, uid)
 
         if rtype != 'patient_sample' or sample.amplifiable:
             sierra_result = sample.sierra_result

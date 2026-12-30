@@ -1,0 +1,451 @@
+{
+ "clientMutationId": "26",
+ "data": {
+  "(json)": {
+   "algorithm": {
+    "name": "HIVDB",
+    "publish_date": "04/26/2026",
+    "version": "10.2"
+   },
+   "amplifiable": true,
+   "auto_approved": false,
+   "clinic": {
+    "name": "Sample Clinic"
+   },
+   "collected_at": "03/01/2026",
+   "drug_resistance": [
+    {
+     "comments": [],
+     "drug_class_results": [
+      {
+       "drug_class": {
+        "fullname": "Protease Inhibitor",
+        "name": "PI"
+       },
+       "drug_levels": [
+        {
+         "drug": {
+          "fullname": "atazanavir/r",
+          "name": "ATV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "darunavir/r",
+          "name": "DRV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "fosamprenavir/r",
+          "name": "FPV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "indinavir/r",
+          "name": "IDV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "lopinavir/r",
+          "name": "LPV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "nelfinavir",
+          "name": "NFV"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "saquinavir/r",
+          "name": "SQV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "tipranavir/r",
+          "name": "TPV/r"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        }
+       ],
+       "mutation_scores": []
+      }
+     ],
+     "gene": "PR",
+     "mutation_types": [
+      {
+       "label": "PI Major Resistance Mutations",
+       "name": "Major"
+      },
+      {
+       "label": "PI Accessory Resistance Mutations",
+       "name": "Accessory"
+      },
+      {
+       "label": "Other Mutations",
+       "name": "Other"
+      }
+     ],
+     "mutations": [
+      {
+       "is_indel": false,
+       "text": "I3V",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "N37S",
+       "type": "Other"
+      }
+     ]
+    },
+    {
+     "comments": [
+      {
+       "mutation_type": "NRTI",
+       "position": 67,
+       "text": "Amino acid deletions between codons 67 and 70 are rare and usually occur in combination with multiple TAMs, K65R, or the Q151M mutation complex. Deletions at position 67 are more often associated with multiple TAMs. Deletions at positions 69 and 70 are more often associated with K65R or the Q151M mutation complex. Deletions at codon 68 are extremely rare and less well characterized.",
+       "triggered_aas": "-"
+      }
+     ],
+     "drug_class_results": [
+      {
+       "drug_class": {
+        "fullname": "Nucleoside Reverse Transcriptase Inhibitor",
+        "name": "NRTI"
+       },
+       "drug_levels": [
+        {
+         "drug": {
+          "fullname": "lamivudine",
+          "name": "3TC"
+         },
+         "level": [
+          3
+         ],
+         "level_text": "Low-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "abacavir",
+          "name": "ABC"
+         },
+         "level": [
+          3
+         ],
+         "level_text": "Low-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "zidovudine",
+          "name": "AZT"
+         },
+         "level": [
+          4
+         ],
+         "level_text": "Intermediate Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "stavudine",
+          "name": "D4T"
+         },
+         "level": [
+          4
+         ],
+         "level_text": "Intermediate Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "didanosine",
+          "name": "DDI"
+         },
+         "level": [
+          4
+         ],
+         "level_text": "Intermediate Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "emtricitabine",
+          "name": "FTC"
+         },
+         "level": [
+          3
+         ],
+         "level_text": "Low-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "islatravir",
+          "name": "ISL"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "tenofovir",
+          "name": "TDF"
+         },
+         "level": [
+          3
+         ],
+         "level_text": "Low-Level Resistance"
+        }
+       ],
+       "mutation_scores": [
+        {
+         "drug_scores": {
+          "3TC": 15,
+          "ABC": 15,
+          "AZT": 30,
+          "D4T": 30,
+          "DDI": 30,
+          "FTC": 15,
+          "ISL": 0,
+          "TDF": 15
+         },
+         "mutations": [
+          "D67del"
+         ]
+        }
+       ]
+      },
+      {
+       "drug_class": {
+        "fullname": "Non-nucleoside Reverse Transcriptase Inhibitor",
+        "name": "NNRTI"
+       },
+       "drug_levels": [
+        {
+         "drug": {
+          "fullname": "doravirine",
+          "name": "DOR"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "dapivirine",
+          "name": "DPV"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "efavirenz",
+          "name": "EFV"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "etravirine",
+          "name": "ETR"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "nevirapine",
+          "name": "NVP"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        },
+        {
+         "drug": {
+          "fullname": "rilpivirine",
+          "name": "RPV"
+         },
+         "level": [
+          1
+         ],
+         "level_text": "Susceptible"
+        }
+       ],
+       "mutation_scores": []
+      }
+     ],
+     "gene": "RT",
+     "mutation_types": [
+      {
+       "label": "NRTI Resistance Mutations",
+       "name": "NRTI"
+      },
+      {
+       "label": "NNRTI Resistance Mutations",
+       "name": "NNRTI"
+      },
+      {
+       "label": "Other Mutations",
+       "name": "Other"
+      }
+     ],
+     "mutations": [
+      {
+       "is_indel": true,
+       "text": "D67del",
+       "type": "NRTI"
+      },
+      {
+       "is_indel": false,
+       "text": "K122E",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "F214L",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "A272P",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "K277R",
+       "type": "Other"
+      }
+     ]
+    }
+   ],
+   "entered_at": "03/03/2026 10:10",
+   "generated_at": "03/03/2026 10:10",
+   "generated_by": "te**ter@*.com",
+   "indels": [
+    "RT:D67del"
+   ],
+   "is_regenerated_report": false,
+   "labnotes": "",
+   "notes": "",
+   "patient": {
+    "birthday": "12/01/1955",
+    "firstname": "Se\u00f1or \u010capek",
+    "lastname": "Gamma-Ray",
+    "mrid": "M-3001",
+    "ptnum": 3
+   },
+   "physician": {
+    "firstname": "Eve",
+    "lastname": "Example"
+   },
+   "previous_sequence_dates": [
+    "02/01/2026"
+   ],
+   "previous_sequences": {
+    "PR": [
+     {
+      "collected_at": "02/01/2026",
+      "distance": 0.07744107744107744,
+      "entered_at": "03/02/2026",
+      "mutations": "I3V, N37S, M46I",
+      "vnum": "26V-3"
+     }
+    ],
+    "RT": [
+     {
+      "collected_at": "02/01/2026",
+      "distance": 0.07222222222222222,
+      "entered_at": "03/02/2026",
+      "mutations": "K122E, F214L, A272P, K277R",
+      "vnum": "26V-3"
+     }
+    ]
+   },
+   "previous_sequences_count": {
+    "IN": 0,
+    "PR": 1,
+    "RT": 1
+   },
+   "received_at": "03/02/2026",
+   "report_type": "patient",
+   "sequence": {
+    "filename": "deletion.fasta",
+    "gene_sequences": [
+     {
+      "first_aa": 1,
+      "gene": "PR",
+      "last_aa": 99
+     },
+     {
+      "first_aa": 1,
+      "gene": "RT",
+      "last_aa": 300
+     }
+    ],
+    "naseq": "CCCCAGGTCACTCTCTGGCAACGACCCCTCGTAACAATAAAGATAGGGGGGCAACTAAAGGAAGCTCTCTTAGATACAGGAGCGGATGATACAGTTTTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCGAAAATGATAGGGGGAATTGGAGGATTTATCAAAGTGAGACAGTATGATCAGATACTGATAGAAATCTGTGGGCATAAAGCTATAGGTACAGTATTAGTAGGACCCACACCAGTCAACATAATTGGAAGAAATCTCTTGACTCAGATTGGTTGCACTTTAAATTTTCCCATTAGCCCTATTGAGACAGTACCAGTAAAATTAAAGCCAGGAATGGATGGCCCAAAAGTTAAACAATGGCCGTTGACAGAAGAAAAAATAAAAGCATTAGTAGAAATTTGTACAGAGATGGAAAAGGAAGGGAAAATTTCAAAAATTGGGCCGGAAAATCCATACAATACGCCAGTATTTGCCATAAAGAAAAAAAGTACTAAATGGAGAAAATTAGTAGATTTCAGAGAACTGAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCACATCCCGCAGGGTTAAAAAAGAAAAAATCAGTAACAGTACTGGATGTGGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACTGCTTTTACCATACCTAGTATAAACAATGAGACACCCGGGATTAGATATCAGTACAATGTACTTCCTCAGGGATGGAAAGGATCACCAGCTATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCAGACATAGTTATCTATCAATACATGGATGATTTGTATGTAGGATCCGACTTAGAAATAGGGCAGCATAGAACCAAAATAGAGGAGCTGAGACAACATCTGTTGAGGTGGGGACTTACAACCCCGGACAAAAAACATCAGAAAGAACCTCCATTCCTGTGGATGGGGTATGAACTCCATCCCGATAAATGGACAGTACAGCCTATAGTCCTACCAGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTTGGGAAATTGAATTGGGCAAGTCAGATTTACCCGGGAATTAAAGTAAGGCAATTATGTAAACTACTTAGAGGAACCAAAGCTCTAACGGAAGTAATACCACTAACAGAAGAAGCAGAG",
+    "neighboring_sequences": [
+     {
+      "count": 0,
+      "gene": "PR"
+     },
+     {
+      "count": 0,
+      "gene": "RT"
+     }
+    ],
+    "subtype": "B"
+   },
+   "similar_sequences": [],
+   "specimen_type": "plasma",
+   "test_code": "AVRT",
+   "validation_results": [],
+   "vnum": "26V-deletion"
+  }
+ }
+}

@@ -15,11 +15,12 @@
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 import graphene
-from graphene_sqlalchemy import SQLAlchemyObjectType
 from flask import current_app as app
 
+from .fields import RecordType
 
-class MedicalRecord(SQLAlchemyObjectType):
+
+class MedicalRecord(RecordType):
     visits_count = graphene.Int(
         description='number of visits referring this MRN',
         required=True)

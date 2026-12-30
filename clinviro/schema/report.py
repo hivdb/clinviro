@@ -14,10 +14,11 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
-from graphene_sqlalchemy import SQLAlchemyObjectType
 from flask import current_app as app
 
+from .fields import RecordType
 
-class Report(SQLAlchemyObjectType):
+
+class Report(RecordType):
     class Meta:
         model = app.models.Report

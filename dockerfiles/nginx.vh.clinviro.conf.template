@@ -6,7 +6,8 @@ server {
 }
 
 server {
-    listen       443 ssl http2;
+    listen       443 ssl;
+    http2        on;
     server_name  !SERVER_NAME!;
     root   /app/html;
     index  index.html index.htm;

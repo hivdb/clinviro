@@ -5,3 +5,4 @@ initdb.d/100_cdata.sql
 recyclebin
 data
 local
+.venv

@@ -17,10 +17,10 @@
 import graphene
 from graphene import relay
 from graphene.types.datetime import DateTime
-from graphene_sqlalchemy import SQLAlchemyObjectType, SQLAlchemyConnectionField
 from flask import current_app as app
 
 from .report import Report
+from .fields import ConnectionField, RecordType
 from .utils import (get_numeric_id,
                     query_column_between)
 
@@ -28,7 +28,7 @@ db = app.db
 models = app.models
 
 
-class PositiveControl(SQLAlchemyObjectType):
+class PositiveControl(RecordType):
 
     latest_reports = graphene.List(
         Report, required=False, description='Latest reports (if existing)')
@@ -40,11 +40,11 @@ class PositiveControl(SQLAlchemyObjectType):
         interfaces = (relay.Node, )
 
 
-class PositiveControlsField(SQLAlchemyConnectionField):
+class PositiveControlsField(ConnectionField):
 
     def __init__(self):
-        super(PositiveControlsField, self).__init__(
-            PositiveControl,
+        super().__init__(
+            PositiveControl.connection,
             ids=graphene.List(graphene.ID),
             entered_after=DateTime(),
             entered_before=DateTime(),

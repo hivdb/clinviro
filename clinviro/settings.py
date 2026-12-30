@@ -43,23 +43,15 @@ def register_db(app: Flask) -> Flask:
     def json_dumps(d):
         return json.dumps(d, default=ext_default)
 
-    class CVSQLAlchemy(SQLAlchemy):
-
-        def apply_driver_hacks(self, app, info, options):
-            options['json_serializer'] = json_dumps
-            return (
-                super(CVSQLAlchemy, self)
-                .apply_driver_hacks(app, info, options))
-
-    app.db = CVSQLAlchemy(app)
+    app.db = SQLAlchemy(app, engine_options={'json_serializer': json_dumps})
     Alembic(app)
     return app
 
 
 @app_extension
 def register_es(app: Flask) -> Flask:
-    from flask_elasticsearch import FlaskElasticsearch
-    app.es = FlaskElasticsearch(app)
+    from elasticsearch import Elasticsearch
+    app.es = Elasticsearch([app.config['ELASTICSEARCH_HOST']])
     return app
 
 
@@ -96,7 +88,7 @@ def register_login_manager(app: Flask) -> Flask:
 
     @login_manager.user_loader
     def load_user(user_id):
-        return app.models.User.query.get(user_id)
+        return app.db.session.get(app.models.User, int(user_id))
 
     @app.before_request
     def set_session_timeout():
@@ -108,18 +100,18 @@ def register_login_manager(app: Flask) -> Flask:
 
 @app_extension
 def register_graphql(app: Flask) -> Flask:
-    from flask_graphql import GraphQLView
+    from .graphql_view import GraphQLView
     from .schema import schema
     app.add_url_rule(
         '/graphql',
-        view_func=GraphQLView.as_view('graphql', schema=schema, graphiql=True))
+        view_func=GraphQLView.as_view('graphql', schema))
     return app
 
 
 @app_extension
 def register_sierra_client(app: Flask) -> Flask:
-    from sierrapy import SierraClient
-    app.sierra_client = SierraClient()
+    from .sierra_client import SierraClient
+    app.sierra_client = SierraClient(app.config['SIERRA_GRAPHQL'])
     return app
 
 
@@ -175,10 +167,11 @@ def regiseter_commands(app: Flask) -> Flask:
 
 @app_extension
 def register_jinja2_filters(app: Flask) -> Flask:
-    from jinja2 import evalcontextfilter, Markup, escape
+    from jinja2 import pass_eval_context
+    from markupsafe import Markup, escape
 
     @app.template_filter()
-    @evalcontextfilter
+    @pass_eval_context
     def nl2br(eval_ctx, value):
         result = escape(value).replace('\n', Markup('<br />'))
         if eval_ctx.autoescape:

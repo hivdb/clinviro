@@ -1,0 +1,13 @@
+[
+ {
+  "clientMutationId": "4",
+  "userAuthenticated": false
+ },
+ {
+  "userAuthenticated": false
+ },
+ {
+  "clientMutationId": "5",
+  "userAuthenticated": true
+ }
+]

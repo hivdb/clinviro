@@ -112,11 +112,11 @@ ClinViro currently doesn't have any admin interface for managing users. You have
 
 #### Step 1: generate hashed password
 
-```python
-python -c 'import crypt; print(crypt.crypt("PASSWORD","ST"))'
+```sh
+docker exec -it clinviro_web_1 flask hash-password
 ```
 
-Replace `"PASSWORD"` to the password you want to use. Replace the hash salt `"ST"` to any 2 letters string.
+The command asks for the password and prints its hash.
 
 #### Step 2a: Add the new user
 
@@ -352,3 +352,24 @@ so through [Stanford Make a Gift][donation] form. Your contribution will be
 greatly appreciated.
 
 [donation]: https://giving.stanford.edu/goto/shafergift
+
+### Update the Python packages
+
+The packages are listed in `pyproject.toml`, and their exact versions are in `uv.lock`. `uv run` installs them when needed. To get newer versions:
+
+```sh
+uv lock --upgrade
+make test
+```
+
+### Run the regression tests
+
+The tests need Docker, [uv](https://docs.astral.sh/uv/), Pandoc and BLAST+. They start their own PostgreSQL and Elasticsearch, and never call the Sierra web service: its answers were recorded. All patients in them are made up.
+
+```sh
+make test
+```
+
+`make test` also fails when less than 90% of the code is covered. `uv run pytest tests/unit` runs only the unit tests.
+
+The recorded answers are in `tests/expected`. After an intended change, rewrite them with `UPDATE_EXPECTED=1 make test` and review the difference.

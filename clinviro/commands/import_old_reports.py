@@ -18,11 +18,11 @@ import os
 import re
 import glob
 import click
-import pdf2txt
-import subprocess
 from datetime import datetime
 from itertools import chain
 from depot.io.utils import FileIntent
+from pdfminer.layout import LAParams
+from pdfminer.high_level import extract_text
 from flask import current_app as app
 
 db = app.db
@@ -56,11 +56,7 @@ def normalize_vnum(vnum):
 
 
 def extract_pdf_info(filename):
-    proc = subprocess.run(
-        ['python', pdf2txt.__file__, filename, '--char-margin=12'],
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE)
-    text = proc.stdout.decode('U8')
+    text = extract_text(filename, laparams=LAParams(char_margin=12))
     lines = text.splitlines()
     result = {
         'test_code': 'AVRT'

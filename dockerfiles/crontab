@@ -1,0 +1,7 @@
+SHELL=/bin/bash
+BASH_ENV=/run/clinviro.env
+# The output goes to the log of the container
+5 * * * * /app/crontab-blast.sh > /proc/1/fd/1 2>&1
+4 4 * * * /app/crontab-es.sh > /proc/1/fd/1 2>&1
+3 3 * * 7 /app/crontab-lego.sh > /proc/1/fd/1 2>&1
+0 0 * * * /app/crontab-logrotate.sh > /proc/1/fd/1 2>&1

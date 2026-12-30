@@ -1,0 +1,587 @@
+{
+ "data": {
+  "viewer": {
+   "sequenceAnalysis": [
+    {
+     "validationResults": [
+      {
+       "level": "NOTE",
+       "message": "260 positions were not sequenced or aligned: RT 301-560. Of them, 2 are at drug-resistance positions: RT 318, 348."
+      }
+     ],
+     "alignedGeneSequences": [
+      {
+       "gene": {
+        "name": "PR",
+        "mutationTypes": [
+         "Major",
+         "Accessory",
+         "Other"
+        ]
+       },
+       "firstAA": 1,
+       "lastAA": 99,
+       "alignedNAs": "CCGCAGGTCACTCTCTGGCAACGACCCCTCGTCACAATAAAGATAGGCGGACAACTAAAGGAAGCTCTATTAGATACAGGTGCGGATGATACAGTATTAGAAGAAATGAGTTTGCCAGGAAGATGGAAACCAAAAATGATAGGGGGCATTGGCGGCTTTATCAAAGTAAGACAGTATGATCAGATACTCATAGAAATCTGTGGACATAAAGCCATAGGTACAGTATTAGTAGGACCCACCCCAGTCAACATAATTGGAAGAAATCTATTGACCCAGATTGGTTGCACTTTAAATTTT",
+       "alignedAAs": "PQVTLWQRPLVTIKIGGQLKEALLDTGADDTVLEEMSLPGRWKPKMIGGIGGFIKVRQYDQILIEICGHKAIGTVLVGPTPVNIIGRNLLTQIGCTLNF"
+      },
+      {
+       "gene": {
+        "name": "RT",
+        "mutationTypes": [
+         "NRTI",
+         "NNRTI",
+         "Other"
+        ]
+       },
+       "firstAA": 1,
+       "lastAA": 300,
+       "alignedNAs": "CCCATTAGCCCTATTGAGACTGTCCCCGTAAAATTAAAGCCAGGAATGGATGGACCAAAAGTTAAACAATGGCCATTGACGGAAGAAAAAATAAAAGCATTAGTCGAAATTTGTACTGAGATGGAAAAGGAAGGGAAAATTTCCAAAATTGGGCCAGAAAATCCATACAATACTCCCGTATTTGCCATAAAGAAAAAAGACAGTACTAAATGGAGAAAATTAGTTGATTTCAGAGAACTTAATAAGAGAACTCAAGACTTCTGGGAAGTTCAATTAGGAATACCCCATCCTGCGGGGTTAAAAAAGAAAAAATCAGTAACCGTACTCGATGTAGGTGATGCATATTTTTCAGTTCCCTTAGATGAAGACTTCAGGAAGTATACAGCATTTACCATACCTAGTATAAACAATGAGACACCAGGGATTAGATATCAGTACAATGTGCTTCCCCAGGGATGGAAAGGCTCACCAGCAATATTCCAAAGTAGCATGACAAAAATCTTAGAGCCTTTTAGAAAACAAAATCCGGACATAGTTATCTATCAATACGTGGATGATTTGCTTGTAGGTTCTGACTTAGAAATAGGGCAGCATAGAACAAAAATAGAGGAGCTCAGACAACATCTCTTGAGGTGGGGACTTACCACCCCAGACAAAAAACATCAGAAAGAACCACCATTCCTTTGGATGGGTTATGAACTCCATCCTGATAAATGGACAGTACAGCCTATAGTCCTTCCTGAAAAAGACAGCTGGACTGTCAATGACATACAGAAGTTAGTGGGAAAATTGAATTGGGCTAGTCAGATTTACCCAGGGATTAAAGTAAGGCAATTATGTAAACTCCTTAGAGGGACCAAAGCACTGACGGAAGTAATACCCCTAACAGAAGAAGCTGAG",
+       "alignedAAs": "PISPIETVPVKLKPGMDGPKVKQWPLTEEKIKALVEICTEMEKEGKISKIGPENPYNTPVFAIKKKDSTKWRKLVDFRELNKRTQDFWEVQLGIPHPAGLKKKKSVTVLDVGDAYFSVPLDEDFRKYTAFTIPSINNETPGIRYQYNVLPQGWKGSPAIFQSSMTKILEPFRKQNPDIVIYQYVDDLLVGSDLEIGQHRTKIEELRQHLLRWGLTTPDKKHQKEPPFLWMGYELHPDKWTVQPIVLPEKDSWTVNDIQKLVGKLNWASQIYPGIKVRQLCKLLRGTKALTEVIPLTEEAE"
+      }
+     ],
+     "bestMatchingSubtype": {
+      "displayWithoutDistance": "B",
+      "distancePcnt": "4.76%"
+     },
+     "drugResistance": [
+      {
+       "version": {
+        "text": "HIVDB_10.2",
+        "publishDate": "2026-04-26"
+       },
+       "gene": {
+        "name": "PR",
+        "drugClasses": [
+         {
+          "name": "PI",
+          "fullName": "Protease Inhibitor",
+          "drugs": [
+           {
+            "displayAbbr": "ATV/r",
+            "fullName": "atazanavir/r"
+           },
+           {
+            "displayAbbr": "DRV/r",
+            "fullName": "darunavir/r"
+           },
+           {
+            "displayAbbr": "FPV/r",
+            "fullName": "fosamprenavir/r"
+           },
+           {
+            "displayAbbr": "IDV/r",
+            "fullName": "indinavir/r"
+           },
+           {
+            "displayAbbr": "LPV/r",
+            "fullName": "lopinavir/r"
+           },
+           {
+            "displayAbbr": "NFV",
+            "fullName": "nelfinavir"
+           },
+           {
+            "displayAbbr": "SQV/r",
+            "fullName": "saquinavir/r"
+           },
+           {
+            "displayAbbr": "TPV/r",
+            "fullName": "tipranavir/r"
+           }
+          ]
+         }
+        ],
+        "mutationTypes": [
+         "Major",
+         "Accessory",
+         "Other"
+        ]
+       },
+       "drugScores": [
+        {
+         "drug": {
+          "displayAbbr": "ATV/r"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        },
+        {
+         "drug": {
+          "displayAbbr": "DRV/r"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        },
+        {
+         "drug": {
+          "displayAbbr": "FPV/r"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        },
+        {
+         "drug": {
+          "displayAbbr": "IDV/r"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        },
+        {
+         "drug": {
+          "displayAbbr": "LPV/r"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        },
+        {
+         "drug": {
+          "displayAbbr": "NFV"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        },
+        {
+         "drug": {
+          "displayAbbr": "SQV/r"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        },
+        {
+         "drug": {
+          "displayAbbr": "TPV/r"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": []
+        }
+       ],
+       "mutationsByTypes": [
+        {
+         "mutationType": "Major",
+         "mutations": []
+        },
+        {
+         "mutationType": "Accessory",
+         "mutations": []
+        },
+        {
+         "mutationType": "Other",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "I3V"
+          },
+          {
+           "isIndel": false,
+           "text": "N37S"
+          }
+         ]
+        }
+       ],
+       "commentsByTypes": []
+      },
+      {
+       "version": {
+        "text": "HIVDB_10.2",
+        "publishDate": "2026-04-26"
+       },
+       "gene": {
+        "name": "RT",
+        "drugClasses": [
+         {
+          "name": "NRTI",
+          "fullName": "Nucleoside Reverse Transcriptase Inhibitor",
+          "drugs": [
+           {
+            "displayAbbr": "ABC",
+            "fullName": "abacavir"
+           },
+           {
+            "displayAbbr": "AZT",
+            "fullName": "zidovudine"
+           },
+           {
+            "displayAbbr": "D4T",
+            "fullName": "stavudine"
+           },
+           {
+            "displayAbbr": "DDI",
+            "fullName": "didanosine"
+           },
+           {
+            "displayAbbr": "FTC",
+            "fullName": "emtricitabine"
+           },
+           {
+            "displayAbbr": "ISL",
+            "fullName": "islatravir"
+           },
+           {
+            "displayAbbr": "3TC",
+            "fullName": "lamivudine"
+           },
+           {
+            "displayAbbr": "TDF",
+            "fullName": "tenofovir"
+           }
+          ]
+         },
+         {
+          "name": "NNRTI",
+          "fullName": "Non-nucleoside Reverse Transcriptase Inhibitor",
+          "drugs": [
+           {
+            "displayAbbr": "DOR",
+            "fullName": "doravirine"
+           },
+           {
+            "displayAbbr": "DPV",
+            "fullName": "dapivirine"
+           },
+           {
+            "displayAbbr": "EFV",
+            "fullName": "efavirenz"
+           },
+           {
+            "displayAbbr": "ETR",
+            "fullName": "etravirine"
+           },
+           {
+            "displayAbbr": "NVP",
+            "fullName": "nevirapine"
+           },
+           {
+            "displayAbbr": "RPV",
+            "fullName": "rilpivirine"
+           }
+          ]
+         }
+        ],
+        "mutationTypes": [
+         "NRTI",
+         "NNRTI",
+         "Other"
+        ]
+       },
+       "drugScores": [
+        {
+         "drug": {
+          "displayAbbr": "ABC"
+         },
+         "level": 3,
+         "text": "Low-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": 15.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "AZT"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": -10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "D4T"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": -10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "DDI"
+         },
+         "level": 2,
+         "text": "Potential Low-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": 10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "FTC"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "ISL"
+         },
+         "level": 4,
+         "text": "Intermediate Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": 30.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "3TC"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "TDF"
+         },
+         "level": 1,
+         "text": "Susceptible",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "M184V"
+            }
+           ],
+           "score": -10.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "DOR"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "Y188L"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "DPV"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "Y188L"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "EFV"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "Y188L"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "ETR"
+         },
+         "level": 3,
+         "text": "Low-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "Y188L"
+            }
+           ],
+           "score": 15.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "NVP"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "Y188L"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        },
+        {
+         "drug": {
+          "displayAbbr": "RPV"
+         },
+         "level": 5,
+         "text": "High-Level Resistance",
+         "partialScores": [
+          {
+           "mutations": [
+            {
+             "text": "Y188L"
+            }
+           ],
+           "score": 60.0
+          }
+         ]
+        }
+       ],
+       "mutationsByTypes": [
+        {
+         "mutationType": "NRTI",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "M184V"
+          }
+         ]
+        },
+        {
+         "mutationType": "NNRTI",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "Y188L"
+          }
+         ]
+        },
+        {
+         "mutationType": "Other",
+         "mutations": [
+          {
+           "isIndel": false,
+           "text": "K122E"
+          },
+          {
+           "isIndel": false,
+           "text": "F214L"
+          },
+          {
+           "isIndel": false,
+           "text": "A272P"
+          },
+          {
+           "isIndel": false,
+           "text": "K277R"
+          }
+         ]
+        }
+       ],
+       "commentsByTypes": [
+        {
+         "mutationType": "NRTI",
+         "comments": [
+          {
+           "text": "M184V/I cause high-level in vitro resistance to 3TC and FTC and low/intermediate resistance to ABC (3-fold reduced susceptibility). M184V/I are not contraindications to continued treatment with 3TC or FTC because they increase susceptibility to AZT and TDF and are associated with clinically significant reductions in HIV-1 replication. M184V/I causes a 5-fold reduction in islatravir susceptibility of uncertain clinical significance.",
+           "boundMutation": {
+            "displayAAs": "V",
+            "position": 184
+           }
+          }
+         ]
+        },
+        {
+         "mutationType": "NNRTI",
+         "comments": [
+          {
+           "text": "Y188L is a non-polymorphic mutation that confers high-level resistance to NVP, EFV, RPV, and DOR, and potentially low-level resistance to ETR.",
+           "boundMutation": {
+            "displayAAs": "L",
+            "position": 188
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

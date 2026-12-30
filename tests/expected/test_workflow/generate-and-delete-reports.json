@@ -1,0 +1,343 @@
+[
+ {
+  "clientMutationId": "43",
+  "patientSample": {
+   "id": "5"
+  },
+  "positiveControl": null,
+  "proficiencySample": null
+ },
+ {
+  "clientMutationId": "44",
+  "patientSample": {
+   "id": "3"
+  },
+  "positiveControl": null,
+  "proficiencySample": null
+ },
+ {
+  "clientMutationId": "45",
+  "patientSample": null,
+  "positiveControl": null,
+  "proficiencySample": {
+   "id": "UHJvZmljaWVuY3lTYW1wbGU6MQ=="
+  }
+ },
+ {
+  "clientMutationId": "46",
+  "patientSample": null,
+  "positiveControl": {
+   "id": "UG9zaXRpdmVDb250cm9sOjE="
+  },
+  "proficiencySample": null
+ },
+ {
+  "patientVisits": {
+   "edges": [
+    {
+     "node": {
+      "collectedAt": "2026-02-20",
+      "mrid": "M-1003",
+      "samples": [
+       {
+        "amplifiable": true,
+        "id": "5",
+        "receivedAt": "2026-02-21",
+        "reports": [
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "text/plain",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha-Omega_M-1003_26V-4_AVRT_Example,Eve_20260303T2000.txt",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 20:00:00"
+           }
+          },
+          "contentType": "txt",
+          "createdAt": "2026-03-03T20:00:00+00:00",
+          "id": "53"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/json",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha-Omega_M-1003_26V-4_AVRT_Example,Eve_20260303T2000.json",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 20:00:00"
+           }
+          },
+          "contentType": "json",
+          "createdAt": "2026-03-03T20:00:00+00:00",
+          "id": "50"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/pdf",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha-Omega_M-1003_26V-4_AVRT_Example,Eve_20260303T2000.pdf",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 20:00:00"
+           }
+          },
+          "contentType": "pdf",
+          "createdAt": "2026-03-03T20:00:00+00:00",
+          "id": "51"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha-Omega_M-1003_26V-4_AVRT_Example,Eve_20260303T2000.docx",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 20:00:00"
+           }
+          },
+          "contentType": "docx",
+          "createdAt": "2026-03-03T20:00:00+00:00",
+          "id": "52"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/json",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.json",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "json",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "17"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/pdf",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.pdf",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "pdf",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "18"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.docx",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "docx",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "19"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "text/plain",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.txt",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "txt",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "20"
+         }
+        ],
+        "testCode": "AVRT",
+        "vnum": "26V-4"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "patients": {
+   "edges": [
+    {
+     "node": {
+      "birthday": "1970-01-31",
+      "firstname": "Ann",
+      "lastname": "Alpha-Omega"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "clientMutationId": "47",
+  "deletedReportIds": [
+   "50",
+   "51",
+   "52",
+   "53"
+  ]
+ },
+ {
+  "clientMutationId": "48",
+  "deletedReportIds": []
+ },
+ {
+  "patientVisits": {
+   "edges": [
+    {
+     "node": {
+      "collectedAt": "2026-02-20",
+      "mrid": "M-1003",
+      "samples": [
+       {
+        "amplifiable": true,
+        "id": "5",
+        "receivedAt": "2026-02-21",
+        "reports": [
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/json",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.json",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "json",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "17"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/pdf",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.pdf",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "pdf",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "18"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.docx",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "docx",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "19"
+         },
+         {
+          "content": {
+           "(json)": {
+            "_public_url": null,
+            "content_type": "text/plain",
+            "depot_name": "default",
+            "file_id": "<uuid>",
+            "filename": "Sample Clinic_Alpha_M-1001_26V-4_AVRT_Example,Eve_20260303T1800.txt",
+            "files": [
+             "default/<uuid>"
+            ],
+            "path": "default/<uuid>",
+            "uploaded_at": "2026-03-03 18:00:00"
+           }
+          },
+          "contentType": "txt",
+          "createdAt": "2026-03-03T18:00:00+00:00",
+          "id": "20"
+         }
+        ],
+        "testCode": "AVRT",
+        "vnum": "26V-4"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "patients": {
+   "edges": [
+    {
+     "node": {
+      "birthday": "1970-01-31",
+      "firstname": "Ann",
+      "lastname": "Alpha-Omega"
+     }
+    }
+   ]
+  }
+ }
+]

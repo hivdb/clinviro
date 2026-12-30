@@ -1,0 +1,72 @@
+[project]
+name = "clinviro"
+version = "0.3.3.dev0"
+description = "Laboratory information management system for HIV genotypic resistance testing"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = "==3.13.*"
+dependencies = [
+    "alembic",
+    "click",
+    # the version of the server
+    "elasticsearch<8",
+    "filedepot",
+    "Flask",
+    "Flask-Alembic",
+    "Flask-Cors",
+    "Flask-Login",
+    "Flask-SQLAlchemy",
+    "graphene",
+    # There is no final release for graphene 3
+    "graphene-sqlalchemy==3.0.0rc2",
+    "graphql-core<3.3",
+    "graphql-relay",
+    "gunicorn",
+    "iso8601",
+    "Jinja2",
+    "MarkupSafe",
+    "passlib",
+    "pdfminer.six",
+    "psycopg2-binary",
+    "python-docx",
+    "pytz",
+    "requests",
+    # graphene-sqlalchemy does not support 2.1 yet
+    "SQLAlchemy<2.1",
+    "SQLAlchemy-Utils",
+    "texttable",
+    "Werkzeug",
+    "z3c.rml",
+]
+
+[dependency-groups]
+dev = [
+    "freezegun",
+    "pytest",
+    "pytest-cov",
+]
+
+[tool.uv]
+# clinviro runs from its folder and is not installed as a package
+package = false
+# older versions do not know the relative date below
+required-version = ">=0.11"
+# Leave new releases some time to be checked by others
+exclude-newer = "2 weeks"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "at(when): the time at which a workflow test runs",
+]
+
+[tool.coverage.run]
+source = ["clinviro"]
+branch = true
+
+[tool.coverage.report]
+# checked by `make test`
+fail_under = 90
+show_missing = true
+skip_covered = true

@@ -1,0 +1,52 @@
+[
+ [
+  "patients",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "visits",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "names",
+  2,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "positive-controls",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "proficiency-samples",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "audit-logs",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "similar-sequences",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "createClinic",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "createPatient",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ],
+ [
+  "deleteReport",
+  1,
+  "401 Unauthorized: The server could not verify that you are a"
+ ]
+]

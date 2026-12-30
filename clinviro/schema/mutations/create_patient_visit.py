@@ -77,7 +77,7 @@ class CreatePatientVisit(graphene.ClientIDMutation):
     def mutate_and_get_payload(
             root, info, ptnum, mrid, collected_at,
             sample, client_mutation_id=None):
-        patient = models.Patient.query.get(ptnum)
+        patient = db.session.get(models.Patient, int(ptnum))
         sampleobj = create_patient_sample(
             patient, mrid, collected_at, sample)
         visit = sampleobj.visit

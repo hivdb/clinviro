@@ -1,0 +1,19 @@
+# Throwaway services for the tests. The ports differ from the ones of
+# `make devdb` and `make deves`, so the tests never touch development data.
+services:
+  db:
+    image: ${TEST_POSTGRES_IMAGE:-postgres:9.6}
+    ports:
+      - "127.0.0.1:5436:5432"
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+    tmpfs:
+      - /var/lib/postgresql
+  es:
+    image: ${TEST_ELASTICSEARCH_IMAGE:-elasticsearch:7.17.4}
+    ports:
+      - "127.0.0.1:9201:9200"
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: -Xms512m -Xmx512m

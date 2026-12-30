@@ -1,0 +1,225 @@
+{
+ "json": {
+  "content": {
+   "algorithm": {
+    "name": "HIVDB",
+    "publish_date": "04/26/2026",
+    "version": "10.2"
+   },
+   "amplifiable": true,
+   "auto_approved": true,
+   "drug_resistance": [
+    {
+     "comments": [
+      {
+       "mutation_type": "Major",
+       "position": 155,
+       "text": "N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold.",
+       "triggered_aas": "H"
+      },
+      {
+       "mutation_type": "Accessory",
+       "position": 232,
+       "text": "D232N is a common nonpolymorphic accessory mutation selected in persons receiving RAL and EVG. Alone, it has little effect on INSTI susceptibility.",
+       "triggered_aas": "N"
+      }
+     ],
+     "drug_class_results": [
+      {
+       "drug_class": {
+        "fullname": "Integrase Strand Transfer Inhibitor",
+        "name": "INSTI"
+       },
+       "drug_levels": [
+        {
+         "drug": {
+          "fullname": "bictegravir",
+          "name": "BIC"
+         },
+         "level": [
+          2
+         ],
+         "level_text": "Potential Low-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "cabotegravir",
+          "name": "CAB"
+         },
+         "level": [
+          3
+         ],
+         "level_text": "Low-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "dolutegravir",
+          "name": "DTG"
+         },
+         "level": [
+          2
+         ],
+         "level_text": "Potential Low-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "elvitegravir",
+          "name": "EVG"
+         },
+         "level": [
+          5
+         ],
+         "level_text": "High-Level Resistance"
+        },
+        {
+         "drug": {
+          "fullname": "raltegravir",
+          "name": "RAL"
+         },
+         "level": [
+          5
+         ],
+         "level_text": "High-Level Resistance"
+        }
+       ],
+       "mutation_scores": [
+        {
+         "drug_scores": {
+          "BIC": 10,
+          "CAB": 25,
+          "DTG": 10,
+          "EVG": 60,
+          "RAL": 60
+         },
+         "mutations": [
+          "N155H"
+         ]
+        },
+        {
+         "drug_scores": {
+          "BIC": 0,
+          "CAB": 0,
+          "DTG": 0,
+          "EVG": 10,
+          "RAL": 10
+         },
+         "mutations": [
+          "D232N"
+         ]
+        }
+       ]
+      }
+     ],
+     "gene": "IN",
+     "mutation_types": [
+      {
+       "label": "INSTI Major Resistance Mutations",
+       "name": "Major"
+      },
+      {
+       "label": "INSTI Accessory Resistance Mutations",
+       "name": "Accessory"
+      },
+      {
+       "label": "Other Mutations",
+       "name": "Other"
+      }
+     ],
+     "mutations": [
+      {
+       "is_indel": false,
+       "text": "N155H",
+       "type": "Major"
+      },
+      {
+       "is_indel": false,
+       "text": "D232N",
+       "type": "Accessory"
+      },
+      {
+       "is_indel": false,
+       "text": "E10D",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "I72V",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "S123G",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "T124A",
+       "type": "Other"
+      },
+      {
+       "is_indel": false,
+       "text": "K127R",
+       "type": "Other"
+      }
+     ]
+    }
+   ],
+   "entered_at": "03/03/2026 10:30",
+   "generated_at": "03/03/2026 10:30",
+   "generated_by": "te**ter@*.com",
+   "indels": [],
+   "is_regenerated_report": false,
+   "labnotes": null,
+   "name": "Panel 1",
+   "notes": null,
+   "previous_sequence_dates": [],
+   "previous_sequences": {},
+   "previous_sequences_count": {
+    "IN": 0,
+    "PR": 0,
+    "RT": 0
+   },
+   "received_at": "11/01/2025",
+   "report_type": "profsample",
+   "sequence": {
+    "filename": "prof.fasta",
+    "gene_sequences": [
+     {
+      "first_aa": 1,
+      "gene": "IN",
+      "last_aa": 288
+     }
+    ],
+    "naseq": "TTTTTAGATGGAATAGATAAGGCCCAAGATGAACATGAGAAATATCACAGTAATTGGAGAGCAATGGCCAGTGATTTTAACCTGCCACCTGTAGTAGCTAAAGAAATAGTAGCCAGCTGTGATAAATGTCAGCTAAAAGGAGAAGCCATGCATGGACAAGTGGACTGTAGTCCAGGCATATGGCAACTAGATTGTACACATTTAGAAGGAAAAGTTATCCTCGTAGCAGTTCATGTGGCGAGTGGTTATATAGAAGCAGAAGTTATTCCAGCCGAAACAGGGCAGGAAACAGCGTATTTTCTTTTAAAATTAGCAGGAAGATGGCCAGTAAAAACAATACATACTGACAATGGCAGCAATTTCACCGGTGCTACGGTTAGGGCCGCCTGTTGGTGGGCGGGAATCAAGCAGGAATTTGGGATTCCCTACAATCCCCAAAGTCAAGGAGTAGTAGAATCTATGCACAAAGAATTAAAGAAAATTATAGGACAGGTAAGAGATCAGGCTGAACATCTTAAGACAGCAGTTCAAATGGCAGTATTCATCCACAATTTTAAAAGAAAAGGGGGGATTGGGGGGTACAGTGCAGGGGAAAGAATAGTTGACATAATAGCAACAGACATACAAACTAAAGAATTACAAAAACAAATTACAAAAATTCAAAATTTTCGCGTCTATTACAGGGACAGCAGAAATCCACTCTGGAAAGGACCCGCAAAGCTCCTCTGGAAAGGTGAAGGGGCCGTAGTTATACAAGATAATAGTGACATAAAAGTAGTGCCAAGAAGAAAAGCAAAGATCATTAGGGATTATGGAAAACAGATGGCAGGAGATGATTGTGTGGCAAGTAGACAGGATGAGGAT",
+    "neighboring_sequences": [
+     {
+      "count": 0,
+      "gene": "IN"
+     }
+    ],
+    "subtype": "B"
+   },
+   "similar_sequences": [],
+   "source": "VQA",
+   "test_code": "AVIN",
+   "validation_results": [],
+   "vnum": "VQ-2"
+  },
+  "download": "attachment;filename=\"PROFICIENCY_VQA_Panel 1_VQ-2_AVIN_20260303T1830.json\";filename*=utf-8''PROFICIENCY_VQA_Panel%201_VQ-2_AVIN_20260303T1830.json",
+  "headers": [
+   "application/json",
+   "inline;filename=\"PROFICIENCY_VQA_Panel 1_VQ-2_AVIN_20260303T1830.json\";filename*=utf-8''PROFICIENCY_VQA_Panel%201_VQ-2_AVIN_20260303T1830.json"
+  ]
+ },
+ "pdf": {
+  "content": [
+   "HIV-1 Integrase Genotype Antiretroviral Resistance Test Stanford Health Care Tel #: (650)498-5580 Stanford Virology Laboratory HIVDB version 10.2 (last updated 04/26/2026) 3375 Hillview Avenue, Palo Alto, CA 94304 Fax #: (650)723-6918 Benjamin Pinsky, M.D., Ph.D. - Clinical Virology Director Christina S. Kong, M.D. - Medical Director Report generated at 03/03/2026 10:30 Name: Received on: File name: Panel 1 11/01/2025 prof.fasta Source: Accession #: VQA VQ-2 Sequence includes: IN codons 1 - 288 No previous test result was found for this patient. Subtype: B Sequence Quality Assessment There are no known sequence quality issues. Drug Resistance Interpretation: IN INSTI Major Resistance Mutations: N155H INSTI Accessory Resistance Mutations: D232N Other Mutations: E10D, I72V, S123G, T124A, K127R Integrase Strand Transfer Inhibitor bictegravir (BIC) cabotegravir (CAB) dolutegravir (DTG) elvitegravir (EVG) raltegravir (RAL) IN Comments Potential Low-Level Resistance Low-Level Resistance Potential Low-Level Resistance High-Level Resistance High-Level Resistance l l N155H is a common nonpolymorphic INSTI-resistance mutations. It has been reported in a high proportion of persons developing VF and HIVDR while receiving RAL, EVG, DTG, and CAB. Few data are available for BIC. Alone, it reduces RAL and EVG susceptibility >10-fold while reducing DTG, BIC, and CAB by about 1.5-fold. D232N is a common nonpolymorphic accessory mutation selected in persons receiving RAL and EVG. Alone, it has little effect on INSTI susceptibility. IN Mutation Scores INSTI BIC CAB DTG EVG RAL N155H D232N Total 10 0 10 25 0 25 10 0 10 60 10 70 60 10 70 Page 1 of 2 for proficiency sample VQA: Panel 1 on 11/01/2025",
+   "Previous IN mutations None The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 integrase. Mutations are defined as differences from the wildtype consensus B reference sequence. The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance. The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines). A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/. Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304. This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory. It has not been cleared or approved by the U.S. Food and Drug Administration. Such approval is not required for tests validated by the performing laboratory. Page 2 of 2 for proficiency sample VQA: Panel 1 on 11/01/2025"
+  ],
+  "download": "attachment;filename=\"PROFICIENCY_VQA_Panel 1_VQ-2_AVIN_20260303T1830.pdf\";filename*=utf-8''PROFICIENCY_VQA_Panel%201_VQ-2_AVIN_20260303T1830.pdf",
+  "headers": [
+   "application/pdf",
+   "inline;filename=\"PROFICIENCY_VQA_Panel 1_VQ-2_AVIN_20260303T1830.pdf\";filename*=utf-8''PROFICIENCY_VQA_Panel%201_VQ-2_AVIN_20260303T1830.pdf"
+  ]
+ }
+}

@@ -37,15 +37,15 @@ class DeleteReport(graphene.ClientIDMutation):
     @staticmethod
     @login_required
     def mutate_and_get_payload(root, info, **input_):
-        rtype = input_['type']
+        rtype = input_['type'].value
         uid = get_numeric_id(input_['uid'])
         ids = input_['report_ids']
         if rtype == 'patient_sample':
-            sample = models.PatientSample.query.get(uid)
+            sample = db.session.get(models.PatientSample, uid)
         elif rtype == 'proficiency_sample':
-            sample = models.ProficiencySample.query.get(uid)
+            sample = db.session.get(models.ProficiencySample, uid)
         else:
-            sample = models.PositiveControl.query.get(uid)
+            sample = db.session.get(models.PositiveControl, uid)
         model = models.Report
         reports = model.query.filter(model.id.in_(ids))
         deleted = []

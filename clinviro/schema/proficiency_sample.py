@@ -17,10 +17,10 @@
 import graphene
 from graphene import relay
 from graphene.types.datetime import DateTime
-from graphene_sqlalchemy import SQLAlchemyObjectType, SQLAlchemyConnectionField
 from flask import current_app as app
 
 from .report import Report
+from .fields import ConnectionField, RecordType
 from .utils import (prefixed_with,
                     get_numeric_id,
                     query_column_between)
@@ -29,7 +29,7 @@ db = app.db
 models = app.models
 
 
-class ProficiencySample(SQLAlchemyObjectType):
+class ProficiencySample(RecordType):
 
     latest_reports = graphene.List(
         Report, required=False, description='Latest reports (if existing)')
@@ -41,11 +41,11 @@ class ProficiencySample(SQLAlchemyObjectType):
         interfaces = (relay.Node, )
 
 
-class ProficiencySamplesField(SQLAlchemyConnectionField):
+class ProficiencySamplesField(ConnectionField):
 
     def __init__(self):
-        super(ProficiencySamplesField, self).__init__(
-            ProficiencySample,
+        super().__init__(
+            ProficiencySample.connection,
             ids=graphene.List(graphene.ID),
             source=graphene.String(),
             vnum_prefix=graphene.String(),

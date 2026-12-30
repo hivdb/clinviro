@@ -17,9 +17,9 @@
 import graphene
 from graphene import relay
 from graphene.types.datetime import DateTime
-from graphene_sqlalchemy import SQLAlchemyObjectType, SQLAlchemyConnectionField
 from flask import current_app as app
 
+from .fields import ConnectionField, RecordType
 from .utils import (get_numeric_id,
                     prefixed_with,
                     split_person_name,
@@ -30,7 +30,7 @@ db = app.db
 models = app.models
 
 
-class PatientVisit(SQLAlchemyObjectType):
+class PatientVisit(RecordType):
     samples_count = graphene.Int(
         description='number of samples collected in this visit',
         required=True)
@@ -76,11 +76,11 @@ patient_visits_order_by_map = [
 ]
 
 
-class PatientVisitsField(SQLAlchemyConnectionField):
+class PatientVisitsField(ConnectionField):
 
     def __init__(self):
-        super(PatientVisitsField, self).__init__(
-            PatientVisit,
+        super().__init__(
+            PatientVisit.connection,
             ids=graphene.List(graphene.ID),
             sample_ids=graphene.List(graphene.ID),
             ptnums=graphene.List(graphene.ID),
@@ -101,7 +101,7 @@ class PatientVisitsField(SQLAlchemyConnectionField):
     @classmethod
     def get_query(cls, model, info, **args):
         query = PatientVisit.get_query(info)
-        query = query.options(db.joinedload('patient'))
+        query = query.options(db.joinedload(model.patient))
         if 'ids' in args:
             ids = map(get_numeric_id, args['ids'])
             if ids:
@@ -177,7 +177,8 @@ class PatientVisitsField(SQLAlchemyConnectionField):
 
         if 'order_by' in args:
             query = query.order_by(
-                *[patient_visits_order_by_map[i] for i in args['order_by']])
+                *[patient_visits_order_by_map[i.value]
+                  for i in args['order_by']])
         else:
             query = query.order_by(models.PatientVisit.id)
         return query

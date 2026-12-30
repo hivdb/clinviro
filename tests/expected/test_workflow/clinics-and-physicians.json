@@ -1,0 +1,66 @@
+[
+ [
+  {
+   "clientMutationId": "6",
+   "clinic": {
+    "aliases": {
+     "edges": []
+    },
+    "canonical": null,
+    "id": "Q2xpbmljOjE=",
+    "isActive": true,
+    "name": "Sample Clinic"
+   }
+  },
+  {
+   "clientMutationId": "7",
+   "clinic": {
+    "aliases": {
+     "edges": []
+    },
+    "canonical": null,
+    "id": "Q2xpbmljOjI=",
+    "isActive": true,
+    "name": "M\u00fcller Sons Clinic"
+   }
+  },
+  {
+   "clientMutationId": "8",
+   "clinic": {
+    "aliases": {
+     "edges": []
+    },
+    "canonical": null,
+    "id": "Q2xpbmljOjM=",
+    "isActive": true,
+    "name": "another clinic"
+   }
+  }
+ ],
+ [
+  {
+   "clientMutationId": "9",
+   "physician": {
+    "firstname": "Eve",
+    "id": "UGh5c2ljaWFuOjE=",
+    "lastname": "Example"
+   }
+  },
+  {
+   "clientMutationId": "10",
+   "physician": {
+    "firstname": "Zo\u00eb",
+    "id": "UGh5c2ljaWFuOjI=",
+    "lastname": "O'Test"
+   }
+  },
+  {
+   "clientMutationId": "11",
+   "physician": {
+    "firstname": "",
+    "id": "UGh5c2ljaWFuOjM=",
+    "lastname": "Mononym"
+   }
+  }
+ ]
+]

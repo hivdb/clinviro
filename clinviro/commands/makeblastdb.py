@@ -21,7 +21,5 @@ from flask import current_app as app
 @app.cli.command()
 def makeblastdb():
     blastdb = app.models.blastdb
-    stdout, _ = blastdb.makeblastdb_main()
-    click.echo(stdout)
-    stdout, _ = blastdb.makeblastdb_incr()
-    click.echo(stdout)
+    click.echo(blastdb.makeblastdb_main())
+    click.echo(blastdb.makeblastdb_incr())

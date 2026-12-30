@@ -49,7 +49,8 @@ class UpdatePatientSample(graphene.ClientIDMutation):
     @staticmethod
     @login_required
     def mutate_and_get_payload(root, info, **input_):
-        sample = models.PatientSample.query.get(get_numeric_id(input_['id']))
+        sample = db.session.get(
+            models.PatientSample, get_numeric_id(input_['id']))
         visit = sample.visit
         payload = {
             'ptnum': visit.ptnum,

@@ -6,55 +6,26 @@ RUN yarn install
 COPY clinviro-frontend /app
 RUN yarn build
 
-FROM python:3.9-bullseye AS pybuilder
-ENV LANG=C.UTF-8 DEBIAN_FRONTEND=noninteractive
-COPY requirements.txt /tmp/
-RUN apt-get update -q && \
-    apt-get install -qy \
-      postgresql-client-13 \
-      git build-essential tar \
-      libpq-dev xz-utils curl libffi-dev \
-      libfreetype6-dev libjpeg-dev libwebp-dev \
-      libpng-dev liblcms2-dev libopenjp2-7-dev zlib1g-dev \
-      libxml2-dev libxslt1-dev
-RUN pip3.9 wheel -r /tmp/requirements.txt
+FROM python:3.13-slim-trixie AS pybuilder
+ENV UV_PROJECT_ENVIRONMENT=/opt/venv UV_PYTHON_DOWNLOADS=never UV_LINK_MODE=copy
+RUN pip install --no-cache-dir uv==0.13.15
+WORKDIR /build
+COPY pyproject.toml uv.lock /build/
+RUN uv sync --frozen --no-dev --no-cache --compile-bytecode
 
-FROM python:3.9-slim-bullseye
-ENV LANG=C.UTF-8 DEBIAN_FRONTEND=noninteractive
-COPY requirements.txt /tmp/
-ARG BLASTVERSION=2.7.1
-ARG LEGOVERSION=1.0.1
+FROM python:3.13-slim-trixie
+ENV LANG=C.UTF-8 PYTHONUNBUFFERED=1 PATH=/opt/venv/bin:$PATH
 RUN apt-get update -q && \
-    apt-get install --no-install-recommends texlive -qy && \
-    apt-get install -qy \
-      postgresql-client-13 bash cron \
-      pandoc nginx-full lmodern netcat-traditional \
-      git tar curl
-RUN curl -s ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/${BLASTVERSION}/ncbi-blast-${BLASTVERSION}+-x64-linux.tar.gz -o /tmp/blast.tar.gz && \
-    cd /tmp; tar xvf blast.tar.gz && \
-    cp /tmp/ncbi-blast-${BLASTVERSION}+/bin/blastn /usr/local/bin && \
-    cp /tmp/ncbi-blast-${BLASTVERSION}+/bin/makeblastdb /usr/local/bin && \
-    rm -rf /tmp/blast.tar.gz /tmp/ncbi-blast-${BLASTVERSION}+ && \
-    curl -Ls https://github.com/xenolf/lego/releases/download/v${LEGOVERSION}/lego_v${LEGOVERSION}_linux_amd64.tar.gz -o /tmp/lego.tar.gz && \
-    cd /tmp; mkdir -p lego; tar xvf lego.tar.gz -C lego && \
-    cp /tmp/lego/lego /usr/local/bin/lego && \
-    rm -rf /tmp/lego.tar.gz /tmp/lego && \
-    mkdir -p /etc/lego && \
-    rm /etc/nginx/sites-enabled/*
-COPY --from=pybuilder /root/.cache /root/.cache
-RUN pip3.9 install -r /tmp/requirements.txt && \
-    rm -r /tmp/requirements.txt && \
-    rm -rf /root/.cache
-RUN echo "5 */1 * * * /app/crontab-blast.sh" > /tmp/_cron && \
-    echo "4 4 * * * /app/crontab-es.sh" >> /tmp/_cron && \
-    echo "3 3 * * 7 /app/crontab-lego.sh" >> /tmp/_cron && \
-    echo "0 0 * * * /app/crontab-logrotate.sh" >> /tmp/_cron && \
-    ln -s python3.9 /usr/bin/python && \
-    cat /tmp/_cron | crontab - && rm /tmp/_cron && \
-    mkdir -p /app/logs
+    DEBIAN_FRONTEND=noninteractive apt-get install -qy --no-install-recommends \
+      ca-certificates cron curl lego ncbi-blast+ netcat-traditional \
+      nginx pandoc postgresql-client && \
+    rm -rf /var/lib/apt/lists/* /etc/nginx/sites-enabled/* && \
+    mkdir -p /etc/lego
+COPY --from=pybuilder /opt/venv /opt/venv
 WORKDIR /app
 VOLUME /etc/lego
 COPY dockerfiles/* /app/
+RUN crontab /app/crontab && mkdir -p /app/logs
 COPY clinviro /app/clinviro
 COPY --from=builder /app/build /app/html
 ENV FLASK_APP=/app/clinviro/__init__.py \

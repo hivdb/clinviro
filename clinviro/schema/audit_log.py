@@ -16,25 +16,26 @@
 
 import graphene
 from graphene import relay
-from graphene_sqlalchemy import SQLAlchemyObjectType, SQLAlchemyConnectionField
 from flask import current_app as app
+
+from .fields import ConnectionField, RecordType
 
 db = app.db
 models = app.models
 
 
-class AuditLog(SQLAlchemyObjectType):
+class AuditLog(RecordType):
 
     class Meta:
         model = app.models.AuditLog
         interfaces = (relay.Node, )
 
 
-class AuditLogsField(SQLAlchemyConnectionField):
+class AuditLogsField(ConnectionField):
 
     def __init__(self):
-        super(AuditLogsField, self).__init__(
-            AuditLog,
+        super().__init__(
+            AuditLog.connection,
             user_id=graphene.ID(),
             operation_type=graphene.String(),
             target=graphene.String()
@@ -46,10 +47,10 @@ class AuditLogsField(SQLAlchemyConnectionField):
 
         if args.get('user_id'):
             query = (query
-                     .options(db.joinedload('user'))
+                     .options(db.joinedload(models.AuditLog.user))
                      .filter_by(user_id=args['user_id']))
         else:
-            query = query.options(db.selectinload('user'))
+            query = query.options(db.selectinload(models.AuditLog.user))
 
         if args.get('operation_type'):
             query.filter_by(operation_type=args['operation_type'])

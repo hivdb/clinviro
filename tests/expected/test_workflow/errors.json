@@ -1,0 +1,34 @@
+[
+ {
+  "data": null,
+  "errors": 1,
+  "status": 400
+ },
+ {
+  "data": null,
+  "errors": 1,
+  "status": 400
+ },
+ {
+  "data": null,
+  "errors": 1,
+  "status": 400
+ },
+ {
+  "data": null,
+  "errors": 1,
+  "status": 400
+ },
+ {
+  "data": null,
+  "errors": 1,
+  "status": 400
+ },
+ {
+  "data": {
+   "generateReport": null
+  },
+  "errors": 1,
+  "status": 200
+ }
+]

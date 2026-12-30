@@ -1,5 +1,14 @@
 ## 0.3.3-dev
 
+- Upgraded the backend to Python 3.13, Flask 3.1, SQLAlchemy 2.0, Graphene 3.4 and Debian 13. The GraphQL schema and the database are unchanged.
+- Replaced Pipenv by uv; the packages are listed in `pyproject.toml`.
+- Added regression and unit tests of the backend; they have to cover 90% of the code.
+- Added the command `flask hash-password`.
+- Fixed the repeated name in the algorithm version of reports, "HIVDB version HIVDB_10.2".
+- Fixed PDF reports failing when a name or note contained `&` or `<`.
+- Fixed errors of BLAST being ignored, which disabled the detection of similar sequences.
+- Fixed the scheduled jobs of the Docker image, which did not get the environment variables.
+- Improved finding the same person in similar sequences: typos in medical record numbers, swapped letters, accents, punctuation, letter case, middle names and swapped names no longer hide a match.
 - Changed proficiency sample edit form label "Source" to "First name/Source".
 - Display user email who generated the current report on QC report.
 - Display filename on QC report of proficiency sample.

@@ -70,7 +70,7 @@ class Patient(db.Model):
         return app.es.index(
             index='patient-index',
             id=self.ptnum,
-            body={
+            document={
                 'name': self.fullname
             }
         )
@@ -85,16 +85,14 @@ class Patient(db.Model):
             }
         es_patients = app.es.search(
             index='patient-index',
-            body={
-                'from': offset,
-                'size': limit,
-                'query': {
-                    'match': {
-                        'name': {
-                            'query': name,
-                            'fuzziness': 'AUTO',
-                            'operator': 'OR'
-                        }
+            from_=offset,
+            size=limit,
+            query={
+                'match': {
+                    'name': {
+                        'query': name,
+                        'fuzziness': 'AUTO',
+                        'operator': 'OR'
                     }
                 }
             }
