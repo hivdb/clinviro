@@ -15,20 +15,20 @@
   "log": [
    "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
    "[\"=03/22/197\",{\"inputs\":[\"03/22/197\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
-   "[\"Escape\",{\"inputs\":[\"03/22/197\"],\"focused\":true}]",
-   "[\"=3\",{\"inputs\":[\"03/22/1973\"],\"focused\":true}]",
-   "[\"Tab\",{\"inputs\":[\"03/22/1973\"],\"focused\":false,\"calendar\":\"January 2026\"}]"
+   "[\"Escape\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=3\",{\"inputs\":[\"3\"],\"focused\":true}]",
+   "[\"Tab\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"January 2026\"}]"
   ]
  },
  {
   "name": "move in the calendar",
   "log": [
    "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
-   "[\"ArrowDown\",{\"inputs\":[\"\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
-   "[\"ArrowRight\",{\"inputs\":[\"\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
-   "[\"ArrowDown\",{\"inputs\":[\"\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
-   "[\"Enter\",{\"inputs\":[\"01/16/1997\"],\"focused\":true}]",
-   "[\"leave\",{\"inputs\":[\"01/16/1997\"],\"focused\":false}]"
+   "[\"ArrowDown\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"January 1997\"}]",
+   "[\"ArrowRight\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"January 1997\"}]",
+   "[\"ArrowDown\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"January 1997\"}]",
+   "[\"Enter\",{\"inputs\":[\"01/09/1997\"],\"focused\":true}]",
+   "[\"leave\",{\"inputs\":[\"01/09/1997\"],\"focused\":false}]"
   ]
  },
  {
@@ -39,7 +39,7 @@
    "[\"clickMonths\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"January 1985\"}]",
    "[\"chooseMonth\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"July 1985\"}]",
    "[\"nextMonth\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"August 1985\"}]",
-   "[\"chooseDay\",{\"inputs\":[\"08/15/1985\"],\"focused\":false}]",
+   "[\"chooseDay\",{\"inputs\":[\"08/15/1985\"],\"focused\":true}]",
    "[\"leave\",{\"inputs\":[\"08/15/1985\"],\"focused\":false}]"
   ]
  },
@@ -50,8 +50,8 @@
    "[\"clickMonths\",{\"inputs\":[\"03/22/1973\"],\"focused\":false,\"calendar\":\"March 1973\"}]",
    "[\"chooseYear\",{\"inputs\":[\"03/22/1973\"],\"focused\":false,\"calendar\":\"March 1985\"}]",
    "[\"chooseMonth\",{\"inputs\":[\"03/22/1973\"],\"focused\":false,\"calendar\":\"July 1985\"}]",
-   "[\"chooseDay\",{\"inputs\":[\"07/15/1985\"],\"focused\":false}]",
-   "[\"leave\",{\"inputs\":[\"07/15/1985\"],\"focused\":false}]"
+   "[\"chooseDay\",{\"inputs\":[\"07/15/1985\"],\"focused\":true}]",
+   "[\"leave\",{\"text\":\"DOB:07/15/1985 (edit)\"}]"
   ]
  }
 ]

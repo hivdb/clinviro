@@ -43,7 +43,12 @@ npx playwright show-report   # every difference side by side
 `git log -p expected/` shows them all:
 
 - Dates are shown as MM/DD/YYYY however they were typed. Impossible dates and
-  dates out of range are cleared instead of staying in the field.
+  dates out of range are cleared instead of staying in the field, and so is a
+  half typed date when the escape key closes the calendar.
+- The first arrow key goes from the input of a date to the calendar, and only
+  the next ones to other days.
+- A saved date turns into text again after a day was selected and the user went
+  on. It used to stay an input.
 - Uploading a sequence in the dialog no longer marks the empty fields of the
   form behind it as errors.
 - A birthday that was missing can be corrected until the sample is saved.
