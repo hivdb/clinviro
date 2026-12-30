@@ -58,6 +58,15 @@ def app():
     yield app
 
 
+def empty_tables(app):
+    """Remove all records and let the ids start from 1 again"""
+    db = app.db
+    names = ', '.join(t.name for t in db.metadata.sorted_tables)
+    with db.engine.begin() as conn:
+        conn.execute(db.text(
+            'TRUNCATE {} RESTART IDENTITY CASCADE'.format(names)))
+
+
 @pytest.fixture
 def cli(app):
     def run(*args):

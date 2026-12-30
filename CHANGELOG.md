@@ -2,7 +2,7 @@
 
 - Upgraded the backend to Python 3.13, Flask 3.1, SQLAlchemy 2.0, Graphene 3.4 and Debian 13. The GraphQL schema and the database are unchanged.
 - Replaced Pipenv by uv; the packages are listed in `pyproject.toml`.
-- Added regression tests of the backend.
+- Added regression and unit tests of the backend; they have to cover 90% of the code.
 - Added the command `flask hash-password`.
 - Fixed the repeated name in the algorithm version of reports, "HIVDB version HIVDB_10.2".
 - Fixed PDF reports failing when a name or note contained `&` or `<`.

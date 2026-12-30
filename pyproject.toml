@@ -44,6 +44,7 @@ dependencies = [
 dev = [
     "freezegun",
     "pytest",
+    "pytest-cov",
 ]
 
 [tool.uv]
@@ -59,3 +60,13 @@ testpaths = ["tests"]
 markers = [
     "at(when): the time at which a workflow test runs",
 ]
+
+[tool.coverage.run]
+source = ["clinviro"]
+branch = true
+
+[tool.coverage.report]
+# checked by `make test`
+fail_under = 90
+show_missing = true
+skip_covered = true

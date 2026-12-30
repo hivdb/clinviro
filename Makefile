@@ -88,6 +88,6 @@ test-services:
 	@docker compose -f tests/docker-compose.yml up -d --wait
 
 test: test-services
-	@uv run pytest
+	@uv run pytest --cov
 
 .PHONY: force-build build test test-services console devdb psql-devdb dumpdb psql-devdb-migrate dumpdb-without-patients blastdb shell run _run init_devdb

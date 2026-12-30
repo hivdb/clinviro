@@ -12,6 +12,7 @@ import pytest
 import sqlalchemy as sa
 from freezegun import freeze_time
 
+from .conftest import empty_tables
 from .operations import QUERIES, mutation
 
 EMAIL = 'tester@example.com'
@@ -60,6 +61,8 @@ class Api:
 
 @pytest.fixture(scope='module')
 def api(app, browser):
+    with app.app_context():
+        empty_tables(app)
     return Api(app, browser)
 
 
@@ -380,7 +383,14 @@ def test_generate_and_delete_reports(app, api, expect):
 
 
 @at('2026-03-04 18:00:00')
-def test_queries(api, cli, sequences, expect):
+def test_queries(app, api, cli, sequences, expect):
+    with app.app_context():
+        # the clock of the tests stands still, but the order of the logs
+        # has to be certain
+        app.db.session.execute(sa.text(
+            'UPDATE tbl_audit_logs '
+            "SET created_at = created_at - id * interval '1 millisecond'"))
+        app.db.session.commit()
     api.login()
     cli('makeblastdb')
     calls = [

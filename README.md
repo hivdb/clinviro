@@ -370,4 +370,6 @@ The tests need Docker, [uv](https://docs.astral.sh/uv/), Pandoc and BLAST+. They
 make test
 ```
 
+`make test` also fails when less than 90% of the code is covered. `uv run pytest tests/unit` runs only the unit tests.
+
 The recorded answers are in `tests/expected`. After an intended change, rewrite them with `UPDATE_EXPECTED=1 make test` and review the difference.
