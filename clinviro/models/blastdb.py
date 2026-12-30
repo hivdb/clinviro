@@ -28,7 +28,7 @@ from subprocess import run, PIPE
 
 from flask import current_app as app
 
-from .common import edit_distance
+from .common import is_mrid_similar, is_name_similar
 from .sierra import align_sequences
 
 from . import (Sequence,
@@ -91,20 +91,14 @@ class BlastResult(namedtuple('BlastResultBase',
         if patient == another_patient:
             # same patient
             return True
-        if edit_distance(patient.fullname, another_patient.fullname) < 2:
-            # only two characters difference
+        if is_name_similar(
+                (patient.lastname, patient.firstname),
+                (another_patient.lastname, another_patient.firstname)):
             return True
-        mrids = {m.mrid for m in patient.medical_records}
-        another_mrids = {m.mrid for m in another_patient.medical_records}
-        if mrids & another_mrids:
-            # same MRN
-            return True
-        for mrid_a in mrids:
-            for mrid_b in another_mrids:
-                if edit_distance(mrid_a, mrid_b) < 1:
-                    # only one character difference in MRN
-                    return True
-        return False
+        return any(
+            is_mrid_similar(a.mrid, b.mrid)
+            for a in patient.medical_records
+            for b in another_patient.medical_records)
 
     def get_aligned_seqs(self, gene):
         return getattr(self, '_aligned_seqs', {}).get(gene, ('', ''))

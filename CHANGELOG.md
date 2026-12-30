@@ -8,6 +8,7 @@
 - Fixed PDF reports failing when a name or note contained `&` or `<`.
 - Fixed errors of BLAST being ignored, which disabled the detection of similar sequences.
 - Fixed the scheduled jobs of the Docker image, which did not get the environment variables.
+- Improved finding the same person in similar sequences: typos in medical record numbers, swapped letters, accents, punctuation, letter case, middle names and swapped names no longer hide a match.
 - Changed proficiency sample edit form label "Source" to "First name/Source".
 - Display user email who generated the current report on QC report.
 - Display filename on QC report of proficiency sample.

@@ -31,6 +31,54 @@ def test_similar_patients(make, hit):
     assert not hit(None, 1).is_patient_similar_to(ann)
 
 
+@pytest.mark.parametrize('name_a,name_b,expected', [
+    (('Alpha', 'Ann'), ('ALPHA', 'ann '), True),
+    (('Alpha', 'Ann'), ('Alphb', 'Ann'), True),
+    (('Alpha', 'Ann'), ('Aplha', 'Ann'), True),
+    (('Alpha', 'Ann'), ('Ann', 'Alpha'), True),
+    (('Garc\u00eda', 'Jos\u00e9'), ('Garcia', 'Jose'), True),
+    (("O'Neil", 'Pat'), ('O\u2019Neil', 'Pat'), True),
+    (('De La Cruz', 'Eva'), ('Delacruz', 'Eva'), True),
+    (('Smith-Jones', 'Eva'), ('Smith Jones', 'Eva'), True),
+    (('Johnson', 'Ann'), ('Johnston', 'Anne'), True),
+    (('Beta', 'Maria'), ('Beta', 'Maria Elena'), True),
+    # two typos in a short name
+    (('Lee', 'Ann'), ('Lea', 'Ana'), False),
+    (('Beta', 'Maria'), ('Beta', 'Robert'), False),
+    (('Beta', 'Maria'), ('Gamma', 'Maria'), False),
+    (('Beta', ''), ('Beta', 'Maria'), False),
+    (('Beta', ''), ('Beta', ''), True)])
+def test_similar_names(context, name_a, name_b, expected):
+    from clinviro.models.common import is_name_similar
+    assert is_name_similar(name_a, name_b) is expected
+    assert is_name_similar(name_b, name_a) is expected
+
+
+@pytest.mark.parametrize('mrid_a,mrid_b,expected', [
+    ('1234567', '1234567', True),
+    ('1234567', '1234568', True),
+    ('1234567', '1234657', True),
+    ('1234567', '123456', True),
+    ('123-45-67', '1234567', True),
+    ('0012345', '12345', True),
+    ('m1234', 'M1234', True),
+    ('1234567', '1234589', False),
+    # neighbours, not typos
+    ('M-1', 'M-2', False),
+    ('-', '-', True),
+    ('-', '0', False)])
+def test_similar_record_numbers(context, mrid_a, mrid_b, expected):
+    from clinviro.models.common import is_mrid_similar
+    assert is_mrid_similar(mrid_a, mrid_b) is expected
+    assert is_mrid_similar(mrid_b, mrid_a) is expected
+
+
+def test_similar_record_number_of_a_patient(make, hit):
+    ann = make.patient('Alpha', 'Ann', mrids=['1234567'])
+    bob = make.patient('Beta', 'Bob', mrids=['7654321', '1234568'])
+    assert hit(make.sample(make.visit(ann)).id).is_patient_similar_to(bob)
+
+
 def test_blast_result_records(make, hit):
     sample = make.sample(make.visit(make.patient()))
     entered = datetime(2024, 1, 1, tzinfo=timezone.utc)

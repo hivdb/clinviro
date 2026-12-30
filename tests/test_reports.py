@@ -64,6 +64,7 @@ def test_edit_distance(app):
     assert edit_distance('Alpha', 'Alph') == 1
     assert edit_distance('kitten', 'sitting') == 3
     assert edit_distance('', 'abc') == 3
+    assert edit_distance('1243', '1234') == 1
 
 
 def test_docx_table_layout(app):
