@@ -90,6 +90,24 @@ test.describe('with edits enabled', () => {
     await journal.observe('reset');
   });
 
+  test('an invalid date does not submit the previous one', async (
+    {page, journal}
+  ) => {
+    await page.goto('/patients/patient-101');
+    await edit(page, 'DOB:');
+    await fillDate(page, 'DOB:', '02/30/1973');
+    await journal.observe('invalid date');
+    await edit(page, 'Fullname:');
+    await fillParts(page, 'Fullname:', 'Testkirk,Jim');
+    await page.locator('h1').click();
+    await page.getByRole('button', {name: 'Apply'}).click();
+    await journal.observe('not submitted');
+    await fillDate(page, 'DOB:', '02/20/1973');
+    await page.getByRole('button', {name: 'Apply'}).click();
+    await expect(page.getByRole('button', {name: 'Apply'})).toHaveCount(0);
+    await journal.observe('corrected');
+  });
+
   test('merge and submit a patient', async ({page, journal}) => {
     await page.goto('/patients/patient-101');
     const mrns = group(page, 'MRNs:');

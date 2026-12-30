@@ -286,7 +286,7 @@
    "This field is required.",
    "DOB:",
    "Error:",
-   "This field is required.",
+   "This date is not valid or out of range.",
    "Collected on:",
    "Error:",
    "This field is required.",
@@ -323,8 +323,7 @@
    ],
    [
     "birthday",
-    "",
-    "(MM/DD/YYYY)"
+    "02/30/1990"
    ],
    [
     "collected_at",
@@ -420,7 +419,7 @@
    "This field is required.",
    "DOB:",
    "Error:",
-   "This field is required.",
+   "This date is not valid or out of range.",
    "Collected on:",
    "Error:",
    "This field is required.",
@@ -457,8 +456,7 @@
    ],
    [
     "birthday",
-    "",
-    "(MM/DD/YYYY)"
+    "02/20/2030"
    ],
    [
     "collected_at",

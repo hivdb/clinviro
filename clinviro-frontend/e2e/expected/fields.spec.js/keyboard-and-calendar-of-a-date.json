@@ -15,9 +15,9 @@
   "log": [
    "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
    "[\"=03/22/197\",{\"inputs\":[\"03/22/197\"],\"focused\":true,\"calendar\":\"January 1997\"}]",
-   "[\"Escape\",{\"inputs\":[\"\"],\"focused\":true}]",
-   "[\"=3\",{\"inputs\":[\"3\"],\"focused\":true}]",
-   "[\"Tab\",{\"inputs\":[\"\"],\"focused\":false,\"calendar\":\"January 2026\"}]"
+   "[\"Escape\",{\"inputs\":[\"03/22/197\"],\"focused\":true}]",
+   "[\"=3\",{\"inputs\":[\"03/22/1973\"],\"focused\":true}]",
+   "[\"Tab\",{\"inputs\":[\"03/22/1973\"],\"focused\":false,\"calendar\":\"January 2026\"}]"
   ]
  },
  {
