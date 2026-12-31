@@ -2,7 +2,6 @@ FROM node:22 AS builder
 ENV LANG=C.UTF-8 DEBIAN_FRONTEND=noninteractive
 WORKDIR /app
 COPY clinviro-frontend/package.json clinviro-frontend/package-lock.json /app/
-COPY clinviro-frontend/vendor /app/vendor
 RUN npm ci
 COPY clinviro-frontend /app
 RUN npm run build
