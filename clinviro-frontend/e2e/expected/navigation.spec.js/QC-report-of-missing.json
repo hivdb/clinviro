@@ -1,0 +1,40 @@
+[
+ {
+  "step": "report",
+  "url": "/quality-control-report?data_url=/depot/nothing.json",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Can not load quality control report from the given URL ."
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "given URL",
+    "/depot/nothing.json"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ }
+]

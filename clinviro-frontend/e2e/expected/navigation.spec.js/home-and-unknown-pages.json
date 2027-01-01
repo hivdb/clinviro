@@ -1,0 +1,355 @@
+[
+ {
+  "step": "home",
+  "url": "/",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Patients Input new patient sample, get report and/or enter into database List/search patients List patient reports by dates Proficiency Samples Input new proficiency sample and get report List/search proficiency samples Positive Control Sequences Input new positive control sequence and get report List/search positive control sequences"
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Input new patient sample, get report and/or enter into database",
+    "/patients/new-sample"
+   ],
+   [
+    "List/search patients",
+    "/patients"
+   ],
+   [
+    "List patient reports by dates",
+    "/patients/daily-reports"
+   ],
+   [
+    "Input new proficiency sample and get report",
+    "/proficiency-samples/new"
+   ],
+   [
+    "List/search proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Input new positive control sequence and get report",
+    "/positive-controls/new"
+   ],
+   [
+    "List/search positive control sequences",
+    "/positive-controls"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "patients",
+  "url": "/patients",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Patient list Patient name:",
+   "Medical record number:",
+   "Add new patient sample # Patient Lastname Firstname Birthday Medical records Created at Patient visits Options 101 Testkirk James T 03/22/1973 10000001 20000002 30000003 02/03/2025 10:30 2 times:",
+   "Select a visit to open 02/01/2025 01/10/2026 View 102 Testuhura Nyota UNKNOWN 40000004 06/01/2024 00:00 1 time:",
+   "Select a visit to open 05/06/2010 View 103 Testsulu Hikaru 12/31/1980 50000005 12/31/2025 15:59 0 time:",
+   "Select a visit to open View"
+  ],
+  "fields": [
+   [
+    "name_fuzzymatch",
+    ""
+   ],
+   [
+    "mrid",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ],
+   [
+    "patientVisitId",
+    ""
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Add new patient sample",
+    "/patients/new-sample"
+   ],
+   [
+    "View",
+    "/patients/patient-101"
+   ],
+   [
+    "View",
+    "/patients/patient-102"
+   ],
+   [
+    "View",
+    "/patients/patient-103"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":50})"
+  ]
+ },
+ {
+  "step": "back",
+  "url": "/",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Patients Input new patient sample, get report and/or enter into database List/search patients List patient reports by dates Proficiency Samples Input new proficiency sample and get report List/search proficiency samples Positive Control Sequences Input new positive control sequence and get report List/search positive control sequences"
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Input new patient sample, get report and/or enter into database",
+    "/patients/new-sample"
+   ],
+   [
+    "List/search patients",
+    "/patients"
+   ],
+   [
+    "List patient reports by dates",
+    "/patients/daily-reports"
+   ],
+   [
+    "Input new proficiency sample and get report",
+    "/proficiency-samples/new"
+   ],
+   [
+    "List/search proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Input new positive control sequence and get report",
+    "/positive-controls/new"
+   ],
+   [
+    "List/search positive control sequences",
+    "/positive-controls"
+   ]
+  ]
+ },
+ {
+  "step": "new sample",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Fullname:",
+   ", MRN:",
+   "Select...",
+   "DOB:",
+   "Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician:",
+   "Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"first\":5000})",
+   "physicians({\"first\":5000})"
+  ]
+ },
+ {
+  "step": "not found",
+  "url": "/patients/nothing/here",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings HTTP 404:",
+   "The page you are looking for is not found."
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ }
+]

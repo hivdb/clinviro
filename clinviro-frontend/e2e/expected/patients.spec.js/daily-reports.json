@@ -1,0 +1,988 @@
+[
+ {
+  "step": "last week",
+  "url": "/patients/daily-reports",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testuhura, Nyota - 40000004 10X-126VI0004 05/06/2010 05/07/2010 01/14/2026 PR Testkirk, James T 03/22/1973 20000002 26X-010VI0002 26X-010VI0003 01/10/2026 01/11/2026 01/12/2026 01/12/2026 01/13/2026 AVRT AVIN"
+  ],
+  "fields": [
+   [
+    "start",
+    "01/08/2026"
+   ],
+   [
+    "end",
+    "01/16/2026"
+   ],
+   [
+    "remove_approved",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testuhura, Nyota",
+    "/patients/patient-102"
+   ],
+   [
+    "PR",
+    "/patients/patient-102/visits/503/sample-904"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-102/visits/503/sample-904/reports",
+    "_blank"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/502/sample-902"
+   ],
+   [
+    "AVIN",
+    "/patients/patient-101/visits/502/sample-903"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-902b.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-902/reports",
+    "_blank"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-903.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-903.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-903.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-903/reports",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "patientVisits({\"enteredAtEnd\":\"2026-01-16T08:00:00.000Z\",\"enteredAtStart\":\"2026-01-08T08:00:00.000Z\",\"first\":100,\"orderBy\":[\"id_desc\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "link of a selected sample",
+  "url": "/patients/daily-reports",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link for selected samples Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testuhura, Nyota - 40000004 10X-126VI0004 05/06/2010 05/07/2010 01/14/2026 PR Testkirk, James T 03/22/1973 20000002 26X-010VI0002 26X-010VI0003 01/10/2026 01/11/2026 01/12/2026 01/12/2026 01/13/2026 AVRT AVIN"
+  ],
+  "fields": [
+   [
+    "start",
+    "01/08/2026"
+   ],
+   [
+    "end",
+    "01/16/2026"
+   ],
+   [
+    "remove_approved",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    true
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link for selected samples"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testuhura, Nyota",
+    "/patients/patient-102"
+   ],
+   [
+    "PR",
+    "/patients/patient-102/visits/503/sample-904"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-102/visits/503/sample-904/reports",
+    "_blank"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/502/sample-902"
+   ],
+   [
+    "AVIN",
+    "/patients/patient-101/visits/502/sample-903"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-902b.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-902/reports",
+    "_blank"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-903.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-903.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-903.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-903/reports",
+    "_blank"
+   ]
+  ],
+  "dialogs": [
+   [
+    "alert",
+    "The permanent link is copied to the clipboard:\nhttp://clinviro.test/patients/daily-reports?sample_ids=903"
+   ]
+  ]
+ },
+ {
+  "step": "without approved ones",
+  "url": "/patients/daily-reports?start=01-08-2026&end=01-16-2026&remove_approved=true",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link for selected samples Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 20000002 26X-010VI0003 01/10/2026 01/12/2026 01/13/2026 AVIN"
+  ],
+  "fields": [
+   [
+    "start",
+    "01/08/2026"
+   ],
+   [
+    "end",
+    "01/16/2026"
+   ],
+   [
+    "remove_approved",
+    true
+   ],
+   [
+    "sample_ids",
+    true
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link for selected samples"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVIN",
+    "/patients/patient-101/visits/502/sample-903"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-903.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-903.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-903.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-903/reports",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "patientVisits({\"enteredAtEnd\":\"2026-01-16T08:00:00.000Z\",\"enteredAtStart\":\"2026-01-08T08:00:00.000Z\",\"first\":100,\"orderBy\":[\"id_desc\"]})"
+  ]
+ },
+ {
+  "step": "from another date",
+  "url": "/patients/daily-reports?start=02-01-2025&end=01-16-2026",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 3 patient visits were retrieved.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testuhura, Nyota - 40000004 10X-126VI0004 05/06/2010 05/07/2010 01/14/2026 PR Testkirk, James T 03/22/1973 20000002 26X-010VI0002 26X-010VI0003 01/10/2026 01/11/2026 01/12/2026 01/12/2026 01/13/2026 AVRT AVIN Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+  ],
+  "fields": [
+   [
+    "start",
+    "02/01/2025"
+   ],
+   [
+    "end",
+    "01/16/2026"
+   ],
+   [
+    "remove_approved",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testuhura, Nyota",
+    "/patients/patient-102"
+   ],
+   [
+    "PR",
+    "/patients/patient-102/visits/503/sample-904"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-102/visits/503/sample-904/reports",
+    "_blank"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/502/sample-902"
+   ],
+   [
+    "AVIN",
+    "/patients/patient-101/visits/502/sample-903"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-902b.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-902b.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-902b.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-902/reports",
+    "_blank"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-903.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-903.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-903.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-903/reports",
+    "_blank"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/501/sample-901"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-901.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-901.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-901.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/501/sample-901/reports",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "patientVisits({\"enteredAtEnd\":\"2026-01-16T08:00:00.000Z\",\"enteredAtStart\":\"2025-02-01T08:00:00.000Z\",\"first\":100,\"orderBy\":[\"id_desc\"]})",
+   "patientVisits({\"enteredAtEnd\":\"2026-01-16T08:00:00.000Z\",\"enteredAtStart\":\"2026-01-08T08:00:00.000Z\",\"first\":100,\"orderBy\":[\"id_desc\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "until another date",
+  "url": "/patients/daily-reports?start=02-01-2025&end=03-01-2025",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+  ],
+  "fields": [
+   [
+    "start",
+    "02/01/2025"
+   ],
+   [
+    "end",
+    "03/01/2025"
+   ],
+   [
+    "remove_approved",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/501/sample-901"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-901.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-901.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-901.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/501/sample-901/reports",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "patientVisits({\"enteredAtEnd\":\"2025-03-01T08:00:00.000Z\",\"enteredAtStart\":\"2025-02-01T08:00:00.000Z\",\"first\":100,\"orderBy\":[\"id_desc\"]})"
+  ]
+ },
+ {
+  "step": "link of the dates",
+  "url": "/patients/daily-reports?start=02-01-2025&end=03-01-2025",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list There is only one patient visit in this time range.",
+   "Entered date start:",
+   "End:",
+   "Hide approved reports Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+  ],
+  "fields": [
+   [
+    "start",
+    "02/01/2025"
+   ],
+   [
+    "end",
+    "03/01/2025"
+   ],
+   [
+    "remove_approved",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/501/sample-901"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-901.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-901.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-901.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/501/sample-901/reports",
+    "_blank"
+   ]
+  ],
+  "dialogs": [
+   [
+    "alert",
+    "The permanent link is copied to the clipboard:\nhttp://clinviro.test/patients/daily-reports?start=02-01-2025&end=03-01-2025&remove_approved=false&first=100"
+   ]
+  ]
+ },
+ {
+  "step": "chosen samples",
+  "url": "/patients/daily-reports?sample_ids=901,903",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
+   "Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 20000002 26X-010VI0003 01/10/2026 01/12/2026 01/13/2026 AVIN Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+  ],
+  "fields": [
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVIN",
+    "/patients/patient-101/visits/502/sample-903"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-903.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-903.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-903.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-903/reports",
+    "_blank"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/501/sample-901"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-901.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-901.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-901.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/501/sample-901/reports",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "patientVisits({\"first\":10,\"orderBy\":[\"id_desc\"],\"sampleIds\":[\"901\",\"903\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "link of the chosen samples",
+  "url": "/patients/daily-reports?sample_ids=901,903",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients Daily reports Patient report list All 2 patient visits were retrieved.",
+   "Permanent link Patient DOB MRN # Accession Collected on Received on Entered on Sample Report Testkirk, James T 03/22/1973 20000002 26X-010VI0003 01/10/2026 01/12/2026 01/13/2026 AVIN Testkirk, James T 03/22/1973 10000001 25X-032VI0001 02/01/2025 02/02/2025 02/03/2025 AVRT"
+  ],
+  "fields": [
+   [
+    "sample_ids",
+    false
+   ],
+   [
+    "sample_ids",
+    false
+   ]
+  ],
+  "buttons": [
+   [
+    "Permanent link"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "Daily reports",
+    "/patients/daily-reports"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVIN",
+    "/patients/patient-101/visits/502/sample-903"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-903.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-903.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-903.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/502/sample-903/reports",
+    "_blank"
+   ],
+   [
+    "Testkirk, James T",
+    "/patients/patient-101"
+   ],
+   [
+    "AVRT",
+    "/patients/patient-101/visits/501/sample-901"
+   ],
+   [
+    "Download PDF report",
+    "/depot/patient-901.pdf",
+    "_blank"
+   ],
+   [
+    "Download plain text report",
+    "/depot/patient-901.txt?download=1"
+   ],
+   [
+    "View QC report",
+    "/quality-control-report?data_url=/depot/patient-901.json",
+    "_blank"
+   ],
+   [
+    "Open report detail page",
+    "/patients/patient-101/visits/501/sample-901/reports",
+    "_blank"
+   ]
+  ],
+  "dialogs": [
+   [
+    "alert",
+    "The permanent link is copied to the clipboard:\nhttp://clinviro.test/patients/daily-reports?sample_ids=901,903"
+   ]
+  ]
+ }
+]

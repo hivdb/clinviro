@@ -1,0 +1,76 @@
+[
+ {
+  "name": "move between the parts",
+  "log": [
+   "[\"open\",{\"parts\":[\"\",\"\"],\"caret\":[0,0]}]",
+   "[\"=van \",{\"parts\":[\"van \",\"\"],\"caret\":[0,4]}]",
+   "[\"=der\",{\"parts\":[\"van der\",\"\"],\"caret\":[0,7]}]",
+   "[\",\",{\"parts\":[\"van der\",\"\"],\"caret\":[1,0]}]",
+   "[\"=Jo\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[1,2]}]",
+   "[\"ArrowLeft\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[1,1]}]",
+   "[\"ArrowLeft\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[1,0]}]",
+   "[\"ArrowLeft\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[0,7]}]",
+   "[\"ArrowRight\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[1,0]}]",
+   "[\"ArrowRight\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[1,1]}]",
+   "[\"Home\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[0,0]}]",
+   "[\"ArrowRight\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[0,1]}]",
+   "[\"End\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[1,2]}]",
+   "[\"Enter\",{\"parts\":[\"van der\",\"Jo\"],\"caret\":[1,2]}]",
+   "[\"leave\",{\"parts\":[\"van der\",\"Jo\"]}]"
+  ]
+ },
+ {
+  "name": "delete",
+  "log": [
+   "[\"open\",{\"parts\":[\"\",\"\"],\"caret\":[0,0]}]",
+   "[\" \",{\"parts\":[\"\",\"\"],\"caret\":[0,0]}]",
+   "[\"=Ab\",{\"parts\":[\"Ab\",\"\"],\"caret\":[0,2]}]",
+   "[\",\",{\"parts\":[\"Ab\",\"\"],\"caret\":[1,0]}]",
+   "[\"=J\",{\"parts\":[\"Ab\",\"J\"],\"caret\":[1,1]}]",
+   "[\"Backspace\",{\"parts\":[\"Ab\",\"\"],\"caret\":[1,0]}]",
+   "[\"Backspace\",{\"parts\":[\"Ab\",\"\"],\"caret\":[0,2]}]",
+   "[\"ArrowRight\",{\"parts\":[\"Ab\",\"\"],\"caret\":[1,0]}]",
+   "[\"ArrowLeft\",{\"parts\":[\"Ab\",\"\"],\"caret\":[0,2]}]",
+   "[\"Backspace\",{\"parts\":[\"A\",\"\"],\"caret\":[0,1]}]"
+  ]
+ },
+ {
+  "name": "comma and space at once",
+  "log": [
+   "[\"open\",{\"parts\":[\"\",\"\"],\"caret\":[0,0]}]",
+   "[\"=Testdata, Ann\",{\"parts\":[\"Testdata\",\"Ann\"],\"caret\":[1,3]}]",
+   "[\"= B\",{\"parts\":[\"Testdata\",\"Ann B\"],\"caret\":[1,5]}]",
+   "[\",\",{\"parts\":[\"Testdata\",\"Ann B\"],\"caret\":[1,5]}]",
+   "[\"=x\",{\"parts\":[\"Testdata\",\"Ann Bx\"],\"caret\":[1,6]}]"
+  ]
+ },
+ {
+  "name": "paste",
+  "log": [
+   "[\"open\",{\"parts\":[\"\",\"\"],\"caret\":[0,0]}]",
+   "[\"paste\",{\"parts\":[\"Testdata\",\"Ann\"],\"caret\":[0,0]}]",
+   "[\"End\",{\"parts\":[\"Testdata\",\"Ann\"],\"caret\":[1,3]}]"
+  ]
+ },
+ {
+  "name": "first name first",
+  "log": [
+   "[\"open\",{\"parts\":[\"\",\"\"],\"caret\":[0,0]}]",
+   "[\"Tab\",{\"parts\":[\"\",\"\"],\"caret\":[1,0]}]",
+   "[\"=Ann\",{\"parts\":[\"\",\"Ann\"],\"caret\":[1,3]}]",
+   "[\"Home\",{\"parts\":[\"\",\"Ann\"],\"caret\":[0,0]}]",
+   "[\"=Te\",{\"parts\":[\"Te\",\"Ann\"],\"caret\":[0,2]}]"
+  ]
+ },
+ {
+  "name": "saved name",
+  "log": [
+   "[\"open\",{\"parts\":[\"Testkirk\",\"James T\"],\"caret\":[0,0]}]",
+   "[\"End\",{\"parts\":[\"Testkirk\",\"James T\"],\"caret\":[1,7]}]",
+   "[\"=x\",{\"parts\":[\"Testkirk\",\"James Tx\"],\"caret\":[1,8]}]",
+   "[\"Home\",{\"parts\":[\"Testkirk\",\"James Tx\"],\"caret\":[0,0]}]",
+   "[\"=y\",{\"parts\":[\"yTestkirk\",\"James Tx\"],\"caret\":[0,1]}]",
+   "[\"leave\",{\"text\":\"Fullname:yTestkirk, James Tx (edit) Warning: Please rewrite the name in recommended format, for example: \\\"Doe, John P\\\".\"}]"
+  ]
+ }
+]

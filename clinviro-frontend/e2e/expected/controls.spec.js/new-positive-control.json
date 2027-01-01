@@ -1,0 +1,417 @@
+[
+ {
+  "step": "empty form",
+  "url": "/positive-controls/new",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls New positive control Create positive control Create a new positive control sequence.",
+   "Note:",
+   "Lot number:",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "note",
+    "ANCHOR control"
+   ],
+   [
+    "lot_number",
+    "262228"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Positive controls",
+    "/positive-controls"
+   ],
+   [
+    "New positive control",
+    "/positive-controls/new"
+   ]
+  ],
+  "queries": [
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "errors",
+  "url": "/positive-controls/new",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls New positive control Create positive control Create a new positive control sequence.",
+   "Note:",
+   "Error:",
+   "This field is required.",
+   "Lot number:",
+   "Test code:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Error:",
+   "Sequence field is required.",
+   "Genes:",
+   "Need sequence Laboratory notes:",
+   "Submit Reset"
+  ],
+  "fields": [
+   [
+    "note",
+    ""
+   ],
+   [
+    "lot_number",
+    "262228"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Positive controls",
+    "/positive-controls"
+   ],
+   [
+    "New positive control",
+    "/positive-controls/new"
+   ]
+  ]
+ },
+ {
+  "step": "reset",
+  "url": "/positive-controls/new",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls New positive control Create positive control Create a new positive control sequence.",
+   "Note:",
+   "Lot number:",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "note",
+    "ANCHOR control"
+   ],
+   [
+    "lot_number",
+    "262228"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Positive controls",
+    "/positive-controls"
+   ],
+   [
+    "New positive control",
+    "/positive-controls/new"
+   ]
+  ]
+ },
+ {
+  "step": "complete",
+  "url": "/positive-controls/new",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls New positive control Create positive control Create a new positive control sequence.",
+   "Note:",
+   "Lot number:",
+   "Test code:",
+   "AVRT Sequence:",
+   "Upload...",
+   "pos.fasta (×) Genes:",
+   "PR, RT Laboratory notes:",
+   "Submit Reset I found 3 similar sequences:",
+   "Patient :",
+   "Testkirk, James T (DOB:",
+   "03/22/1973) MRN :",
+   "20000002 Accession # :",
+   "26X-010VI0002 (Test code:",
+   "AVRT) Received on :",
+   "01/11/2026 Distance :",
+   "0.50% Patient :",
+   "Testuhura, Nyota MRN :",
+   "40000004 Accession # :",
+   "10X-126VI0004 (Test code:",
+   "PR) Received on :",
+   "05/07/2010 Distance :",
+   "0.50% CAP :",
+   "2026-A-01 Accession # :",
+   "26X-005VI0011 Test code :",
+   "AVRT Received on :",
+   "01/05/2026 Distance :",
+   "1.25%"
+  ],
+  "fields": [
+   [
+    "note",
+    "ANCHOR control"
+   ],
+   [
+    "lot_number",
+    "262228"
+   ],
+   [
+    "test_code",
+    "AVRT"
+   ],
+   [
+    "labnotes",
+    "A note."
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Positive controls",
+    "/positive-controls"
+   ],
+   [
+    "New positive control",
+    "/positive-controls/new"
+   ],
+   [
+    "(×)",
+    "#"
+   ]
+  ],
+  "queries": [
+   "similarSequences({\"naseq\":\"CCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT\",\"removePositiveControls\":true})"
+  ]
+ },
+ {
+  "step": "submitted",
+  "url": "/positive-controls/posctl-9000",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Positive controls View positive control View positive control View and/or edit positive control infomation.",
+   "Download Report Note:",
+   "ANCHOR control Lot number:",
+   "262228 Test code:",
+   "AVRT Sequence:",
+   "Detail...",
+   "pos.fasta Genes:",
+   "PR, RT Laboratory notes:",
+   "A note."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Detail..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Positive controls",
+    "/positive-controls"
+   ],
+   [
+    "View positive control",
+    "/positive-controls/9000"
+   ],
+   [
+    "Download Report",
+    "/positive-controls/posctl-9000/reports"
+   ]
+  ],
+  "queries": [
+   "positiveControls({\"first\":1,\"ids\":[\"9000\"]})"
+  ],
+  "mutations": [
+   [
+    "createPositiveControl",
+    {
+     "filename": "pos.fasta",
+     "labnotes": "A note.",
+     "lotNumber": "262228",
+     "note": "ANCHOR control",
+     "sequence": "CCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACTCCTCAAATCACT",
+     "specimenType": "plasma",
+     "testCode": "AVRT"
+    }
+   ]
+  ]
+ }
+]

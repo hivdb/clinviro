@@ -1,0 +1,70 @@
+[
+ {
+  "name": "find",
+  "log": [
+   "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"highlighted\":[\"McCoy, Leonard\"]}]",
+   "[\"=mccoy ,  leonard\",{\"inputs\":[\"mccoy ,  leonard\"],\"focused\":true,\"highlighted\":[\"McCoy, Leonard\"]}]",
+   "[\"Enter\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"McCoy, Leonard\"]}]",
+   "[\"Escape\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=Hôlogram005\",{\"inputs\":[\"Hôlogram005\"],\"focused\":true,\"highlighted\":[\"Hologram005, Emergency\"]}]",
+   "[\"Enter\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"Hologram005, Emergency\"]}]",
+   "[\"Backspace\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=holo\",{\"inputs\":[\"holo\"],\"focused\":true,\"highlighted\":[\"Hologram004, Emergency\"]}]",
+   "[\"ArrowDown\",{\"inputs\":[\"holo\"],\"focused\":true,\"highlighted\":[\"Hologram005, Emergency\"]}]",
+   "[\"PageDown\",{\"inputs\":[\"holo\"],\"focused\":true,\"highlighted\":[\"Hologram010, Emergency\"]}]",
+   "[\"End\",{\"inputs\":[\"holo\"],\"focused\":true,\"highlighted\":[\"Hologram150, Emergency\"]}]",
+   "[\"ArrowDown\",{\"inputs\":[\"holo\"],\"focused\":true,\"highlighted\":[\"Hologram004, Emergency\"]}]",
+   "[\"Tab\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"Hologram004, Emergency\"]}]"
+  ]
+ },
+ {
+  "name": "create",
+  "log": [
+   "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"highlighted\":[\"McCoy, Leonard\"]}]",
+   "[\"=Nobody\",{\"inputs\":[\"Nobody\"],\"focused\":true}]",
+   "[\"=,\",{\"inputs\":[\"Nobody,\"],\"focused\":true}]",
+   "[\"=x\",{\"inputs\":[\"Nobody,x\"],\"focused\":true,\"highlighted\":[\"Create physician \\\"Nobody,x\\\"\"]}]",
+   "[\"Tab\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"Nobody, x\"]},[[\"confirm\",\"This new physician record will be added to the database immediately once you clicked \\\"OK\\\". Please confirm.\"],[\"createPhysician\",{\"firstname\":\"x\",\"lastname\":\"Nobody\"}]]]",
+   "[\"Escape\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=crusher,\",{\"inputs\":[\"crusher,\"],\"focused\":true,\"highlighted\":[\"Crusher, Beverly\"]}]",
+   "[\"=b\",{\"inputs\":[\"crusher,b\"],\"focused\":true,\"highlighted\":[\"Create physician \\\"crusher,b\\\"\"]}]",
+   "[\"Enter\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"crusher, b\"]},[[\"confirm\",\"This new physician record will be added to the database immediately once you clicked \\\"OK\\\". Please confirm.\"],[\"createPhysician\",{\"firstname\":\"b\",\"lastname\":\"crusher\"}]]]"
+  ]
+ },
+ {
+  "name": "not confirmed",
+  "log": [
+   "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"highlighted\":[\"McCoy, Leonard\"]}]",
+   "[\"=Abc, De\",{\"inputs\":[\"Abc, De\"],\"focused\":true,\"highlighted\":[\"Create physician \\\"Abc, De\\\"\"]}]",
+   "[\"Enter\",{\"inputs\":[\"\"],\"focused\":true},[[\"confirm\",\"This new physician record will be added to the database immediately once you clicked \\\"OK\\\". Please confirm.\"]]]"
+  ]
+ },
+ {
+  "name": "old and closed clinics",
+  "log": [
+   "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"highlighted\":[\"Starfleet Medical\"]}]",
+   "[\"=star fleet\",{\"inputs\":[\"star fleet\"],\"focused\":true,\"highlighted\":[\"Create clinic \\\"star fleet\\\"\"]}]",
+   "[\"Escape\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=closed\",{\"inputs\":[\"closed\"],\"focused\":true,\"highlighted\":[\"Create clinic \\\"closed\\\"\"]}]",
+   "[\"Escape\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"=SICKBAY\",{\"inputs\":[\"SICKBAY\"],\"focused\":true,\"highlighted\":[\"Sickbay\"]}]",
+   "[\"Tab\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"Sickbay\"]}]"
+  ]
+ },
+ {
+  "name": "saved physician",
+  "log": [
+   "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"Crusher, Beverly\"]}]",
+   "[\"=mcc\",{\"inputs\":[\"mcc\"],\"focused\":true,\"highlighted\":[\"McCoy, Leonard\"]}]",
+   "[\"leave\",{\"text\":\"Physician:Crusher, Beverly (edit)\"}]"
+  ]
+ },
+ {
+  "name": "clear a saved clinic",
+  "log": [
+   "[\"open\",{\"inputs\":[\"\"],\"focused\":true,\"selected\":[\"Sickbay\"]}]",
+   "[\"Backspace\",{\"inputs\":[\"\"],\"focused\":true}]",
+   "[\"leave\",{\"text\":\"Clinic:Unknown (edit)\"}]"
+  ]
+ }
+]

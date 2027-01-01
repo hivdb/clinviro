@@ -1,0 +1,645 @@
+[
+ {
+  "step": "errors",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:",
+   ", Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This field is required.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Error:",
+   "Sequence field is required for an amplifiable sample.",
+   "Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & Submit Reset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "x"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"first\":5000})",
+   "physicians({\"first\":5000})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "unamplifiable",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:",
+   ", Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This field is required.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Notes for physician:",
+   "Laboratory notes:",
+   "Preview & Submit Reset"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "x"
+   ],
+   [
+    "unamplifiable",
+    true
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ]
+ },
+ {
+  "step": "invalid date",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:",
+   "Testdata , Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This date is not valid or out of range.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Notes for physician:",
+   "Laboratory notes:",
+   "Preview & Submit Reset No similar name patient was found."
+  ],
+  "fields": [
+   [
+    "fullname0",
+    "Testdata"
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "02/30/1990"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "x"
+   ],
+   [
+    "unamplifiable",
+    true
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":5,\"nameFuzzymatch\":\"Testdata,\"})"
+  ]
+ },
+ {
+  "step": "date in the future",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Error:",
+   "Please fix following errors.",
+   "Fullname:",
+   "Testdata , Error:",
+   "This field is required in Lastname, Firstname format.",
+   "MRN:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "DOB:",
+   "Error:",
+   "This date is not valid or out of range.",
+   "Collected on:",
+   "Error:",
+   "This field is required.",
+   "Received on:",
+   "Error:",
+   "This field is required.",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Clinic:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Test code:",
+   "Select...",
+   "Error:",
+   "This field is required.",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Notes for physician:",
+   "Laboratory notes:",
+   "Preview & Submit Reset No similar name patient was found."
+  ],
+  "fields": [
+   [
+    "fullname0",
+    "Testdata"
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "02/20/2030"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "x"
+   ],
+   [
+    "unamplifiable",
+    true
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ]
+ },
+ {
+  "step": "reset",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Fullname:",
+   ", MRN:",
+   "Select...",
+   "DOB:",
+   "Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician:",
+   "Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "fullname0",
+    ""
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ]
+ }
+]

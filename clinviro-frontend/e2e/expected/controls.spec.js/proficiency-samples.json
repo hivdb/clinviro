@@ -1,0 +1,579 @@
+[
+ {
+  "step": "list",
+  "url": "/proficiency-samples",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples Proficiency sample list Source:",
+   "Select...",
+   "Accession #:",
+   "Before:",
+   "Add new proficiency sample Source Name Accession # Test code Subtype Received on Options CAP 2026-A-01 26X-005VI0011 AVRT B 01/05/2026 Mutations View VQA V-77 25X-305VI0012 AVIN B 11/01/2025 Mutations View"
+  ],
+  "fields": [
+   [
+    "vnum_prefix",
+    ""
+   ],
+   [
+    "received_before",
+    "",
+    "(MM/DD/YYYY)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Mutations"
+   ],
+   [
+    "Mutations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Add new proficiency sample",
+    "/proficiency-samples/new"
+   ],
+   [
+    "View",
+    "/proficiency-samples/profsample-401"
+   ],
+   [
+    "View",
+    "/proficiency-samples/profsample-402"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":50})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "mutations",
+  "url": "/proficiency-samples",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples Proficiency sample list Source:",
+   "Select...",
+   "Accession #:",
+   "Before:",
+   "Add new proficiency sample Source Name Accession # Test code Subtype Received on Options CAP 2026-A-01 26X-005VI0011 AVRT B 01/05/2026 Mutations View VQA V-77 25X-305VI0012 AVIN B 11/01/2025 Mutations View PR Mutations:",
+   "L10I RT Mutations:",
+   "K103N, M184V"
+  ],
+  "fields": [
+   [
+    "vnum_prefix",
+    ""
+   ],
+   [
+    "received_before",
+    "",
+    "(MM/DD/YYYY)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Mutations"
+   ],
+   [
+    "Mutations"
+   ],
+   [
+    "close"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Add new proficiency sample",
+    "/proficiency-samples/new"
+   ],
+   [
+    "View",
+    "/proficiency-samples/profsample-401"
+   ],
+   [
+    "View",
+    "/proficiency-samples/profsample-402"
+   ]
+  ]
+ },
+ {
+  "step": "by source",
+  "url": "/proficiency-samples?source=VQA",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples Proficiency sample list Source:",
+   "VQA Accession #:",
+   "Before:",
+   "Add new proficiency sample Source Name Accession # Test code Subtype Received on Options VQA V-77 25X-305VI0012 AVIN B 11/01/2025 Mutations View"
+  ],
+  "fields": [
+   [
+    "source",
+    "VQA"
+   ],
+   [
+    "vnum_prefix",
+    ""
+   ],
+   [
+    "received_before",
+    "",
+    "(MM/DD/YYYY)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Mutations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Add new proficiency sample",
+    "/proficiency-samples/new"
+   ],
+   [
+    "View",
+    "/proficiency-samples/profsample-402"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":50,\"source\":\"VQA\"})"
+  ]
+ },
+ {
+  "step": "by a new source",
+  "url": "/proficiency-samples?source=Other",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples Proficiency sample list Source:",
+   "Other Accession #:",
+   "Before:",
+   "Add new proficiency sample No result was found."
+  ],
+  "fields": [
+   [
+    "source",
+    "Other"
+   ],
+   [
+    "vnum_prefix",
+    ""
+   ],
+   [
+    "received_before",
+    "",
+    "(MM/DD/YYYY)"
+   ]
+  ],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Add new proficiency sample",
+    "/proficiency-samples/new"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":50,\"source\":\"Other\"})"
+  ]
+ },
+ {
+  "step": "by accession number",
+  "url": "/proficiency-samples?vnum_prefix=26X",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples Proficiency sample list Source:",
+   "Select...",
+   "Accession #:",
+   "Before:",
+   "Add new proficiency sample Source Name Accession # Test code Subtype Received on Options CAP 2026-A-01 26X-005VI0011 AVRT B 01/05/2026 Mutations View"
+  ],
+  "fields": [
+   [
+    "vnum_prefix",
+    "26X"
+   ],
+   [
+    "received_before",
+    "",
+    "(MM/DD/YYYY)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Mutations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Add new proficiency sample",
+    "/proficiency-samples/new"
+   ],
+   [
+    "View",
+    "/proficiency-samples/profsample-401"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":50,\"vnumPrefix\":\"26X\"})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "before a date",
+  "url": "/proficiency-samples?received_before=12-31-2025",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples Proficiency sample list Source:",
+   "Select...",
+   "Accession #:",
+   "Before:",
+   "Add new proficiency sample Source Name Accession # Test code Subtype Received on Options VQA V-77 25X-305VI0012 AVIN B 11/01/2025 Mutations View"
+  ],
+  "fields": [
+   [
+    "vnum_prefix",
+    ""
+   ],
+   [
+    "received_before",
+    "12/31/2025"
+   ]
+  ],
+  "buttons": [
+   [
+    "Mutations"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "Add new proficiency sample",
+    "/proficiency-samples/new"
+   ],
+   [
+    "View",
+    "/proficiency-samples/profsample-402"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":50,\"receivedBefore\":\"2025-12-31T00:00:00.000Z\"})",
+   "proficiencySamples({\"first\":50})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "sample",
+  "url": "/proficiency-samples/profsample-401",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples View proficiency sample View proficiency sample View and/or edit proficiency sample infomation.",
+   "Download Report Sample:",
+   "CAP, 2026-A-01 Accession #:",
+   "26X-005VI0011 Received on:",
+   "01/05/2026 Test code:",
+   "AVRT Sequence:",
+   "Detail...",
+   "cap.fasta Genes:",
+   "PR, RT Notes:",
+   "Sent by CAP.",
+   "Laboratory notes:",
+   "(empty)"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Detail..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "View proficiency sample",
+    "/proficiency-samples/401"
+   ],
+   [
+    "Download Report",
+    "/proficiency-samples/profsample-401/reports"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":1,\"ids\":[\"401\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "reports",
+  "url": "/proficiency-samples/profsample-401/reports",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Proficiency samples View proficiency sample View reports Download resistance reports List, download and re-generate proficiency sample resistance reports.",
+   "CAP :",
+   "2026-A-01 Accession # :",
+   "26X-005VI0011 Test code :",
+   "AVRT Received on :",
+   "01/05/2026 PDF QC report Generate Report Add disclaimer for re-generated report Below lists all historical reports that generated for current viewing sample:",
+   "Version PDF QC report 01/06/2026 10:01"
+  ],
+  "fields": [
+   [
+    "is_regenerated_report",
+    true
+   ]
+  ],
+  "buttons": [
+   [
+    "Generate Report"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Proficiency samples",
+    "/proficiency-samples"
+   ],
+   [
+    "View proficiency sample",
+    "/proficiency-samples/profsample-401"
+   ],
+   [
+    "View reports",
+    "/proficiency-samples/profsample-401/reports"
+   ],
+   [
+    "PDF",
+    "/depot/profsample-401.pdf",
+    "_blank"
+   ],
+   [
+    "QC report",
+    "/quality-control-report?data_url=%2Fdepot%2Fprofsample-401.json",
+    "_blank"
+   ],
+   [
+    "",
+    "/depot/profsample-401.pdf",
+    "_blank"
+   ],
+   [
+    "",
+    "/quality-control-report?data_url=%2Fdepot%2Fprofsample-401.json",
+    "_blank"
+   ]
+  ],
+  "queries": [
+   "proficiencySamples({\"first\":1,\"ids\":[\"401\"]})",
+   "userAuthenticated({})"
+  ]
+ }
+]

@@ -1,5 +1,5 @@
 clinviro-frontend/build: $(shell find clinviro-frontend -not -path "clinviro-frontend/build/*" -a -not -path "clinviro-frontend/node_modules/*" -a -type f)
-	@cd clinviro-frontend && yarn install && yarn build
+	@cd clinviro-frontend && npm ci && npm run build
 
 # the platform of the production server, emulated on Apple Silicon
 PLATFORM ?= linux/amd64
@@ -77,7 +77,7 @@ shell:
 	@uv run flask shell
 
 run-frontend: sync-schema
-	@cd clinviro-frontend; yarn start
+	@cd clinviro-frontend; npm start
 
 _run:
 	@uv run gunicorn -w 4 -b 127.0.0.1:4999 -b '[::1]:4999' clinviro:app

@@ -1,10 +1,10 @@
-FROM node:12 AS builder
+FROM node:22 AS builder
 ENV LANG=C.UTF-8 DEBIAN_FRONTEND=noninteractive
 WORKDIR /app
-COPY clinviro-frontend/package.json clinviro-frontend/yarn.lock /app/
-RUN yarn install
+COPY clinviro-frontend/package.json clinviro-frontend/package-lock.json /app/
+RUN npm ci
 COPY clinviro-frontend /app
-RUN yarn build
+RUN npm run build
 
 FROM python:3.13-slim-trixie AS pybuilder
 ENV UV_PROJECT_ENVIRONMENT=/opt/venv UV_PYTHON_DOWNLOADS=never UV_LINK_MODE=copy

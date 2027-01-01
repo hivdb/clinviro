@@ -1,0 +1,79 @@
+@use "@hivdb/styles" as *;
+
+$input-width: 24rem;
+$input-padding: .4rem;
+
+.pullRight {
+  float: right;
+}
+
+// Next to a value
+.warning {
+  float: right;
+  color: color(warning-text);
+}
+
+.messageLink[href] {
+  float: none;
+}
+
+// Medical record numbers
+
+.multiple {
+  display: inline-block;
+
+  > input[type="text"][name] {
+    box-sizing: border-box;
+    width: calc($input-width - 2.5rem);
+    margin-right: .5rem;
+  }
+
+  > button[type="button"] {
+    width: 2rem;
+    padding: 0 $input-padding;
+  }
+}
+
+.oneOfMultiple {
+  padding: 0 $input-padding;
+
+  .valueViewer & {
+    padding: 0;
+  }
+}
+
+.mergeFrom {
+  color: color(trivia);
+
+  > svg {
+    margin: 0 .4rem;
+  }
+}
+
+.arrowDown {
+  padding-left: 2rem;
+  font-size: 2.5rem;
+  color: color(name-silver);
+}
+
+// Sequences
+
+.inputWrapper {
+  display: inline-block;
+  box-sizing: border-box;
+  width: $input-width;
+  font-weight: 200;
+}
+
+.sequenceName {
+  float: right;
+  display: inline-block;
+  padding: 0 $input-padding;
+  color: color(name-scorpion);
+  word-break: break-word;
+  border-bottom: 1px solid color(dividing-line);
+}
+
+.sequenceForm {
+  padding: 0 1rem;
+}

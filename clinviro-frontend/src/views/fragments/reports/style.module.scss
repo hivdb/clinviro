@@ -1,0 +1,20 @@
+.buttonContainer {
+  overflow: hidden;
+}
+
+a + .generationButton {
+  float: right;
+}
+
+.mainDownloadButton {
+  margin-right: 1rem;
+}
+
+.disclaimerCheckbox {
+  margin-top: .5rem;
+  float: right;
+}
+
+.disclaimerCheckboxContainer {
+  overflow: hidden;
+}

@@ -1,0 +1,437 @@
+[
+ {
+  "step": "patient",
+  "url": "/patients/patient-101",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View patient infomation View and/or edit patient infomation.",
+   "Fullname:",
+   "Testkirk, James T MRNs:",
+   "10000001 20000002 30000003 DOB:",
+   "03/22/1973 Add new sample MRN :",
+   "12345678 Physician :",
+   "McCoy, Leonard clinic :",
+   "Starfleet Medical Collected on :",
+   "2347-06-18 To boldly go where no man has gone before.",
+   "select this visit MRN :",
+   "20000002 Physician :",
+   "Crusher, Beverly Clinic :",
+   "Sickbay Collected on :",
+   "01/10/2026 2 samples :",
+   "AVRT, AVIN select this visit MRN :",
+   "10000001 Physician :",
+   "McCoy, Leonard Clinic :",
+   "Starfleet Medical Collected on :",
+   "02/01/2025 1 sample :",
+   "AVRT"
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "select this visit",
+    "/patients/patient-101/visits/502"
+   ],
+   [
+    "select this visit",
+    "/patients/patient-101/visits/501"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "visit by double click",
+  "url": "/patients/patient-101/visits/502",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View visit This sample has been approved or auto-approved for reporting out.",
+   "View patient visit & sample View and/or edit patient visit & sample.",
+   "Download Report Fullname:",
+   "Testkirk, James T MRN:",
+   "20000002 DOB:",
+   "03/22/1973 Collected on:",
+   "01/10/2026 Received on:",
+   "01/11/2026 Accession #:",
+   "26X-010VI0002 Physician:",
+   "Crusher, Beverly Clinic:",
+   "Sickbay Test code:",
+   "AVRT Sequence:",
+   "Detail...",
+   "new.fasta Genes:",
+   "PR, RT Subtype:",
+   "B Notes for physician:",
+   "Line one.",
+   "Line two.",
+   "Laboratory notes:",
+   "Lab line.",
+   "There is one more extra sample collected on the same day.",
+   "Add new sample MRN :",
+   "12345678 Physician :",
+   "McCoy, Leonard clinic :",
+   "Starfleet Medical Collected on :",
+   "2347-06-18 To boldly go where no man has gone before.",
+   "select · remove Accession :",
+   "26X-010VI0003 Test code :",
+   "AVIN Subtype :",
+   "unamplifiable Received on :",
+   "01/12/2026"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Detail..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/502"
+   ],
+   [
+    "Download Report",
+    "/patients/patient-101/visits/502/sample-902/reports"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "select",
+    "#"
+   ],
+   [
+    "remove",
+    "#"
+   ]
+  ],
+  "queries": [
+   "clinics({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "patientVisits({\"first\":1,\"ids\":[\"502\"]})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "physicians({\"contextualPtnum\":\"101\",\"first\":5000})"
+  ]
+ },
+ {
+  "step": "visit by link",
+  "url": "/patients/patient-101/visits/501",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View visit This sample has been approved or auto-approved for reporting out.",
+   "View patient visit & sample View and/or edit patient visit & sample.",
+   "Download Report Fullname:",
+   "Testkirk, James T MRN:",
+   "10000001 DOB:",
+   "03/22/1973 Collected on:",
+   "02/01/2025 Received on:",
+   "02/02/2025 Accession #:",
+   "25X-032VI0001 Physician:",
+   "McCoy, Leonard Clinic:",
+   "Starfleet Medical Test code:",
+   "AVRT Sequence:",
+   "Detail...",
+   "old.fasta Genes:",
+   "PR, RT Subtype:",
+   "B Notes for physician:",
+   "First sample.",
+   "Laboratory notes:",
+   "(empty) Add new sample MRN :",
+   "12345678 Physician :",
+   "McCoy, Leonard clinic :",
+   "Starfleet Medical Collected on :",
+   "2347-06-18 To boldly go where no man has gone before."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Detail..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/501"
+   ],
+   [
+    "Download Report",
+    "/patients/patient-101/visits/501/sample-901/reports"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "patientVisits({\"first\":1,\"ids\":[\"501\"]})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "physicians({\"contextualPtnum\":\"101\",\"first\":5000})"
+  ]
+ },
+ {
+  "step": "patient without visits",
+  "url": "/patients/patient-103",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View patient infomation View and/or edit patient infomation.",
+   "Fullname:",
+   "Testsulu, Hikaru MRNs:",
+   "50000005 DOB:",
+   "12/31/1980 Add new sample MRN :",
+   "12345678 Physician :",
+   "McCoy, Leonard clinic :",
+   "Starfleet Medical Collected on :",
+   "2347-06-18 To boldly go where no man has gone before."
+  ],
+  "fields": [],
+  "buttons": [],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-103"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-103/new-sample"
+   ]
+  ],
+  "queries": [
+   "patients({\"first\":1,\"ptnums\":[\"103\"]})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "new sample",
+  "url": "/patients/patient-103/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient New sample New patient visit & sample Create a new visit record and import one sample for selected patient.",
+   "Fullname:",
+   "Testsulu, Hikaru MRN:",
+   "50000005 DOB:",
+   "12/31/1980 Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician:",
+   "Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "mrid",
+    "50000005"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-103"
+   ],
+   [
+    "New sample",
+    "/patients/patient-103/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"contextualPtnum\":\"103\",\"first\":5000})",
+   "patients({\"first\":1,\"ptnums\":[\"103\"]})",
+   "physicians({\"contextualPtnum\":\"103\",\"first\":5000})"
+  ]
+ }
+]

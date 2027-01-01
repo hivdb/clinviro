@@ -16,15 +16,12 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-import cookie from 'react-cookie';
-
+const COOKIE = '__enabledEdits';
 
 export function isEditable() {
-  return JSON.parse(cookie.load('__enabledEdits') || 'false');
+  return document.cookie.split('; ').includes(`${COOKIE}=true`);
 }
 
 export function setEditable(value, maxAge) {
-  cookie.save(
-    '__enabledEdits', JSON.stringify(value),
-    { path: '/', maxAge});
+  document.cookie = `${COOKIE}=${value}; path=/; max-age=${maxAge}`;
 }

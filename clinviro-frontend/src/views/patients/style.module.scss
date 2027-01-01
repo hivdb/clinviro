@@ -1,0 +1,37 @@
+@use "@hivdb/styles" as *;
+
+.queryListTrivia {
+  color: color(trivia);
+  font-size: .8rem;
+}
+
+.trivia {
+  color: color(trivia);
+  margin-right: 1rem;
+}
+
+.warning {
+  color: color(warning-text);
+}
+
+a.link {
+  color: color(type-main);
+  text-decoration: none;
+}
+
+a.link:hover {
+  text-decoration: underline;
+}
+
+div.reportButtons a {
+  margin-right: 0.4rem;
+  white-space: nowrap;
+}
+
+div.reportButtons a:last-child {
+  margin-right: 0;
+}
+
+div.reportButtons a.icon {
+  padding: 0 0.1rem;
+}

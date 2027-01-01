@@ -1,0 +1,36 @@
+@use "@hivdb/styles" as *;
+
+.queryList {
+  width: 100%;
+}
+
+.queryList > thead > tr {
+  background-color: color(name-snuff);
+}
+
+.queryList > tbody > tr:nth-child(odd) {
+  background-color: color(name-tutu);
+}
+
+.queryList > tbody > tr:nth-child(even) {
+  background-color: color(name-whitelilac);
+}
+
+.queryList td,
+.queryList th {
+  text-align: right;
+  padding: 0 1rem;
+  white-space: nowrap;
+}
+
+.queryList td button + a {
+  margin-left: .4rem;
+}
+
+.queryList tr {
+  line-height: 2;
+}
+
+.queryList > tbody > tr:hover {
+  background-color: color(name-hawkes-blue);
+}

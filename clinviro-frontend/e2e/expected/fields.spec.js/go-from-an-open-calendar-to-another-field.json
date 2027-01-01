@@ -1,0 +1,123 @@
+[
+ {
+  "step": "name",
+  "url": "/patients/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients New patient and sample Create new patient & sample Create a new patient along with a newly collected sample.",
+   "Fullname:",
+   "Testdata , MRN:",
+   "Select...",
+   "DOB:",
+   "Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician:",
+   "Laboratory notes:",
+   "Preview & Submit Reset No similar name patient was found."
+  ],
+  "fields": [
+   [
+    "fullname0",
+    "Testdata"
+   ],
+   [
+    "fullname1",
+    ""
+   ],
+   [
+    "birthday",
+    "03/22/1973"
+   ],
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "New patient and sample",
+    "/patients/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"first\":5000})",
+   "patients({\"first\":5,\"nameFuzzymatch\":\"Testdata,\"})",
+   "physicians({\"first\":5000})",
+   "userAuthenticated({})"
+  ]
+ }
+]

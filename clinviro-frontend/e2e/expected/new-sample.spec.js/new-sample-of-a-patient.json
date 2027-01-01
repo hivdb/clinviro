@@ -1,0 +1,681 @@
+[
+ {
+  "step": "empty form",
+  "url": "/patients/patient-101/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient New sample New patient visit & sample Create a new visit record and import one sample for selected patient.",
+   "Fullname:",
+   "Testkirk, James T MRN:",
+   "Select...",
+   "DOB:",
+   "03/22/1973 Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician ( ):",
+   "Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "New sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "Refresh physician notes",
+    "#"
+   ]
+  ],
+  "queries": [
+   "clinics({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "physicians({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "userAuthenticated({})"
+  ]
+ },
+ {
+  "step": "MRNs",
+  "url": "/patients/patient-101/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient New sample New patient visit & sample Create a new visit record and import one sample for selected patient.",
+   "Fullname:",
+   "Testkirk, James T MRN:",
+   "Select...",
+   "10000001 20000002 30000003 DOB:",
+   "03/22/1973 Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "Select...",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician ( ):",
+   "Laboratory notes:"
+  ],
+  "fields": [
+   [
+    "collected_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "New sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "Refresh physician notes",
+    "#"
+   ]
+  ]
+ },
+ {
+  "step": "existing sample",
+  "url": "/patients/patient-101/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient New sample New patient visit & sample Create a new visit record and import one sample for selected patient.",
+   "Fullname:",
+   "Testkirk, James T MRN:",
+   "20000002 DOB:",
+   "03/22/1973 Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Select...",
+   "Clinic:",
+   "Select...",
+   "Test code:",
+   "AVRT Error:",
+   "You are not able to input this record since an AVRT sample \" 26X-010VI0002 \" which collected on 01/10/2026 for the same patient was already entered.",
+   "Sequence:",
+   "Upload...",
+   "Unamplifiable Genes:",
+   "Need sequence Subtype:",
+   "Need sequence Notes for physician ( ):",
+   "Laboratory notes:",
+   "Preview & Submit Reset"
+  ],
+  "fields": [
+   [
+    "mrid",
+    "20000002"
+   ],
+   [
+    "collected_at",
+    "01/10/2026"
+   ],
+   [
+    "received_at",
+    "",
+    "(MM/DD/YYYY)"
+   ],
+   [
+    "vnum",
+    "",
+    "(26X-000VI0000)"
+   ],
+   [
+    "test_code",
+    "AVRT"
+   ],
+   [
+    "unamplifiable",
+    false
+   ],
+   [
+    "notes",
+    "",
+    "(Notes for physician)"
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "New sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "26X-010VI0002",
+    "/patients/patient-101/visits/502/sample-902"
+   ],
+   [
+    "Refresh physician notes",
+    "#"
+   ]
+  ]
+ },
+ {
+  "step": "additional mutations before",
+  "url": "/patients/patient-101/new-sample",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient New sample New patient visit & sample Create a new visit record and import one sample for selected patient.",
+   "Fullname:",
+   "Testkirk, James T MRN:",
+   "20000002 DOB:",
+   "03/22/1973 Collected on:",
+   "Received on:",
+   "Accession #:",
+   "Physician:",
+   "Bashir Clinic:",
+   "Sickbay Test code:",
+   "AVRT Sequence:",
+   "Upload...",
+   "seq.fasta (×) Genes:",
+   "PR, RT Subtype:",
+   "C (4.10%) Notes for physician ( ):",
+   "Laboratory notes:",
+   "Preview & Submit Reset Good news, no similar sequence was found."
+  ],
+  "fields": [
+   [
+    "mrid",
+    "20000002"
+   ],
+   [
+    "collected_at",
+    "01/13/2026"
+   ],
+   [
+    "received_at",
+    "01/14/2026"
+   ],
+   [
+    "vnum",
+    "26X-013VI0010"
+   ],
+   [
+    "physician_id",
+    "3"
+   ],
+   [
+    "clinic_id",
+    "2"
+   ],
+   [
+    "test_code",
+    "AVRT"
+   ],
+   [
+    "notes",
+    "Additional drug-resistance mutations found in previous sequences but not in the current sequence:\n\n PR Major mutation:\n- 90M: Made-up comment about 90M.\n\n NRTI mutations:\n- 69_: Made-up comment about 69_.\n- 103N: Made-up comment about 103N.\n- 184IV: Made-up comment about 184IV."
+   ],
+   [
+    "labnotes",
+    "",
+    "(Laboratory notes)"
+   ]
+  ],
+  "buttons": [
+   [
+    "Upload..."
+   ],
+   [
+    "Preview & Submit"
+   ],
+   [
+    "Reset"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "New sample",
+    "/patients/patient-101/new-sample"
+   ],
+   [
+    "(×)",
+    "#"
+   ],
+   [
+    "Refresh physician notes",
+    "#"
+   ]
+  ],
+  "queries": [
+   "similarSequences({\"naseq\":\"CCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACT\",\"ptnumExclude\":\"101\",\"removePositiveControls\":false})"
+  ]
+ },
+ {
+  "step": "preview",
+  "url": "/quality-control-report?data_url=blob:<random>&preview=__preview_<random>",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Quality Control Report This sample has been approved or auto-approved for reporting out.",
+   "Note:",
+   "this report is just a preview.",
+   "EVERYTHING WILL BE LOST IF YOU DO NOT SUBMIT THE FORM!",
+   "Algorithm:",
+   "HIVDB 9.8 (last updated 2025-01-05) Generated at:",
+   "01/15/2026 12:00 (by s***k@example.com) Last name:",
+   "Testkirk First name:",
+   "James T DOB:",
+   "03/22/1973 Physician:",
+   "Crusher, Beverly Clinic:",
+   "Sickbay Accession #:",
+   "26X-010VI0002 (ptnum:",
+   "101) MRN:",
+   "20000002 Filename:",
+   "new.fasta Test code:",
+   "AVRT Received on:",
+   "01/11/2026 Collected on:",
+   "01/10/2026 Sequence includes PR codons:",
+   "1 - 99 Sequence includes RT codons:",
+   "1 - 240 # of previous sequences from same person:",
+   "PR:",
+   "1; RT:",
+   "1 At least one of the previous sequences from the same person has a distance ≥ 3.5% # of similar sequences from other persons:",
+   "3 Sequence contains 2 indel mutations:",
+   "RT:69 insertion, RT:70 deletion Subtype:",
+   "B (2.30%) Sequence Quality Assessment Warning :",
+   "A made-up warning.",
+   "Drug Resistance Interpretation:",
+   "PR PI Major Mutations:",
+   "None PR Other Mutations:",
+   "L10I Protease Inhibitors atazanavir/r (ATV/r) Susceptible Drug Resistance Interpretation:",
+   "RT NRTI Mutations:",
+   "M184V, K65R NNRTI Mutations:",
+   "None Nucleoside Reverse Transcriptase Inhibitors abacavir (ABC) Intermediate Resistance lamivudine (3TC) High-Level Resistance Notes Line one.",
+   "Line two.",
+   "Laboratory Notes Lab line.",
+   "PR Comments There is no comment.",
+   "PR Mutation Scores PI ATV/r Total 0 Previous PR sequences from same person Collected on Entered on Accession # Distance % Mutations 02/01/2025 02/03/2025 25X-032VI0001 4.12% L90M RT Comments M184V is made up here.",
+   "So is K65R.",
+   "RT Mutation Scores NRTI ABC 3TC M184V 15 60 K65R + M184V 30 5 Total 45 65 Similar Sequences These are past sequences which were found < 1.5% distance from current sample.",
+   "Samples of the same patient are excluded.",
+   "Name Accession Clinic Received on Entered on Distance Patient:",
+   "Testuhura, Nyota MRN:",
+   "40000004 10X-126VI0004 Sickbay 05/07/2010 01/14/2026 10:00 0.51% CAP 2026-A-01 26X-005VI0011 - 01/05/2026 01/06/2026 10:00 1.20% Pos ANCHOR control (#262228) - - - 01/05/2026 10:00 0.00% Comparison between sequence of Testuhura, Nyota on 05/07/2010 and current sequence:",
+   "Codon Previous NA Previous AA Current NA Current AA PR:",
+   "10 CTC L ATC I 12 ACA T TCA S RT:",
+   "184 ATG M GTG V Comparison between sequence of Pos ANCHOR control (#262228) on 01/05/2026 10:00 and current sequence:",
+   "Codon Previous NA Previous AA Current NA Current AA PR:",
+   "10 CTC L ATC I 12 ACA T TCA S RT:",
+   "184 ATG M GTG V The Genotypic Antiretroviral Resistance Test reports mutations in HIV-1 protease and RT.",
+   "Mutations are defined as differences from the wildtype consensus B reference sequence.",
+   "The interpretation is based on published data in the scientific and medical literature linking mutations and combinations of mutations to phenotypic and clinical drug resistance.",
+   "The report should be used in conjunction with a patient's clinical history (including past treatments) and with a solid understanding of the principles of antiretroviral treatment (https://clinicalinfo.hiv.gov/en/guidelines).",
+   "A more detailed description of the test interpretation, which includes the consensus B protease and RT sequence, all of the mutation scores, all of the mutation comments, and updates can be found on the Stanford HIV Drug Resistance Database https://hivdb.stanford.edu/page/release-notes/ .",
+   "Laboratory test performed by Stanford Health Care Virology Laboratory at 3375 Hillview Avenue, Palo Alto, CA 94304.",
+   "This test was validated and its performance characteristics determined by the Stanford Health Care Virology Laboratory.",
+   "It has not been cleared or approved by the U.S.",
+   "Food and Drug Administration.",
+   "Such approval is not required for tests validated by the performing laboratory.",
+   "Submit"
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Submit"
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "https://hivdb.stanford.edu/page/release-notes/",
+    "_blank"
+   ]
+  ]
+ },
+ {
+  "step": "submitted",
+  "url": "/patients/patient-101/visits/9000/sample-9001?redirect_to_new=yes",
+  "text": [
+   "Clinical Virology Database Home Add new patient sample Sign out Settings Home Patients View patient View visit This sample has been approved or auto-approved for reporting out.",
+   "View patient visit & sample View and/or edit patient visit & sample.",
+   "Download Report Fullname:",
+   "Testkirk, James T MRN:",
+   "20000002 DOB:",
+   "03/22/1973 Collected on:",
+   "01/13/2026 Received on:",
+   "01/14/2026 Accession #:",
+   "26X-013VI0010 Physician:",
+   "Bashir Clinic:",
+   "Sickbay Test code:",
+   "AVRT Sequence:",
+   "Detail...",
+   "seq.fasta Genes:",
+   "PR, RT Subtype:",
+   "B Notes for physician:",
+   "Additional drug-resistance mutations found in previous sequences but not in the current sequence:",
+   "PR Major mutation:",
+   "- 90M:",
+   "Made-up comment about 90M.",
+   "NRTI mutations:",
+   "- 69_:",
+   "Made-up comment about 69_.",
+   "- 103N:",
+   "Made-up comment about 103N.",
+   "- 184IV:",
+   "Made-up comment about 184IV.",
+   "Laboratory notes:",
+   "(empty) Add new sample MRN :",
+   "12345678 Physician :",
+   "McCoy, Leonard clinic :",
+   "Starfleet Medical Collected on :",
+   "2347-06-18 To boldly go where no man has gone before."
+  ],
+  "fields": [],
+  "buttons": [
+   [
+    "Detail..."
+   ]
+  ],
+  "links": [
+   [
+    "Clinical Virology Database",
+    "/"
+   ],
+   [
+    "HOME",
+    "/"
+   ],
+   [
+    "ADD NEW PATIENT SAMPLE",
+    "/patients/new-sample"
+   ],
+   [
+    "SIGN OUT",
+    "/users/logout"
+   ],
+   [
+    "SETTINGS",
+    "/users/self/settings"
+   ],
+   [
+    "Home",
+    "/"
+   ],
+   [
+    "Patients",
+    "/patients"
+   ],
+   [
+    "View patient",
+    "/patients/patient-101"
+   ],
+   [
+    "View visit",
+    "/patients/patient-101/visits/9000"
+   ],
+   [
+    "Download Report",
+    "/patients/patient-101/visits/9000/sample-9001/reports"
+   ],
+   [
+    "Add new sample",
+    "/patients/patient-101/new-sample"
+   ]
+  ],
+  "queries": [
+   "clinics({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "patientVisits({\"first\":1,\"ids\":[\"9000\"]})",
+   "patients({\"first\":1,\"ptnums\":[\"101\"]})",
+   "physicians({\"contextualPtnum\":\"101\",\"first\":5000})",
+   "userAuthenticated({})"
+  ],
+  "mutations": [
+   [
+    "createPatientVisit",
+    {
+     "collectedAt": "2026-01-13",
+     "mrid": "20000002",
+     "ptnum": "101",
+     "sample": {
+      "amplifiable": true,
+      "clinicId": "2",
+      "filename": "seq.fasta",
+      "labnotes": "",
+      "notes": "Additional drug-resistance mutations found in previous sequences but not in the current sequence:\n\n PR Major mutation:\n- 90M: Made-up comment about 90M.\n\n NRTI mutations:\n- 69_: Made-up comment about 69_.\n- 103N: Made-up comment about 103N.\n- 184IV: Made-up comment about 184IV.",
+      "physicianId": "3",
+      "receivedAt": "2026-01-14",
+      "sequence": "CCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACTCCTCAAGTCACT",
+      "specimenType": "plasma",
+      "testCode": "AVRT",
+      "vnum": "26X-013VI0010"
+     }
+    }
+   ]
+  ]
+ }
+]
