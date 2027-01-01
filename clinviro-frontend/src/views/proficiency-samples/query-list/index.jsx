@@ -95,7 +95,7 @@ export default class ProficiencySampleQueryList extends React.Component {
          onClick={this.openMutationsDialog(sequence.naseq)}
          btnSize="small">
           Mutations
-        </Button>{' '}
+        </Button>
         <Button
          to={`/proficiency-samples/profsample-${id}`}
          btnSize="small">

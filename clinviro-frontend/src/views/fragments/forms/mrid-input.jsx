@@ -17,14 +17,14 @@
  */
 
 import React from 'react';
-import {GoArrowRight} from '@react-icons/all-files/go/GoArrowRight';
-import {GoArrowDown} from '@react-icons/all-files/go/GoArrowDown';
+import {GoArrowDown, GoArrowRight} from '../../../theme/icons';
 import {
-  FormButtons, FormGroup, Messages, ReadOnlyInput, SelectInput, ValueViewer
+  FormButtons, FormGroup, Messages, ReadOnlyInput, ValueViewer
 } from '@hivdb/forms';
 import Button from '@hivdb/ui/button';
 import Dialog, {useCloseDialog} from '@hivdb/ui/dialog';
 
+import SelectInput from './select-input';
 import style from './style.module.scss';
 
 

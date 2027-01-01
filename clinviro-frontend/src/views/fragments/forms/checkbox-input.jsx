@@ -26,7 +26,7 @@ export default function CheckboxInput({
   const id = React.useId();
   return (
     <BaseCheckboxInput
-     {...props} id={id}
+     {...props} id={id} tabIndex={-1}
      aria-label={noLabel ? label : undefined}>
       {noLabel ? null : children || label}
     </BaseCheckboxInput>

@@ -18,11 +18,7 @@
 
 import React from 'react';
 import moment from 'moment';
-import {FaDownload} from '@react-icons/all-files/fa/FaDownload';
-import {FaRegFileWord} from '@react-icons/all-files/fa/FaRegFileWord';
-import {FaRegFilePdf} from '@react-icons/all-files/fa/FaRegFilePdf';
-import {FaRegFileAlt} from '@react-icons/all-files/fa/FaRegFileAlt';
-import {FaTrash} from '@react-icons/all-files/fa/FaTrash';
+import {FaDownload, FaFilePdf, FaFileText, FaFileWord, FaTrash} from '../../../theme/icons';
 
 import Button from '@hivdb/ui/button';
 import QueryList from '../query-list';
@@ -53,10 +49,10 @@ const CONTENT_TYPE_LABELS = {
 };
 
 const CONTENT_TYPE_ICONS = {
-  'pdf': FaRegFilePdf,
-  'docx': FaRegFileWord,
-  'txt': FaRegFileAlt,
-  'json': FaRegFileAlt
+  'pdf': FaFilePdf,
+  'docx': FaFileWord,
+  'txt': FaFileText,
+  'json': FaFileText
 };
 
 const CONTENT_TYPE_BTNSTYLE = {

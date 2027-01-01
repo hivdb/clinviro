@@ -17,7 +17,7 @@
  */
 
 import React from 'react';
-import {SelectInput} from '@hivdb/forms';
+import SelectInput from './select-input';
 
 import {createPhysician} from '../../../mutations';
 

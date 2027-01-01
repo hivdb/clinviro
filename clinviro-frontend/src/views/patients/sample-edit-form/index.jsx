@@ -20,7 +20,7 @@ import React from 'react';
 import classNames from 'classnames';
 import moment from 'moment';
 import {Link} from 'found';
-import {FaSync} from '@react-icons/all-files/fa/FaSync';
+import {FaRefresh} from '../../../theme/icons';
 import {
   Form, FormButtons, SelectInput, CheckboxInput,
   SequenceInput, checkMessagesOnSubmit, testTestCode,
@@ -361,7 +361,7 @@ export default class PatientSampleEditForm extends React.Component {
                 title="Refresh physician notes"
                 className={classNames(style.refresh, refreshingNotes && style.spin)}
                 onClick={this.handleRefreshNotes.bind(this)} href="#">
-                <FaSync />
+                <FaRefresh />
                 {refreshingNotes ? ' loading...' : null}
               </a>
               {')'}

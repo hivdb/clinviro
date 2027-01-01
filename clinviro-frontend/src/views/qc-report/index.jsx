@@ -19,7 +19,7 @@
 import React from 'react';
 import {BACKEND_URL} from '../../constants';
 import QualityControlReport from './inner';
-import {FaExclamationTriangle} from '@react-icons/all-files/fa/FaExclamationTriangle';
+import {FaExclamationTriangle} from '../../theme/icons';
 
 import ErrorBox from '../errors/error-box';
 

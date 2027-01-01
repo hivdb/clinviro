@@ -1,0 +1,67 @@
+@use "../colors" as *;
+
+@mixin colors($text, $background, $border, $hover) {
+  color: $text;
+  background-color: $background;
+  border-color: $border;
+
+  &:hover:not(:disabled) {
+    color: $text;
+    background-color: $hover;
+    border-color: $hover;
+  }
+}
+
+.btn {
+  display: inline-block;
+  line-height: 2;
+  border: 1px solid;
+  text-decoration: none;
+  transition: background-color .15s ease, border .15s ease;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: none;
+  }
+
+  &:disabled {
+    opacity: .67;
+    cursor: not-allowed;
+  }
+}
+
+.btn.btn-large {
+  padding: 0 1.5rem;
+  font-size: 1.5rem;
+}
+
+.btn.btn-normal {
+  padding: 0 1rem;
+  font-size: 1rem;
+}
+
+.btn.btn-small {
+  padding: 0 .8rem;
+  font-size: .8rem;
+  line-height: 1.5;
+}
+
+.btn.btn-style-default {
+  @include colors($thunder, $wildsand, $dustygray, $mercury);
+}
+
+.btn.btn-style-primary {
+  @include colors($tutu, $redberry, $redberry, $cardinal);
+}
+
+.btn.btn-style-info {
+  @include colors($tutu, $shakespeare, $shakespeare, $pictonblue);
+}
+
+.btn.btn-style-info2 {
+  @include colors($tutu, $matisse, $matisse, $curiousblue);
+}
+
+.btn.btn-style-warning {
+  @include colors($thunder, $selectiveyellow, $selectiveyellow, $gamboge);
+}

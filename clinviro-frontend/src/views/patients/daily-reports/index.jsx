@@ -20,10 +20,7 @@ import React from 'react';
 import {Link} from 'found';
 import moment from 'moment';
 import copy from 'copy-to-clipboard';
-import {FaRegFilePdf} from '@react-icons/all-files/fa/FaRegFilePdf';
-import {FaRegFileAlt} from '@react-icons/all-files/fa/FaRegFileAlt';
-import {FaInfo} from '@react-icons/all-files/fa/FaInfo';
-import {FaExclamationTriangle} from '@react-icons/all-files/fa/FaExclamationTriangle';
+import {FaExclamationTriangle, FaFilePdf, FaFileText, FaInfo} from '../../../theme/icons';
 
 import Button from '@hivdb/ui/button';
 import Breadcrumb from '@hivdb/ui/breadcrumb';
@@ -49,15 +46,15 @@ class ReportButtons extends React.Component {
       {pdfurl ? <Button
         title="Download PDF report"
         btnStyle="primary" href={pdfurl} className={style.icon}
-        btnSize="small" target="_blank"><FaRegFilePdf /></Button> : null}
+        btnSize="small" target="_blank"><FaFilePdf /></Button> : null}
       {txturl ? <Button
         title="Download plain text report"
         btnStyle="warning" href={`${txturl}?download=1`} className={style.icon}
-        btnSize="small" target="_self"><FaRegFileAlt /></Button> : null}
+        btnSize="small" target="_self"><FaFileText /></Button> : null}
       {qcurl ? <Button
         title="View QC report"
         btnStyle="info" to={qcurl} className={style.icon}
-        btnSize="small" target="_blank"><FaRegFileAlt /></Button> : null}
+        btnSize="small" target="_blank"><FaFileText /></Button> : null}
       <Button
         title="Open report detail page" 
         btnStyle="default" to={detailurl} className={style.icon}

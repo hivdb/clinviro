@@ -7,55 +7,35 @@ $input-padding: .4rem;
   float: right;
 }
 
+// Next to a value
 .warning {
+  float: right;
   color: color(warning-text);
 }
 
-.messageLink {
-  color: color(type-main);
-  text-decoration: none;
-
-  &:hover {
-    text-decoration: underline;
-  }
+.messageLink[href] {
+  float: none;
 }
 
 // Medical record numbers
 
 .multiple {
   display: inline-block;
-  width: $input-width;
-  vertical-align: top;
 
-  > input[type="text"] {
-    width: calc(100% - 3.5rem) !important;
+  > input[type="text"][name] {
+    box-sizing: border-box;
+    width: calc($input-width - 2.5rem);
     margin-right: .5rem;
   }
 
-  > button {
-    // Stronger than the styles of the button
-    width: 2.5rem !important;
-    min-width: 0 !important;
-    padding: 0 !important;
-  }
-
-  .valueViewer & {
-    width: 100%;
+  > button[type="button"] {
+    width: 2rem;
+    padding: 0 $input-padding;
   }
 }
 
 .oneOfMultiple {
   padding: 0 $input-padding;
-
-  a {
-    float: right;
-    color: color(type-main);
-    text-decoration: none;
-
-    &:hover {
-      text-decoration: underline;
-    }
-  }
 
   .valueViewer & {
     padding: 0;
@@ -67,7 +47,6 @@ $input-padding: .4rem;
 
   > svg {
     margin: 0 .4rem;
-    vertical-align: middle;
   }
 }
 
@@ -81,26 +60,20 @@ $input-padding: .4rem;
 
 .inputWrapper {
   display: inline-block;
+  box-sizing: border-box;
   width: $input-width;
+  font-weight: 200;
 }
 
 .sequenceName {
   float: right;
+  display: inline-block;
   padding: 0 $input-padding;
   color: color(name-scorpion);
   word-break: break-word;
   border-bottom: 1px solid color(dividing-line);
-
-  > a {
-    color: color(type-main);
-    text-decoration: none;
-  }
 }
 
 .sequenceForm {
   padding: 0 1rem;
-
-  textarea[name="sequence"] {
-    font-family: monospace;
-  }
 }

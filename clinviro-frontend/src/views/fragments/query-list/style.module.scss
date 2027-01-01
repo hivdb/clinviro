@@ -23,10 +23,8 @@
   white-space: nowrap;
 }
 
-.queryList td [role="button"],
-.queryList td button {
-  padding: 0 .8rem;
-  font-size: .8rem;
+.queryList td button + a {
+  margin-left: .4rem;
 }
 
 .queryList tr {

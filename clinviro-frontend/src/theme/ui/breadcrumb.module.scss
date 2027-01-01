@@ -1,0 +1,25 @@
+@use "../colors" as *;
+
+.breadcrumb {
+  margin: 2rem 0 1rem;
+
+  > span:not(:first-child)::before {
+    content: ' ≫ ';
+  }
+
+  > span > a {
+    font-weight: 200;
+    color: $redberry;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  > .current > a {
+    font-weight: 400;
+    color: $scorpion;
+    pointer-events: none;
+  }
+}

@@ -1,0 +1,15 @@
+// The box of the browser. The element around it takes the focus.
+
+.general-checkbox-input:focus {
+  outline: none;
+}
+
+.general-checkbox-input:focus-visible > input {
+  outline: auto 1px -webkit-focus-ring-color;
+  outline-offset: 2px;
+}
+
+// Nothing to do, every supported browser draws the tick
+.use-polygon {
+  display: inline;
+}

@@ -1,0 +1,78 @@
+@use "../colors" as *;
+
+.infobox {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  margin: 1rem 0;
+  padding: 1rem;
+  line-height: 1.5;
+  color: $thunder;
+  text-decoration: none;
+  background-color: $wildsand;
+  transition: background-color .3s ease;
+
+  &:hover {
+    background-color: $mercury;
+  }
+}
+
+.single-click {
+  cursor: pointer;
+}
+
+.hover-tip {
+  position: absolute;
+  top: .5rem;
+  right: 1rem;
+  font-size: .8rem;
+  cursor: pointer;
+
+  a {
+    float: none;
+    color: $redberry;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.value:not(:first-of-type)::before {
+  content: ', ';
+}
+
+.value.has-comma:not(:first-of-type)::before {
+  content: '; ';
+}
+
+.placeholder > div {
+  filter: blur(3px) brightness(5);
+}
+
+.placeholder-link {
+  position: absolute;
+  inset: 5px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: $thunder;
+  text-decoration: none;
+  background-color: rgba(255, 255, 255, .2);
+}
+
+.placeholder-icon {
+  font-size: 2rem;
+}
+
+.placeholder-text {
+  font-size: 1.2rem;
+  color: $redberry;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

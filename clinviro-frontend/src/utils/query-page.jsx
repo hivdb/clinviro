@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-import {FaExclamationTriangle} from '@react-icons/all-files/fa/FaExclamationTriangle';
+import {FaExclamationTriangle} from '../theme/icons';
 
 import ErrorBox from '../views/errors/error-box';
 import {query} from './graphql';

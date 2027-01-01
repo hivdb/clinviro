@@ -17,7 +17,7 @@
  */
 
 import {createRoot} from 'react-dom/client';
-import {FaExclamationTriangle} from '@react-icons/all-files/fa/FaExclamationTriangle';
+import {FaExclamationTriangle} from './theme/icons';
 import 'flexboxgrid/dist/flexboxgrid.min.css';
 
 import './index.scss';

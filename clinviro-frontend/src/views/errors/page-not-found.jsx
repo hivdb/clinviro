@@ -17,7 +17,7 @@
  */
 
 import React from 'react';
-import {FaExclamationTriangle} from '@react-icons/all-files/fa/FaExclamationTriangle';
+import {FaExclamationTriangle} from '../../theme/icons';
 
 import ErrorBox from './error-box';
 

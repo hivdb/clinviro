@@ -1,0 +1,81 @@
+@use "../colors" as *;
+
+$duration: .5s;
+
+@keyframes show-dialog {
+  0%, 42% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes show-modal {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes hide-dialog {
+  0% { opacity: 1; }
+  58%, 100% { opacity: 0; }
+}
+
+@keyframes hide-modal {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2000;
+  width: 100vw;
+  height: 100vh;
+  line-height: 100vh;
+  text-align: center;
+  background-color: rgba(0, 0, 0, .4);
+  animation: show-modal $duration ease;
+}
+
+.dialog {
+  position: relative;
+  display: inline-block;
+  width: 65rem;
+  // The margin of the first paragraph comes on top
+  max-height: calc(80vh + 1rem);
+  padding: 2rem;
+  line-height: 1.5;
+  text-align: left;
+  vertical-align: middle;
+  background-color: $tutu;
+  border: 1px solid $dustygray;
+  animation: show-dialog $duration ease;
+}
+
+.closing {
+  animation: hide-modal $duration ease;
+
+  .dialog {
+    animation: hide-dialog $duration ease;
+  }
+}
+
+.dialog > .close-button {
+  position: absolute;
+  top: 1rem;
+  right: 2rem;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  font-size: 3rem;
+  line-height: 0;
+  color: $dustygray;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+  transition: color .2s ease;
+
+  &:hover {
+    color: $thunder;
+  }
+}

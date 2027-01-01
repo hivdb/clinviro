@@ -18,7 +18,7 @@
 
 import React from 'react';
 import {Row, Col} from '../../fragments/grid';
-import {FaExclamationTriangle} from '@react-icons/all-files/fa/FaExclamationTriangle';
+import {FaExclamationTriangle} from '../../../theme/icons';
 
 import Button from '@hivdb/ui/button';
 import ErrorBox from '../../errors/error-box';

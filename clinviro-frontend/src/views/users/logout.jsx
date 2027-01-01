@@ -17,7 +17,7 @@
  */
 
 import React from 'react';
-import {FaSignOutAlt} from '@react-icons/all-files/fa/FaSignOutAlt';
+import {FaSignOut} from '../../theme/icons';
 
 import Loader from '@hivdb/ui/loader';
 
@@ -45,7 +45,7 @@ export default function LogoutUser() {
   }
 
   return (
-    <ErrorBox IconComponent={FaSignOutAlt}>
+    <ErrorBox IconComponent={FaSignOut}>
       You have been signed out of this account.
       Please close this window.
     </ErrorBox>

@@ -1,9 +1,5 @@
 .buttonContainer {
   overflow: hidden;
-
-  [role="button"], button {
-    padding: 0 .8rem;
-  }
 }
 
 a + .generationButton {
@@ -11,12 +7,11 @@ a + .generationButton {
 }
 
 .mainDownloadButton {
-  margin-right: .8rem;
+  margin-right: 1rem;
 }
 
 .disclaimerCheckbox {
   margin-top: .5rem;
-  margin-right: 0;
   float: right;
 }
 

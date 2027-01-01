@@ -1,0 +1,20 @@
+.file-input_file {
+  display: none;
+}
+
+input.file-input_text {
+  position: relative;
+  padding-left: 1rem;
+  background-color: transparent;
+  border-width: 0;
+  outline: none;
+  cursor: pointer;
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.file-input {
+  display: inline;
+}

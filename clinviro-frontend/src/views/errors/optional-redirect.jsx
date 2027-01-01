@@ -18,7 +18,7 @@
 
 import React from 'react';
 import {Link, useRouter} from 'found';
-import {FaHourglassHalf} from '@react-icons/all-files/fa/FaHourglassHalf';
+import {FaHourglass} from '../../theme/icons';
 
 import ErrorBox from './error-box';
 
@@ -68,7 +68,7 @@ export default function OptionalRedirect({to, restartOn, children}) {
   };
 
   return (
-    <ErrorBox narrow IconComponent={FaHourglassHalf}>
+    <ErrorBox narrow IconComponent={FaHourglass}>
       The page will be redirect to{' '}
       <Link to={to}>{children}</Link>{' '}
       in {countdown} second{countdown > 1 ? 's' : ''}.<br />

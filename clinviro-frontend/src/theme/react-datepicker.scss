@@ -1,0 +1,220 @@
+// The calendar of @hivdb/forms with the look of react-datepicker 0.46. This
+// replaces the stylesheet of react-datepicker.
+
+$line: #aeaeae;
+$panel: #f0f0f0;
+$arrow-size: .45rem;
+$day-size: 1.7rem;
+
+.react-datepicker-wrapper,
+.react-datepicker__input-container {
+  display: inline-block;
+}
+
+.react-datepicker__input-container {
+  position: relative;
+}
+
+.react-datepicker__sr-only,
+.react-datepicker__aria-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.react-datepicker-popper {
+  font-weight: 400;
+  line-height: normal;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.react-datepicker {
+  position: relative;
+  display: inline-block;
+  width: max-content;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: .8rem;
+  color: #000;
+  background-color: #fff;
+  border: 1px solid $line;
+  border-radius: .3rem;
+  pointer-events: auto;
+}
+
+// The tip towards the field: a dark triangle behind a light one
+
+.react-datepicker__triangle {
+  display: none;
+}
+
+.react-datepicker::before,
+.react-datepicker::after {
+  content: '';
+  position: absolute;
+  left: 42px;
+  width: 1px;
+  height: 0;
+  border: 8px solid transparent;
+}
+
+.react-datepicker::before {
+  z-index: -1;
+}
+
+
+[data-placement^="bottom"] .react-datepicker {
+  &::before,
+  &::after {
+    top: -8px;
+    border-top: none;
+    border-bottom-color: $panel;
+  }
+
+  &::before {
+    top: -9px;
+    border-bottom-color: $line;
+  }
+}
+
+[data-placement^="top"] .react-datepicker {
+  &::before,
+  &::after {
+    bottom: -8px;
+    border-bottom: none;
+    border-top-color: #fff;
+  }
+
+  &::before {
+    bottom: -9px;
+    border-top-color: $line;
+  }
+}
+
+.react-datepicker__month-container {
+  float: left;
+}
+
+.react-datepicker__header {
+  position: relative;
+  padding-top: 8px;
+  text-align: center;
+  background-color: $panel;
+  border-radius: .3rem .3rem 0 0;
+}
+
+// A part of the header in the old version
+.react-datepicker__day-names {
+  text-align: center;
+  background-color: $panel;
+  border-bottom: 1px solid $line;
+}
+
+.react-datepicker__current-month {
+  margin: 0;
+  font-size: .944rem;
+  font-weight: bold;
+}
+
+.react-datepicker__year-dropdown-container--select,
+.react-datepicker__month-dropdown-container--select {
+  display: inline-block;
+  margin: 0 2px;
+}
+
+.react-datepicker__navigation {
+  position: absolute;
+  top: 10px;
+  z-index: 1;
+  box-sizing: content-box;
+  width: 0;
+  height: 0;
+  padding: 0;
+  background: none;
+  border: $arrow-size solid transparent;
+  cursor: pointer;
+}
+
+.react-datepicker__navigation-icon {
+  display: none;
+}
+
+.react-datepicker__navigation--previous {
+  left: 10px;
+  border-right-color: #ccc;
+
+  &:hover {
+    border-right-color: #b3b2b2;
+  }
+}
+
+.react-datepicker__navigation--next {
+  right: 10px;
+  border-left-color: #ccc;
+
+  &:hover {
+    border-left-color: #b3b2b2;
+  }
+}
+
+.react-datepicker__month {
+  margin: .4rem;
+  text-align: center;
+}
+
+.react-datepicker__day-name,
+.react-datepicker__day {
+  display: inline-block;
+  width: $day-size;
+  margin: .166rem;
+  line-height: $day-size;
+  text-align: center;
+}
+
+.react-datepicker__day {
+  cursor: pointer;
+
+  &:hover {
+    background-color: $panel;
+    border-radius: .3rem;
+  }
+}
+
+.react-datepicker__day--today {
+  font-weight: bold;
+}
+
+@mixin marked-day($color, $hover-color) {
+  color: #fff;
+  background-color: $color;
+  border-radius: .3rem;
+
+  &:hover {
+    background-color: $hover-color;
+  }
+}
+
+.react-datepicker__day--highlighted {
+  @include marked-day(#3dcc4a, #32be3f);
+}
+
+.react-datepicker__day--selected {
+  @include marked-day(#216ba5, #1d5d90);
+}
+
+.react-datepicker__day--keyboard-selected {
+  @include marked-day(#2a87d0, #1d5d90);
+}
+
+.react-datepicker__day--disabled {
+  color: #ccc;
+  cursor: default;
+
+  &:hover {
+    background-color: transparent;
+  }
+}

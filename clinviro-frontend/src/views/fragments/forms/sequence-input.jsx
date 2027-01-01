@@ -257,6 +257,7 @@ class SequenceForm extends React.Component {
           onChange={this.handleFileInputChange.bind(this)}
           fileName={fileName || ''} disabled={readOnly}
           accept="text/plain,text/x-fasta,.fasta,.fas,.fna"
+          btnStyle="default"
           name="upload" />
       </FormGroup>
       <FormGroup>

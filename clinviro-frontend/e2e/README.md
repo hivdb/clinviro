@@ -26,6 +26,9 @@ npx playwright show-report   # every difference side by side
 
 - `E2E_SITE_DIR` is the build under test, `../build` by default.
 - `E2E_SCREENSHOTS=dir` also saves a picture of each step in `dir`.
+  Take them with two builds to compare how they look. The site looks as it did
+  before the upgrade, `theme-plugin.js` explains how. Only pictures of the
+  differences listed below may differ.
 - `npm run update` accepts the behavior of the build as the expected one.
 
 ## Files

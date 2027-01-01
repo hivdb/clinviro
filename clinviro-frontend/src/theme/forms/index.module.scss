@@ -1,0 +1,416 @@
+@use "../colors" as *;
+
+$label-width: 8.5rem;
+$input-width: 24rem;
+$narrow-input-width: 12rem;
+$input-padding: .4rem;
+
+// Forms
+
+.form-horizontal,
+.form-inline {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form-horizontal fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form-group {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 200;
+  line-height: 2;
+
+  label {
+    font-weight: 400;
+  }
+
+  > label {
+    padding-right: .7rem;
+  }
+
+  a {
+    float: right;
+    color: $redberry;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  label a {
+    float: none;
+  }
+
+  button:not(:first-of-type) {
+    margin-left: 1rem;
+  }
+
+  input {
+    padding: 0 $input-padding;
+    font-size: 1rem;
+    line-height: 2;
+    white-space: nowrap;
+    border: 1px solid $dustygray;
+
+    &::placeholder {
+      color: $dustygray;
+    }
+
+    &[type="text"],
+    &[type="number"] {
+      width: $narrow-input-width;
+      font-weight: 200;
+
+      &:invalid {
+        border-color: $cinnabar;
+      }
+    }
+
+    &[type="checkbox"] {
+      margin: 0 .5rem;
+    }
+  }
+}
+
+.form-inline .form-group:not(:last-child) {
+  display: inline-block;
+  margin-right: 2rem;
+}
+
+.form-horizontal .form-group {
+  > label {
+    display: inline-block;
+    box-sizing: border-box;
+    width: $label-width;
+  }
+
+  .form-group > label,
+  .form-group .full-width {
+    padding-left: 1.5rem;
+  }
+
+  .parts-input,
+  .input-wrapper,
+  input:is([type="text"], [type="email"], [type="password"], [type="number"]) {
+    display: inline-block;
+    box-sizing: border-box;
+    width: $input-width;
+  }
+
+  .full-width {
+    display: block;
+    box-sizing: border-box;
+    width: calc($label-width + $input-width);
+  }
+}
+
+.form-horizontal textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: .4rem 1rem;
+  font-size: .9rem;
+  font-weight: 200;
+  line-height: 2;
+  resize: vertical;
+}
+
+.form-buttons {
+  padding-top: 2rem;
+}
+
+// Values that are not edited
+
+.value-viewer {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  width: $input-width;
+  padding: 0 $input-padding;
+  white-space: pre-wrap;
+  border-bottom: 1px solid $dustygray;
+
+  > a {
+    position: absolute;
+    right: $input-padding;
+    bottom: 0;
+  }
+
+  .full-width & {
+    display: block;
+    width: auto;
+  }
+}
+
+.read-only {
+  color: $scorpion;
+}
+
+.trivia {
+  margin-right: 1rem;
+  color: $dustygray;
+}
+
+// Messages
+
+.messages {
+  padding: 0 1.5rem;
+}
+
+.warning {
+  color: $persianred;
+}
+
+// Name in several parts
+
+.parts-input {
+  padding: 0 $input-padding;
+  white-space: nowrap;
+  border: 1px solid $dustygray;
+  cursor: text;
+
+  > span[contenteditable] {
+    display: inline-block;
+    line-height: 1.5;
+    cursor: text;
+
+    &:empty::before {
+      content: attr(placeholder);
+      display: inline-block;
+      color: $dustygray;
+    }
+  }
+}
+
+// Dates
+
+.date-popper {
+  // Above the dropdowns and the floating buttons of the pages
+  z-index: 10;
+  // As wide as the field, which places the calendar at its left end
+  width: $narrow-input-width;
+
+  .form-horizontal & {
+    width: $input-width;
+  }
+}
+
+// Dropdowns. The classes of react-select are doubled to be stronger than its
+// own styles.
+
+.input-wrapper {
+  display: inline-block;
+  box-sizing: border-box;
+  width: $narrow-input-width;
+  font-weight: 200;
+}
+
+@mixin part($name) {
+  :global(.select__#{$name}.select__#{$name}) {
+    @content;
+  }
+}
+
+.select {
+  @include part(control) {
+    height: calc(2rem + 2px);
+    min-height: 0;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid $dustygray;
+    border-radius: 0;
+    box-shadow: none;
+    cursor: default;
+    transition: none;
+
+    &:hover:not(:global(.select__control--is-focused)) {
+      box-shadow: 0 1px 0 rgba(0, 0, 0, .06);
+    }
+  }
+
+  @include part(control--is-focused) {
+    border-color: #007eff;
+    box-shadow:
+      inset 0 1px 1px rgba(0, 0, 0, .075), 0 0 0 3px rgba(0, 126, 255, .1);
+    cursor: text;
+  }
+
+  @include part(control--menu-is-open) {
+    border-color: #b3b3b3 #ccc #d9d9d9;
+    box-shadow: none;
+  }
+
+  @include part(value-container) {
+    height: 2rem;
+    padding: 0 10px;
+    // Not `hidden`, the focus would scroll it
+    overflow: clip;
+  }
+
+  @include part(placeholder) {
+    margin: 0;
+    color: #aaa;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  @include part(single-value) {
+    margin: 0;
+    color: #333;
+  }
+
+  @include part(input-container) {
+    position: relative;
+    top: 2px;
+    margin: 0;
+    padding: 0;
+
+    input {
+      color: #000 !important;
+    }
+  }
+
+  @include part(indicators) {
+    align-items: center;
+  }
+
+  @include part(indicator-separator) {
+    display: none;
+  }
+
+  @include part(indicator) {
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 0;
+    color: $dustygray;
+    cursor: pointer;
+    transition: none;
+
+    > svg {
+      display: none;
+    }
+  }
+
+  @include part(clear-indicator) {
+    width: 17px;
+    color: #999;
+
+    &:hover {
+      color: #d0021b;
+    }
+
+    &::before {
+      content: '×';
+      position: relative;
+      top: -1px;
+      font-size: 18px;
+      line-height: 1;
+    }
+  }
+
+  @include part(dropdown-indicator) {
+    box-sizing: border-box;
+    width: 25px;
+    padding-right: 5px;
+
+    &::before {
+      content: '';
+      position: relative;
+      top: 2px;
+      border: solid transparent;
+      border-width: 5px 5px 2.5px;
+      border-top-color: #999;
+    }
+
+    &:hover::before {
+      border-top-color: #666;
+    }
+  }
+
+  :global(.select__control--menu-is-open .select__dropdown-indicator)::before {
+    top: 1px;
+    border-width: 0 5px 5px;
+    border-color: transparent transparent #999;
+  }
+
+  @include part(menu) {
+    z-index: 1;
+    box-sizing: border-box;
+    max-height: 200px;
+    margin: -1px 0 0;
+    overflow: hidden;
+    background-color: #fff;
+    border: 1px solid $dustygray;
+    border-radius: 0;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, .06);
+  }
+
+  @include part(menu-list) {
+    max-height: 198px !important;
+    padding: 0;
+  }
+
+  @include part(option) {
+    padding: 4px 10px;
+    color: #666;
+    background-color: #fff;
+    cursor: pointer;
+
+    &:last-child {
+      border-radius: 0 0 4px 4px;
+    }
+  }
+
+  @include part(option--is-selected) {
+    color: #333;
+    background-color: rgba(0, 126, 255, .04);
+  }
+
+  @include part(option--is-focused) {
+    color: #333;
+    background-color: rgba(0, 126, 255, .08);
+  }
+
+  @include part(option--is-disabled) {
+    color: #ccc;
+    cursor: default;
+  }
+
+  // Long lists
+  :global(.select__menu-list:has([style*="absolute"])) {
+    max-height: 200px !important;
+    will-change: transform;
+  }
+
+  :global(.select__menu-list [style*="absolute"] > .select__option) {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 1px .5rem 0 !important;
+    color: $thunder !important;
+    border-radius: 0 !important;
+  }
+
+  :global(.select__menu-list [style*="absolute"] > .select__option--is-selected) {
+    font-weight: bold;
+    background-color: #fff !important;
+  }
+
+  :global(.select__menu-list [style*="absolute"] > .select__option--is-focused) {
+    background-color: rgba(0, 126, 255, .1) !important;
+  }
+
+  @include part(menu-notice) {
+    padding: 8px 10px;
+    color: #999;
+    text-align: left;
+    cursor: default;
+  }
+}

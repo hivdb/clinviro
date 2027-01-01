@@ -18,8 +18,7 @@
 
 import React from 'react';
 import moment from 'moment';
-import {FaExclamationTriangle} from '@react-icons/all-files/fa/FaExclamationTriangle';
-import {FaCheckCircle} from '@react-icons/all-files/fa/FaCheckCircle';
+import {FaCheckCircle, FaExclamationTriangle} from '../../../theme/icons';
 import {Row, Col} from '../../fragments/grid';
 import ExistingPatientSampleEditForm, {
   existingPatientSampleEditFormFragment

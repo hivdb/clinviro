@@ -17,10 +17,11 @@
  */
 
 import {
-  Form, FormGroup, FormButtons, Messages, ReadOnlyInput, SelectInput, TextArea,
+  Form, FormGroup, FormButtons, Messages, ReadOnlyInput, TextArea,
   TextInput, ValueViewer, checkMessagesOnSubmit, hasMessageLevel, useEditable
 } from '@hivdb/forms';
 
+import SelectInput from './select-input';
 import FullnameInput from './fullname-input';
 import DateInput from './date-input';
 import BirthdayInput from './birthday-input';
